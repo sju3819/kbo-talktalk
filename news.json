@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 21:14",
+  "updatedAt": "2026-12-31 22:10",
   "categories": {
     "경기 결과": [
       {
@@ -70,6 +70,20 @@
     ],
     "선수 소식": [
       {
+        "title": "KT 위즈 창단 멤버 김민혁, 4년 20억에 수원 남는다.",
+        "summary": "KT 위즈 창단 멤버 김민혁, 4년 20억에 수원 남는다. 경기일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80TW1WWEJsM2xYSUNQVVFEV1dQbEFRejlWNGVmQkVQSW1QcWNoZmJPMk9fdnUtVGQzT1dYUXFNYzhvT0hxcG91TzQxOFdtZENLel90QkZxd2sycE0?oc=5",
+        "date": "2026년 12월 31일 21:23",
+        "source": "경기일보"
+      },
+      {
+        "title": "[신년기획] LG 5강 못 간다? 기자 6人 예상 일치…삼성-KT-KIA-두산 가을야구 전망",
+        "summary": "[신년기획] LG 5강 못 간다? 기자 6人 예상 일치…삼성-KT-KIA-두산 가을야구 전망 www.xportsnews.com",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YNTBncDZrT3dIQndVdUloWERLOERObG9DY3podmE1eXNsYXdPLUExVGlfZXQxR0xubjlqRVllNXZMSDkyOFhMSG9HUEFBNEVleEZpVg?oc=5",
+        "date": "2026년 12월 31일 21:10",
+        "source": "www.xportsnews.com"
+      },
+      {
         "title": "’마흔, 내 나이가 어때서’…프로야구, 달라진 시선",
         "summary": "’마흔, 내 나이가 어때서’…프로야구, 달라진 시선 연합뉴스TV",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ETjVrMDNScjI4OEVRQ2NOZ085X1p5LUtNdGhyM0hXT3RxWmpkVDI4blNMZ081dlg1V1NHY1ZhVUd1dk43dE0wZ1BwNFVTMWQyT3VzUTdrWUd5a253S0VnM25GcVRyOWc?oc=5",
@@ -89,20 +103,6 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zQ2lZU19zU29BSmEzN01nSlM4aHI2VXZLQ2g2WnFoVUZqZ2xYLW9HMUdsMWpYeW1LZ1V5ZnI3SVRodHI0VTVVbDhqREhwQk9aSTF4RV9R?oc=5",
         "date": "2026년 12월 31일 17:05",
         "source": "뉴스1"
-      },
-      {
-        "title": "명장들도 못 넘은 한화의 벽…류지현의 ‘시스템 야구’가 기대되는 이유",
-        "summary": "명장들도 못 넘은 한화의 벽…류지현의 ‘시스템 야구’가 기대되는 이유 충청투데이",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sMER0Z1VtVWI4c2x5SFktX3hyQjVxbnBUMi1QcmFSMEdPTEplTGlhZGRwOUI5RGRRVUhDanRRbldBUEdTRVF2V2hhbHFQLVRsSUpoV2xZcmZHSk1yN0UzYWFOXzhOS3hmVHBrYjVB?oc=5",
-        "date": "2026년 12월 31일 16:39",
-        "source": "충청투데이"
-      },
-      {
-        "title": "프로야구 kt 성장사 담긴 'kt wiz의 마법 같은 여정' 출간",
-        "summary": "(서울=연합뉴스) 설하은 기자 = 프로야구 kt wiz의 13년 도전과 성장 서사가 담긴 책이 나왔다.",
-        "link": "https://www.yna.co.kr/view/AKR20261231088100007",
-        "date": "2026년 12월 31일 13:23",
-        "source": "연합뉴스"
       }
     ],
     "이적·FA·트레이드": [
@@ -174,6 +174,13 @@
     ],
     "구단 소식": [
       {
+        "title": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약",
+        "summary": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약 한국연예스포츠신문",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PN0ZsT3VWNEw4NERpZFBNTW1zc3dwNHh4YUZONUJJYUR4OTRfbllIMEpsMFRHdFVDc1NmU1FXU2pyYjNMT1NYM09XU2IyMmM3MkctbC1OV1EtOEktXzFNNkREQVdRQnNjVHc?oc=5",
+        "date": "2026년 12월 31일 21:22",
+        "source": "한국연예스포츠신문"
+      },
+      {
         "title": "[원클럽맨 동행]KT, 창단 멤버 김민혁과 4년 최대 20억 잔류 계약",
         "summary": "[원클럽맨 동행]KT, 창단 멤버 김민혁과 4년 최대 20억 잔류 계약 전국뉴스",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbWg0eUx3enJMWENHY1RfOENPRFJLaF9xQmc5ODlkdjgwZTNURXFjSXUtVjZzakpPdVVtcnozd3hNMG1fSzEtVF9xd0xDdDhfaTZoQVJqZmNJUWNseWJiMU5GUU4xZWhNd1QtN0dFUUc?oc=5",
@@ -193,13 +200,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uOW83MXJyUE4wQkJmV2d1bnNpc1BfcHFxWVZVdzhteWFjRGNCbHpKMXMwYXU2VXcwQnY0dGYyejlBVk9hdGlkTjVoRGhERHNjT2xTSHpEZ2EzLVY4TjFKQmF3TUN2QQ?oc=5",
         "date": "2026년 12월 31일 15:05",
         "source": "파이트타임즈"
-      },
-      {
-        "title": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약",
-        "summary": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약 한국연예스포츠신문",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PN0ZsT3VWNEw4NERpZFBNTW1zc3dwNHh4YUZONUJJYUR4OTRfbllIMEpsMFRHdFVDc1NmU1FXU2pyYjNMT1NYM09XU2IyMmM3MkctbC1OV1EtOEktXzFNNkREQVdRQnNjVHc?oc=5",
-        "date": "2026년 12월 31일 14:42",
-        "source": "한국연예스포츠신문"
       },
       {
         "title": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다",
