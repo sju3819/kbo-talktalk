@@ -1,7 +1,6 @@
-# KBO 톡톡 재료 은행 상세 채우기 일꾼 15
-# 진짜 문 GetBoxScoreScroll에 폼으로 보내면 자료가 와요.
-# arrPitcher에서 선발투수를 읽고 tableEtc에서 결승타랑 홈런을 읽어요.
-# 보기 경기로 먼저 읽어보고, 읽히면 3677경기를 다 채워요.
+# KBO 톡톡 재료 은행 상세 채우기 일꾼 16
+# 투수 표 모양을 찍어보고, 첫 줄 투수를 선발로 읽어요.
+# 보기 경기 읽히면 3677경기를 다 채워요.
 # 이미 채운 경기는 건너뛰어요. 다시 돌리면 못 채운 경기만 다시 해봐요.
 
 import json
@@ -12,14 +11,17 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36",
-    "Referer": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx",
-    "X-Requested-With": "XMLHttpRequest",
-    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-}
 URL = "https://www.koreabaseball.com/ws/Schedule.asmx/GetBoxScoreScroll"
 SR_IDS = [0, 3, 4, 5, 6, 9, 1]
+
+def headers_for(game):
+    date = game["gameId"][:8]
+    return {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36",
+        "Referer": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=" + date + "&gameId=" + game["gameId"] + "&leId=1&section=REVIEW",
+        "X-Requested-With": "XMLHttpRequest",
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+    }
 
 def cell_text(cell):
     if isinstance(cell, dict):
@@ -36,12 +38,16 @@ def table_rows(table):
             rows.append([cell_text(c) for c in cells])
     return rows
 
-def parse_detail(body, game):
+def unwrap(body):
     data = json.loads(body)
     if isinstance(data, dict) and "d" in data:
         data = data["d"]
     if isinstance(data, str):
         data = json.loads(data)
+    return data
+
+def parse_detail(body, game):
+    data = unwrap(body)
     if not isinstance(data, dict):
         return None
     pitcher_tables = data.get("arrPitcher") or []
@@ -50,16 +56,18 @@ def parse_detail(body, game):
     starters = []
     results = {}
     for table in pitcher_tables:
-        for cells in table_rows(table):
-            if len(cells) < 2:
-                continue
-            name = cells[0]
-            if not name or name == "선수명":
-                continue
-            if "선발" in cells[1]:
-                starters.append(name)
-            if len(cells) > 2 and cells[2] in ("승", "패", "세"):
-                results[cells[2]] = name
+        rows = [cells for cells in table_rows(table) if cells and cells[0] and cells[0] != "선수명"]
+        starter = None
+        for cells in rows:
+            if any("선발" in cell for cell in cells):
+                starter = cells[0]
+            for cell in cells:
+                if cell in ("승", "패", "세") and cell not in results:
+                    results[cell] = cells[0]
+        if starter is None and rows:
+            starter = rows[0][0]
+        if starter:
+            starters.append(starter)
     if len(starters) < 2:
         return None
     etc = {}
@@ -88,20 +96,22 @@ def parse_detail(body, game):
         "savePitcher": results.get("세", ""),
     }
 
+def fetch_body(game, sr_id):
+    params = {
+        "leId": 1,
+        "srId": sr_id,
+        "seasonId": int(game["date"][:4]),
+        "gameId": game["gameId"],
+    }
+    req = urllib.request.Request(URL, data=urllib.parse.urlencode(params).encode(), headers=headers_for(game))
+    with urllib.request.urlopen(req, timeout=15) as res:
+        return res.read().decode("utf-8", "ignore")
+
 def fetch_detail(game):
     for sr_id in SR_IDS:
-        params = {
-            "leId": 1,
-            "srId": sr_id,
-            "seasonId": int(game["date"][:4]),
-            "gameId": game["gameId"],
-        }
         for _ in range(2):
             try:
-                req = urllib.request.Request(URL, data=urllib.parse.urlencode(params).encode(), headers=HEADERS)
-                with urllib.request.urlopen(req, timeout=15) as res:
-                    body = res.read().decode("utf-8", "ignore")
-                detail = parse_detail(body, game)
+                detail = parse_detail(fetch_body(game, sr_id), game)
             except Exception:
                 detail = None
             if detail:
@@ -124,10 +134,23 @@ def main():
         return
     test_game = todo[0]
     print("보기 경기", test_game["date"], test_game["away"], test_game["home"], test_game["gameId"], flush=True)
+    try:
+        body = fetch_body(test_game, 0)
+        inner = unwrap(body)
+        print("본문", len(body), "글자 코드", inner.get("code"), "말", inner.get("msg"), flush=True)
+        tables = inner.get("arrPitcher") or []
+        print("투수 표", len(tables), "개예요", flush=True)
+        for table in tables[:2]:
+            for cells in table_rows(table)[:3]:
+                print("투수 줄:", cells[:6], flush=True)
+        for cells in table_rows(inner.get("tableEtc") or {})[:3]:
+            print("기록 줄:", cells[:3], flush=True)
+    except Exception as e:
+        print("보기 경기 열기 실패", type(e).__name__, e, flush=True)
     detail = fetch_detail(test_game)
     print("보기 경기 읽은 결과:", detail, flush=True)
     if not detail:
-        print("아직 못 읽어요 사진 보내주세요", flush=True)
+        print("아직 못 읽어요 위에 투수 줄 사진 보내주세요", flush=True)
         return
     done = 0
     filled = 0
