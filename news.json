@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 22:10",
+  "updatedAt": "2026-12-31 23:04",
   "categories": {
     "경기 결과": [
       {
@@ -70,6 +70,13 @@
     ],
     "선수 소식": [
       {
+        "title": "'시속 136㎞' 만취 질주…전 야구선수 이용규, 징역형 집유 확정",
+        "summary": "'시속 136㎞' 만취 질주…전 야구선수 이용규, 징역형 집유 확정 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QaTN2RlktV3Y0cWlyQnBMUzFTRW0wYlVqSUcxLWtwcVRlVGFfLW53Snk2S2lLR3RJd1g1SlAyM0NLM1B6elFGd0txVWl3cDVrOHNZR3ZPNWN5d0NmbE1FMkFEZnhtNzUtVExV0gFwQVVfeXFMTlhidXZiUjlPcmliT0R4Zm5ES08wZGlkdHdIblkyclpsV2RRT3o3ZGdZT1VvTUJzVmZScEk3dDg4UXhRWFlPNXJNN3R5czdSVmtHMEdVY0NLRERFQnZGMzZVRFV3dlgwcXRWNkw4aTdFVw?oc=5",
+        "date": "2026년 12월 31일 22:10",
+        "source": "머니투데이"
+      },
+      {
         "title": "KT 위즈 창단 멤버 김민혁, 4년 20억에 수원 남는다.",
         "summary": "KT 위즈 창단 멤버 김민혁, 4년 20억에 수원 남는다. 경기일보",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80TW1WWEJsM2xYSUNQVVFEV1dQbEFRejlWNGVmQkVQSW1QcWNoZmJPMk9fdnUtVGQzT1dYUXFNYzhvT0hxcG91TzQxOFdtZENLel90QkZxd2sycE0?oc=5",
@@ -84,25 +91,18 @@
         "source": "www.xportsnews.com"
       },
       {
+        "title": "롯데 자이언츠, 2034년부터 돔에서 경기한다",
+        "summary": "롯데 자이언츠, 2034년부터 돔에서 경기한다 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56SGlUZkpGc29wUFNPWVZqMVdIMnJFb2JXT2tiOVBOSUxTNVdsOGtmLXJHMXMydXRhNFdkZ1Q1bU9lUGZLakp3eGoyZWRhVEZXdm5yR2ppaUZRZWR3Q19LeTdDLTJxSjk3dmlzTzkzT2tBUQ?oc=5",
+        "date": "2026년 12월 31일 20:59",
+        "source": "한겨레"
+      },
+      {
         "title": "’마흔, 내 나이가 어때서’…프로야구, 달라진 시선",
         "summary": "’마흔, 내 나이가 어때서’…프로야구, 달라진 시선 연합뉴스TV",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ETjVrMDNScjI4OEVRQ2NOZ085X1p5LUtNdGhyM0hXT3RxWmpkVDI4blNMZ081dlg1V1NHY1ZhVUd1dk43dE0wZ1BwNFVTMWQyT3VzUTdrWUd5a253S0VnM25GcVRyOWc?oc=5",
         "date": "2026년 12월 31일 20:24",
         "source": "연합뉴스TV"
-      },
-      {
-        "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
-        "summary": "롯데 옮기면 프로야구 5개 팀이 돔 안방 국제신문",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0xpQXhscEdwYXBiUHA5Y3Ezd3FnUHgxd3lKUHpoQVI4RmNFbm9ZYkUyYkE1SkVwTWFGY1RIZFcyZl9lbGYyT29KclNpb0ljWTV1bk1OVVoyMk5pMmEtV05selRZcjZKZURWT2tfUllrRXJybUxKbmwyc2t0VmtBQkI2WW43cHR3bDQ3ejdR?oc=5",
-        "date": "2026년 12월 31일 18:53",
-        "source": "국제신문"
-      },
-      {
-        "title": "'만취운전 사고' 전 야구선수 이용규 징역형 집유 확정",
-        "summary": "'만취운전 사고' 전 야구선수 이용규 징역형 집유 확정 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zQ2lZU19zU29BSmEzN01nSlM4aHI2VXZLQ2g2WnFoVUZqZ2xYLW9HMUdsMWpYeW1LZ1V5ZnI3SVRodHI0VTVVbDhqREhwQk9aSTF4RV9R?oc=5",
-        "date": "2026년 12월 31일 17:05",
-        "source": "뉴스1"
       }
     ],
     "이적·FA·트레이드": [
@@ -143,13 +143,6 @@
       }
     ],
     "부상·복귀": [
-      {
-        "title": "[프로야구] SSG 베테랑 김광현·노경은·최정, 美 재활캠프서 복귀 시동",
-        "summary": "[프로야구] SSG 베테랑 김광현·노경은·최정, 美 재활캠프서 복귀 시동 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRWGxLUkY2OXh2WDJFX3BzcUp3S1g1TENDQnkzTGo3RXJqS2JxbnVZOTJxaWNYMTdWT0JZOWNpYU83LTJYenZNYXYtQWRQODhFaDBsbFV0YmRzekJR?oc=5",
-        "date": "2026년 12월 31일 10:33",
-        "source": "뉴스핌"
-      },
       {
         "title": "SSG 랜더스 김광현·노경은·최정, 미국 재활캠프서 복귀 시동",
         "summary": "(서울=연합뉴스) 이은정 기자 = 프로야구 SSG 랜더스의 베테랑 김광현·노경은·최정이 미국에서의 집중 재활 훈련으로 새 시즌 복귀에 시동을 건...",
@@ -225,13 +218,6 @@
         "source": "경향신문"
       },
       {
-        "title": "‘10개 구단 중 5개가 돔’…프로야구 ‘돔구장 시대’, 부산 북항·인천 문학 갔다",
-        "summary": "‘10개 구단 중 5개가 돔’…프로야구 ‘돔구장 시대’, 부산 북항·인천 문학 갔다 한국IT산업뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kZWVSdDI2TU0yV29abHN3bWRPNDJtZFZCOGNmaXhwYlRYOWVEcmxKU3dLcmdoNjdxSng3LU5qQXl6YzVIR19WTkFGOTU0UQ?oc=5",
-        "date": "2026년 12월 31일 16:19",
-        "source": "한국IT산업뉴스"
-      },
-      {
         "title": "고척에서 부산까지… 프로야구 돔구장 시대 온다",
         "summary": "고척에서 부산까지… 프로야구 돔구장 시대 온다 오마이스타",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnJDNWxPNllzWG9pMmtrZW44MTVtY2NuOXN4NzcxRzBxdXk0VGZDcXdOR3JZOGIwbE9qZm9mOGVJY3VOb1hBQ0xFQTJDOU1MYks2U0hHWkpFb3F4VF9nRWVsMmstRHRrLW1Fc0hQdVBMVExSbkhNR0RjcEl5Z9IBdEFVX3lxTE1ZcUhqWFk1SVYtTEw0emlJdnp6d0N0QVIwTlE2elV5a0pfTEVsbS1jdHpNNGtPdVFIbTRSZWFRQnVHc0lkeGdhWGZWdnBXY293NTNlYUgxQS1yWU9UT3NOUVcwQjA3OERDX19FVzd6VGVfc3pr?oc=5",
@@ -244,6 +230,13 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhZ1BvSmRQMTVybXdvS1YxeUVPS19MTmZHMFdZZ2xfbWo0N09qZFRpTGtDM2N0Tlg0bjZMeHdsbW12NC1zMkYyTDlPdkdnREh4MFhZUzUwWU5zSEV6TkM1b9IBeEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6Uw?oc=5",
         "date": "2026년 12월 31일 16:00",
         "source": "뉴시스"
+      },
+      {
+        "title": "프로야구 돔 구장 시대 도래",
+        "summary": "프로야구 돔 구장 시대 도래 스포츠경향",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oYlB4bkV1d0pmN3FEMzhpYklsR2hENzZLczRRTTZCV1ZCN0ZIV0JiRHBHWkh1OHlNZlNxNk5EXzVXVEJsM2xNMjVSeFpxX1Y0TGRzM29TM0hSQ1pxVlHSAWNBVV95cUxOV2RuR094OTNhcnUxTDFWSVpDMXVHdzN0RzluYWdfdzRaaEFuc2twNEFjajBJamlzN1VuOW1kSnNJMmYtMkxId1RvWE85VEJWV29PeDQ5cUl4dk9PR0tYU1ZTeFU?oc=5",
+        "date": "2026년 12월 31일 15:44",
+        "source": "스포츠경향"
       }
     ],
     "룰·역사·레전드": []
