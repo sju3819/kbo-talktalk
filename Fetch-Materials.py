@@ -1,17 +1,16 @@
-# KBO 톡톡 기출 문제 후보 인터뷰 판독 동선 문제 만들기 일꾼 5
-# 인터뷰, 비디오 판독, 동선 30문제를 만들어요. 지어낸 말은 넣지 않아요.
-# 자리 100개는 1번째랑 똑같이 다시 골라요. 경기가 바뀌지 않아요.
+# KBO 톡톡 기출 문제 후보 검사 일꾼 6
+# 문제 100개를 다시 만들어서 이상한 문제를 찾아요.
 
 import json
 import random
-import urllib.parse
-import urllib.request
 import re
 from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
 TYPES = ["셔플", "네컷 분리", "인터뷰", "비디오 판독", "유추", "소거", "A3B1", "동선", "경기 상황", "다섯 고개"]
 EASY_TYPES = ["경기 상황", "소거", "유추", "다섯 고개"]
+TEXT_TYPES = ["셔플", "A3B1", "네컷 분리"]
+HARD_TYPES = ["인터뷰", "비디오 판독", "동선"]
 YEARS = ["2022", "2023", "2024", "2025", "2026"]
 SEED = 20261231
 LABELS = ["끝내기", "결승타", "홈런", "3루타", "2루타", "도루", "실책", "병살타", "주루사", "폭투", "포일", "승리투수"]
@@ -152,9 +151,6 @@ def build_easy(slots, years):
         made += 1
     return made
 
-
-TEXT_TYPES = ["셔플", "A3B1", "네컷 분리"]
-
 def can_make(name, cards):
     pool = list(cards)
     for char in name:
@@ -267,10 +263,6 @@ def build_text(slots, years):
         made += 1
     return made
 
-
-
-HARD_TYPES = ["인터뷰", "비디오 판독", "동선"]
-
 def base_answer(scene):
     match = re.search(r"([123])루서", scene or "")
     if match:
@@ -331,42 +323,90 @@ def build_hard(slots, years):
         made += 1
     return made
 
+MASKED_TYPES = ["경기 상황", "유추", "다섯 고개", "인터뷰", "동선"]
+
+def inspect(slots, years):
+    issues = {}
+    def add(slot, reason):
+        issues.setdefault(slot["id"], []).append(reason)
+    game_ids = [s["gameId"] for s in slots]
+    for slot in slots:
+        if not slot["question"]:
+            add(slot, "문제 글자 비어 있어")
+        if len(slot["choices"]) != 4:
+            add(slot, "선지 4개 아니야")
+        if len(set(slot["choices"])) != len(slot["choices"]):
+            add(slot, "선지 겹쳐")
+        if slot["choices"] and slot["choices"][slot["answerIndex"]] != slot["answer"]:
+            add(slot, "정답 자리 틀렸어")
+        if game_ids.count(slot["gameId"]) > 1:
+            add(slot, "경기 겹쳐")
+        if len(slot["question"]) > 200:
+            add(slot, "문제 글자 너무 길어")
+        if len(slot["keyScene"]) > 60:
+            add(slot, "핵심 장면 너무 길어")
+        player = key_player(slot["keyScene"])
+        if slot["type"] in MASKED_TYPES and player and player in slot["question"]:
+            add(slot, "주인공 이름 안 가려졌어")
+        if slot["type"] in MASKED_TYPES:
+            for name in re.findall(r"([가-힣]{2,4})[0-9]+호", slot["question"]):
+                if name != player:
+                    add(slot, "다른 선수 이름 새어 나왔어")
+                    break
+        if slot["type"] == "동선" and "만루" in slot["keyScene"]:
+            add(slot, "동선 정답 애매해")
+        if slot["type"] == "동선" and "홈런" in slot["keyScene"] and "루서" in slot["keyScene"]:
+            add(slot, "동선 정답 애매해")
+        if slot["type"] == "네컷 분리":
+            pieces = slot.get("pieces") or []
+            if len(pieces) != 4 or len(set(pieces)) != 4 or any(not p for p in pieces):
+                add(slot, "네컷 조각 이상해")
+        if slot["type"] == "셔플":
+            cards = slot.get("cards") or []
+            if len(cards) != 10:
+                add(slot, "카드 10장 아니야")
+            for choice in slot["choices"]:
+                if choice != slot["answer"] and can_make(choice, cards):
+                    add(slot, "카드로 다른 선지도 만들 수 있어")
+                    break
+        if slot["type"] in ["비디오 판독", "동선"] and slot["answer"] == slot["keyScene"]:
+            for choice in slot["choices"]:
+                if choice != slot["answer"] and key_player(choice) == player and player:
+                    add(slot, "선지 장면 주인공 똑같아")
+                    break
+    return issues
+
 def main():
     with open("materials.json", encoding="utf-8") as f:
         data = json.load(f)
     years = data.get("years") or {}
     slots = pick_slots(years)
-    print("전체 자리", len(slots), "개예요", flush=True)
-    made_easy = build_easy(slots, years)
-    print("쉬운 유형", made_easy, "문제 만들었어요", flush=True)
-    made_text = build_text(slots, years)
-    print("글자 틀 유형", made_text, "문제 만들었어요", flush=True)
-    made_hard = build_hard(slots, years)
-    print("인터뷰 판독 동선", made_hard, "문제 만들었어요", flush=True)
-    print("문제 다 합치면", made_easy + made_text + made_hard, "문제예요", flush=True)
+    build_easy(slots, years)
+    build_text(slots, years)
+    build_hard(slots, years)
+    print("검사할 문제", len(slots), "문제예요", flush=True)
     for type_name in TYPES:
         count = sum(1 for s in slots if s["type"] == type_name and s["question"])
         print(type_name, count, "문제예요", flush=True)
-    bad_choices = [s for s in slots if s["question"] and len(s["choices"]) != 4]
-    print("선지 4개 아닌 문제", len(bad_choices), "개예요", flush=True)
-    bad_answer = [s for s in slots if s["question"] and s["choices"][s["answerIndex"]] != s["answer"]]
-    print("정답 자리 틀린 문제", len(bad_answer), "개예요", flush=True)
-    dup_choices = [s for s in slots if s["question"] and len(set(s["choices"])) != 4]
-    print("선지 겹치는 문제", len(dup_choices), "개예요", flush=True)
-    empty = [s for s in slots if not s["question"]]
-    print("빈 문제", len(empty), "개예요", flush=True)
-    for type_name in HARD_TYPES:
-        slot = next(s for s in slots if s["type"] == type_name)
-        print("보기 문제", slot["id"], slot["question"], flush=True)
-        print("보기 선지", slot["choices"], "정답", slot["answer"], flush=True)
-    output = {
-        "updatedAt": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
-        "total": len(slots),
-        "slots": slots,
-    }
-    with open("candidates.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=1)
-    print("candidates.json 저장 완료예요", flush=True)
+    for year in YEARS:
+        count = sum(1 for s in slots if s["year"] == int(year) and s["question"])
+        print(year, "년 문제", count, "문제예요", flush=True)
+    issues = inspect(slots, years)
+    print("이상한 문제", len(issues), "개예요", flush=True)
+    print("통과 문제", len(slots) - len(issues), "개예요", flush=True)
+    reasons = {}
+    for reason_list in issues.values():
+        for reason in reason_list:
+            reasons[reason] = reasons.get(reason, 0) + 1
+    for reason in sorted(reasons):
+        print("이상한 이유", reason, reasons[reason], "개예요", flush=True)
+    shown = 0
+    for slot in slots:
+        if slot["id"] in issues and shown < 20:
+            print("이상한 문제 보기", slot["id"], ", ".join(issues[slot["id"]]), flush=True)
+            print("문제 글자", slot["question"][:160], flush=True)
+            shown += 1
+    print("검사 끝났어요 위에서부터 사진 보내주세요", flush=True)
 
 if __name__ == "__main__":
     main()
