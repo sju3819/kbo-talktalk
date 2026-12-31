@@ -1,4 +1,4 @@
-# KBO 톡톡 재료 은행 상세 채우기 일꾼 18
+# KBO 톡톡 재료 은행 상세 채우기 일꾼 19
 # 표가 글자 안에 한 번 더 숨어 있어서 한 번 더 풀어요.
 # 보기 경기 읽히면 3677경기를 다 채워요.
 # 이미 채운 경기는 건너뛰어요. 다시 돌리면 못 채운 경기만 다시 해봐요.
@@ -166,6 +166,12 @@ def main():
     still = [g for g in all_games if needs_fill(g)]
     print("이번에 채운 경기", filled, "경기예요", flush=True)
     print("아직 빈칸인 경기", len(still), "경기예요", flush=True)
+    no_starter = [g for g in still if not (g.get("awayStarter") and g.get("homeStarter"))]
+    no_scene = [g for g in still if g.get("awayStarter") and g.get("homeStarter") and not g.get("keyScene")]
+    print("선발 빈칸", len(no_starter), "경기 핵심장면 빈칸", len(no_scene), "경기예요", flush=True)
+    for game in still[:30]:
+        print("빈칸 보기", game["date"], game["away"], game.get("awayScore"), "vs", game["home"], game.get("homeScore"),
+              "선발", game.get("awayStarter"), game.get("homeStarter"), "장면", game.get("keyScene"), flush=True)
     for year in sorted(years):
         games = years[year]
         ok = sum(1 for g in games if not needs_fill(g))
