@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KBO 톡톡</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, 'Malgun Gothic', sans-serif; background: #f2f6fb; color: #102a52; }
+  header { background: #102a52; color: #fff; padding: 20px 16px; }
+  header h1 { font-size: 28px; }
+  header p { margin-top: 6px; font-size: 14px; opacity: .85; }
+  main { max-width: 640px; margin: 0 auto; padding: 16px; }
+  h2 { font-size: 19px; margin: 18px 0 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 2px solid #102a52; background: #fff; color: #102a52; border-radius: 999px;
+          padding: 8px 14px; font-size: 14px; font-weight: bold; cursor: pointer; }
+  .chip.on { background: #102a52; color: #fff; }
+  .card { background: #fff; border-radius: 16px; padding: 16px; margin-top: 12px;
+          box-shadow: 0 2px 8px rgba(16,42,82,.08); }
+  .card a { color: #102a52; font-weight: bold; font-size: 16px; text-decoration: none; }
+  .card p { margin-top: 6px; font-size: 14px; color: #445; line-height: 1.5; }
+  .card .date { margin-top: 8px; font-size: 12px; color: #889; }
+  .empty { background: #fff; border-radius: 16px; padding: 24px 16px; margin-top: 12px;
+           text-align: center; color: #667; font-size: 15px; line-height: 1.6; }
+  .quiz { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  .quiz button { border: 0; border-radius: 16px; padding: 20px 6px; font-size: 15px;
+                 font-weight: bold; color: #fff; cursor: pointer; }
+  .q1 { background: #1d7a43; } .q2 { background: #d64541; } .q3 { background: #ffb703; color: #102a52 !important; }
+  .quiz small { display: block; margin-top: 6px; font-weight: normal; font-size: 12px; opacity: .9; }
+  footer { text-align: center; color: #889; font-size: 12px; padding: 24px 16px 40px; }
+  #quizScreen { display: none; }
+  .qtop { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; }
+  .qtype { background: #102a52; color: #fff; border-radius: 999px; padding: 6px 14px; font-weight: bold; font-size: 14px; }
+  .qstars { color: #ffb703; font-size: 17px; letter-spacing: 2px; }
+  .qprog { color: #667; font-size: 13px; margin-top: 10px; }
+  .qbox { background: #fff; border-radius: 16px; padding: 20px 16px; margin-top: 12px;
+          box-shadow: 0 2px 8px rgba(16,42,82,.08); font-size: 17px; line-height: 1.65; white-space: pre-wrap; }
+  .opt { display: block; width: 100%; text-align: left; background: #fff; border: 2px solid #d5deeb;
+         border-radius: 14px; padding: 15px; margin-top: 10px; font-size: 16px; cursor: pointer; color: #102a52; }
+  .opt.right { border-color: #1d7a43; background: #e7f6ec; font-weight: bold; }
+  .opt.wrong { border-color: #d64541; background: #fdecea; }
+  .opt:disabled { cursor: default; }
+  .bigbtn { display: block; width: 100%; border: 0; border-radius: 14px; padding: 16px;
+            background: #102a52; color: #fff; font-size: 16px; font-weight: bold; cursor: pointer; margin-top: 14px; }
+  .subbtn { display: block; width: 100%; border: 2px solid #102a52; border-radius: 14px; padding: 13px;
+            background: #fff; color: #102a52; font-size: 15px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+  .explain { background: #fff8e1; border-radius: 14px; padding: 16px; margin-top: 14px; font-size: 15px; line-height: 1.65; }
+  .explain a { color: #102a52; font-weight: bold; }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚾ KBO 톡톡</h1>
+  <p id="today"></p>
+</header>
+<main>
+  <div id="homeScreen">
+    <h2>퀴즈</h2>
+    <div class="quiz">
+      <button class="q1" onclick="startQuiz('일일 퀴즈',5)">일일 퀴즈<small>자동 문제 5개</small></button>
+      <button class="q2" onclick="startGichul()">기출 퀴즈<small>기출 문제 100개</small></button>
+      <button class="q3" onclick="startQuiz('라이브 퀴즈',10)">라이브 퀴즈<small>자동 문제 10개</small></button>
+    </div>
+    <h2>실시간 KBO 소식</h2>
+    <div class="chips" id="chips"></div>
+    <div id="news"><div class="empty">뉴스 불러오는 중이야...</div></div>
+  </div>
+
+  <div id="quizScreen">
+    <div class="qtop"><span class="qtype" id="qType"></span><span class="qstars" id="qStars"></span></div>
+    <div class="qprog" id="qProg"></div>
+    <div class="qbox" id="qBox"></div>
+    <div id="qHints"></div>
+    <div id="qOpts"></div>
+    <div id="qExplain"></div>
+    <button class="bigbtn" id="qNext" style="display:none" onclick="nextQ()">다음 문제</button>
+    <button class="subbtn" onclick="goHome()">그만 풀고 홈으로</button>
+  </div>
+</main>
+<footer>KBO 톡톡 · 제목과 짧은 요약만 보여주고 원문 링크로 연결해</footer>
+
+<script>
+const CATS = ["경기 결과","순위·기록","선수 소식","이적·FA·트레이드","부상·복귀","구단 소식","응원·팬·구장","룰·역사·레전드"];
+const TEAMS = ["롯데","한화","삼성","두산","KIA","LG","KT","SSG","NC","키움"];
+const TYPES = ["셔플","네컷 분리","인터뷰","비디오 판독","유추","소거","A3B1","동선","경기 상황","다섯 고개"];
+const BANK = []; /* 인터뷰, 비디오 판독, 동선 문제 은행은 2단계에서 여기에 넣어 */
+let cur = CATS[0], data = null, pool = [];
+
+const now = new Date();
+const days = ["일요일","월요일","화요일","수요일","목요일","금요일","토요일"];
+document.getElementById("today").textContent =
+  now.getFullYear() + "년 " + (now.getMonth()+1) + "월 " + now.getDate() + "일 " + days[now.getDay()];
+
+function shuffle(a){ a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function bankSoon(){ alert("기출 퀴즈는 문제 은행 파일 붙이는 2단계에서 열려."); }
+
+function drawChips(){
+  document.getElementById("chips").innerHTML = CATS.map(c =>
+    '<button class="chip' + (c===cur ? ' on' : '') + '" onclick="pickCat(\'' + c + '\')">' + c + '</button>'
+  ).join("");
+}
+function pickCat(c){ cur = c; drawChips(); drawNews(); }
+
+function drawNews(){
+  const box = document.getElementById("news");
+  const list = (data && data.categories && data.categories[cur]) || [];
+  if(!list.length){
+    box.innerHTML = '<div class="empty">아직 이 카테고리 뉴스가 없어.<br>뉴스 일꾼을 붙이면 여기에 자동으로 떠.</div>';
+    return;
+  }
+  box.innerHTML = list.slice(0,5).map(n =>
+    '<div class="card"><a href="' + n.link + '" target="_blank" rel="noopener">' + esc(n.title) + '</a>' +
+    (n.summary ? '<p>' + esc(n.summary) + '</p>' : '') +
+    '<div class="date">' + esc(n.date || '') + (n.source ? ' · ' + esc(n.source) : '') + '</div></div>'
+  ).join("");
+}
+
+async function loadNews(){
+  try{
+    const r = await fetch("news.json?t=" + Date.now(), {cache:"no-store"});
+    data = await r.json();
+  }catch(e){ data = null; }
+  pool = [];
+  if(data && data.categories){
+    CATS.forEach(c => (data.categories[c]||[]).forEach(n => pool.push(Object.assign({cat:c}, n))));
+  }
+  drawNews();
+}
+drawChips();
+loadNews();
+setInterval(loadNews, 5 * 60 * 1000);
+
+/* ---------- 퀴즈 엔진 ---------- */
+let quiz = null;
+
+function teamOf(n){
+  const t = TEAMS.filter(team => (n.title||"").includes(team));
+  return t.length ? t[0] : null;
+}
+function teamOptions(answer){
+  return shuffle([answer].concat(shuffle(TEAMS.filter(t => t !== answer)).slice(0,3)));
+}
+function usedIds(){
+  try{ return JSON.parse(localStorage.getItem("kboUsed") || "[]"); }catch(e){ return []; }
+}
+function markUsed(id){
+  const u = usedIds(); u.push(id);
+  localStorage.setItem("kboUsed", JSON.stringify(u.slice(-300)));
+}
+function fresh(list){
+  const u = usedIds();
+  const f = list.filter(n => !u.includes(n.title));
+  return f.length ? f : list;
+}
+function stars(n){ return "★".repeat(n) + "☆".repeat(5-n); }
+
+function makeQ(type){
+  const withTeam = fresh(pool.filter(n => teamOf(n) && n.date));
+  if(type === "셔플" && withTeam.length){
+    const n = pick(withTeam), team = teamOf(n);
+    let mixed = shuffle(team.split("")).join("");
+    if(mixed === team) mixed = team.split("").reverse().join("");
+    return {type, star:2, id:n.title,
+      ask:"글자를 섞어 놓았어요. 원래 팀 이름은 무엇일까요?\n\n[ " + mixed + " ]",
+      opts:teamOptions(team).map(t => t + "이다"), answer:team + "이다", news:n};
+  }
+  if(type === "네컷 분리" && pool.length >= 4){
+    const n = pick(fresh(pool.filter(x => x.date)));
+    const opts = shuffle([n.cat].concat(shuffle(CATS.filter(c => c !== n.cat)).slice(0,3)));
+    return {type, star:3, id:n.title,
+      ask:"네 칸 중 하나가 가려져 있어요. 가려진 카테고리는 무엇일까요?\n\n제목: " + n.title +
+          "\n날짜: " + n.date + "\n출처: " + (n.source||"뉴스") + "\n카테고리: [ ? ]",
+      opts:opts.map(c => c + "이다"), answer:n.cat + "이다", news:n};
+  }
+  if((type === "유추" || type === "경기 상황") && withTeam.length){
+    const list = type === "경기 상황" ? withTeam.filter(n => n.cat === "경기 결과") : withTeam;
+    if(list.length){
+      const n = pick(list), team = teamOf(n);
+      const blank = n.title.split(team).join("○○");
+      return {type, star:type === "경기 상황" ? 3 : 4, id:n.title,
+        ask:(type === "경기 상황"
+              ? "실제 경기 뉴스 제목이에요. ○○에 들어갈 팀은 어디일까요?\n\n"
+              : "뉴스 제목을 보고 ○○에 들어갈 팀을 유추해 보세요.\n\n") + blank,
+        opts:teamOptions(team).map(t => t + "이다"), answer:team + "이다", news:n};
+    }
+  }
+  if(type === "소거" && pool.length >= 4){
+    const cats = CATS.filter(c => (data.categories[c]||[]).length >= 3);
+    if(cats.length){
+      const main = pick(cats);
+      const others = CATS.filter(c => c !== main && (data.categories[c]||[]).length);
+      if(others.length){
+        const three = shuffle(data.categories[main]).slice(0,3);
+        const one = pick(data.categories[pick(others)]);
+        const titles = shuffle(three.map(x => x.title).concat([one.title]));
+        return {type, star:4, id:one.title,
+          ask:"네 개 뉴스 중 카테고리가 다른 하나는 무엇일까요? 하나씩 소거해 보세요.",
+          opts:titles.map(t => t + "이다"), answer:one.title + "이다", news:one};
+      }
+    }
+  }
+  if(type === "A3B1" && withTeam.length >= 4){
+    const byTeam = {};
+    withTeam.forEach(n => { const t = teamOf(n); (byTeam[t] = byTeam[t] || []).push(n); });
+    const big = TEAMS.filter(t => (byTeam[t]||[]).length >= 3);
+    if(big.length){
+      const main = pick(big);
+      const rest = withTeam.filter(n => teamOf(n) !== main);
+      if(rest.length){
+        const three = shuffle(byTeam[main]).slice(0,3);
+        const one = pick(rest);
+        const titles = shuffle(three.map(x => x.title).concat([one.title]));
+        return {type, star:4, id:one.title,
+          ask:"세 개는 같은 팀 뉴스이고 하나만 다른 팀 뉴스예요. 다른 하나는 무엇일까요?",
+          opts:titles.map(t => t + "이다"), answer:one.title + "이다", news:one};
+      }
+    }
+  }
+  if(type === "다섯 고개" && withTeam.length){
+    const n = pick(withTeam), team = teamOf(n);
+    const blank = n.title.split(team).join("○○");
+    const half = blank.slice(0, Math.max(4, Math.floor(blank.length/2))) + "...";
+    return {type, star:5, id:n.title,
+      ask:"힌트를 하나씩 열어보며 ○○ 팀을 맞혀 보세요.",
+      hints:["카테고리는 " + n.cat + "예요.",
+             "날짜는 " + n.date + "예요.",
+             "출처는 " + (n.source||"뉴스") + "예요.",
+             "제목 앞부분은 \"" + half + "\"예요.",
+             "제목 전체는 \"" + blank + "\"예요."],
+      opts:teamOptions(team).map(t => t + "이다"), answer:team + "이다", news:n};
+  }
+  const bank = BANK.filter(q => q.type === type);
+  if(bank.length) return pick(bank);
+  return null;
+}
+
+let hintTimers = [];
+function clearHintTimers(){
+  hintTimers.forEach(t => clearTimeout(t));
+  hintTimers = [];
+}
+async function startGichul(){
+  let list = [];
+  try{
+    const r = await fetch("questions.json?t=" + Date.now(), {cache:"no-store"});
+    const data = await r.json();
+    list = data.gichul || [];
+  }catch(e){ list = []; }
+  if(list.length < 10){ alert("기출 문제를 못 불러왔어. 조금 뒤에 다시 눌러줘."); return; }
+  const qs = shuffle(list).slice(0, 10).map(s => ({
+    id: s.id,
+    type: s.type,
+    star: s.stars || 3,
+    ask: s.question,
+    opts: s.choices,
+    answer: s.answer,
+    hint30: s.hint30 || "",
+    hint45: s.hint45 || "",
+    info: s.date + " " + s.away + " vs " + s.home + " · " + s.keyScene
+  }));
+  quiz = {name:"기출 퀴즈", qs, i:0, score:0, hint:0};
+  document.getElementById("homeScreen").style.display = "none";
+  document.getElementById("quizScreen").style.display = "block";
+  window.scrollTo(0,0);
+  showQ();
+}
+
+async function startQuiz(name, count){
+  if(!pool.length) await loadNews();
+  if(pool.length < 4){ alert("아직 뉴스 재료가 부족해. 뉴스 일꾼이 한 번 더 돌고 나서 다시 눌러줘."); return; }
+  const order = shuffle(TYPES);
+  const qs = [];
+  let guard = 0;
+  while(qs.length < count && guard < 200){
+    guard++;
+    const type = order[qs.length % order.length];
+    if(qs.length && qs[qs.length-1].type === type) continue;
+    const q = makeQ(type);
+    if(q && !qs.some(x => x.id === q.id)){ qs.push(q); markUsed(q.id); }
+    else order.push(order.shift());
+  }
+  if(!qs.length){ alert("문제를 만들 재료가 부족해. 조금 뒤에 다시 눌러줘."); return; }
+  quiz = {name, qs, i:0, score:0, hint:0};
+  document.getElementById("homeScreen").style.display = "none";
+  document.getElementById("quizScreen").style.display = "block";
+  window.scrollTo(0,0);
+  showQ();
+}
+
+function showQ(){
+  clearHintTimers();
+  const q = quiz.qs[quiz.i];
+  quiz.hint = 0;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qStars").textContent = stars(q.star || 3);
+  document.getElementById("qProg").textContent =
+    quiz.name + " · " + (quiz.i+1) + " / " + quiz.qs.length + "문제 · 맞힌 개수 " + quiz.score;
+  document.getElementById("qBox").textContent = q.ask;
+  document.getElementById("qExplain").innerHTML = "";
+  document.getElementById("qNext").style.display = "none";
+  const hints = document.getElementById("qHints");
+  hints.innerHTML = q.hints
+    ? '<button class="subbtn" onclick="openHint()">힌트 열기 (0 / 5)</button><div id="hintList"></div>'
+    : (q.hint30 ? '<div class="explain">힌트는 30초, 45초에 나와.</div><div id="hintList"></div>' : "");
+  if(q.hint30){
+    hintTimers.push(setTimeout(() => {
+      const box = document.getElementById("hintList");
+      if(box) box.innerHTML += '<div class="explain">30초 힌트: ' + esc(q.hint30) + '</div>';
+    }, 30000));
+  }
+  if(q.hint45){
+    hintTimers.push(setTimeout(() => {
+      const box = document.getElementById("hintList");
+      if(box) box.innerHTML += '<div class="explain">45초 힌트: ' + esc(q.hint45) + '</div>';
+    }, 45000));
+  }
+  document.getElementById("qOpts").innerHTML = q.opts.map((o, idx) =>
+    '<button class="opt" onclick="answer(' + idx + ')">' + "①②③④"[idx] + " " + esc(o) + '</button>'
+  ).join("");
+}
+
+function speak(text){
+  try{
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ko-KR";
+    const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith("ko"));
+    if(v) u.voice = v;
+    speechSynthesis.resume();
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function openHint(){
+  const q = quiz.qs[quiz.i];
+  if(quiz.hint >= q.hints.length) return;
+  const text = q.hints[quiz.hint];
+  quiz.hint++;
+  document.getElementById("hintList").innerHTML +=
+    '<div class="explain">' + quiz.hint + "번째 고개: " + esc(text) + "</div>";
+  const btn = document.querySelector("#qHints .subbtn");
+  if(btn) btn.textContent = "힌트 열기 (" + quiz.hint + " / 5)";
+  speak(text);
+}
+
+function answer(idx){
+  clearHintTimers();
+  const q = quiz.qs[quiz.i];
+  const btns = document.querySelectorAll(".opt");
+  btns.forEach((b, i) => {
+    b.disabled = true;
+    if(q.opts[i] === q.answer) b.classList.add("right");
+    else if(i === idx) b.classList.add("wrong");
+  });
+  const right = q.opts[idx] === q.answer;
+  if(right) quiz.score++;
+  document.getElementById("qProg").textContent =
+    quiz.name + " · " + (quiz.i+1) + " / " + quiz.qs.length + "문제 · 맞힌 개수 " + quiz.score;
+  document.getElementById("qExplain").innerHTML =
+    '<div class="explain">' + (right ? "정답이에요! 🎉" : "아쉬워요. 정답은 " + esc(q.answer)) +
+    (q.info ? '<br>' + esc(q.info) : "") +
+    (q.news ? '<br>원문 뉴스: <a href="' + q.news.link + '" target="_blank" rel="noopener">' +
+              esc(q.news.title) + "</a><br>" + esc(q.news.date || "") +
+              (q.news.source ? " · " + esc(q.news.source) : "") : "") + "</div>";
+  const next = document.getElementById("qNext");
+  next.textContent = quiz.i + 1 >= quiz.qs.length ? "결과 보기" : "다음 문제";
+  next.style.display = "block";
+}
+
+function nextQ(){
+  if(quiz.i + 1 >= quiz.qs.length){
+    document.getElementById("qType").textContent = "결과";
+    document.getElementById("qStars").textContent = "";
+    document.getElementById("qProg").textContent = quiz.name + " 끝";
+    document.getElementById("qBox").textContent =
+      quiz.qs.length + "문제 중 " + quiz.score + "문제 맞혔어요!";
+    document.getElementById("qHints").innerHTML = "";
+    document.getElementById("qOpts").innerHTML = "";
+    document.getElementById("qExplain").innerHTML =
+      '<div class="explain">같은 문제는 다시 안 나오게 기억해 두었어요. 새 뉴스가 쌓이면 새 문제도 늘어나요.</div>';
+    document.getElementById("qNext").style.display = "none";
+    return;
+  }
+  quiz.i++;
+  showQ();
+  window.scrollTo(0,0);
+}
+
+function goHome(){
+  clearHintTimers();
+  document.getElementById("quizScreen").style.display = "none";
+  document.getElementById("homeScreen").style.display = "block";
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
