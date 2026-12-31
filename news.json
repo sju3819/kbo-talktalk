@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 23:04",
+  "updatedAt": "2026-12-31 23:54",
   "categories": {
     "경기 결과": [
       {
@@ -70,6 +70,20 @@
     ],
     "선수 소식": [
       {
+        "title": "[프로농구 안양전적] 정관장 100-64 삼성",
+        "summary": "◇ 31일 전적(안양 정관장 아레나)",
+        "link": "https://www.yna.co.kr/view/AKR20261231168500007",
+        "date": "2026년 12월 31일 23:21",
+        "source": "연합뉴스"
+      },
+      {
+        "title": "[신년기획] 한국 야구, '일본·대만 뚫고' LA 올림픽 갈 수 있나? 직행은 어렵다…프리미어12 참가국 확대가 변수",
+        "summary": "[신년기획] 한국 야구, '일본·대만 뚫고' LA 올림픽 갈 수 있나? 직행은 어렵다…프리미어12 참가국 확대가 변수 www.xportsnews.com",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uVENpYXJoYnA0aFpsMTk5QjRHR1VFc2wxcWQ4ZnlTS204dkhERVJOajFvSk1CSXdCdE5kdUFrdFZlZjZKMk5kN3RocGRGdjNHSm5ZdQ?oc=5",
+        "date": "2026년 12월 31일 22:38",
+        "source": "www.xportsnews.com"
+      },
+      {
         "title": "'시속 136㎞' 만취 질주…전 야구선수 이용규, 징역형 집유 확정",
         "summary": "'시속 136㎞' 만취 질주…전 야구선수 이용규, 징역형 집유 확정 머니투데이",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QaTN2RlktV3Y0cWlyQnBMUzFTRW0wYlVqSUcxLWtwcVRlVGFfLW53Snk2S2lLR3RJd1g1SlAyM0NLM1B6elFGd0txVWl3cDVrOHNZR3ZPNWN5d0NmbE1FMkFEZnhtNzUtVExV0gFwQVVfeXFMTlhidXZiUjlPcmliT0R4Zm5ES08wZGlkdHdIblkyclpsV2RRT3o3ZGdZT1VvTUJzVmZScEk3dDg4UXhRWFlPNXJNN3R5czdSVmtHMEdVY0NLRERFQnZGMzZVRFV3dlgwcXRWNkw4aTdFVw?oc=5",
@@ -84,25 +98,11 @@
         "source": "경기일보"
       },
       {
-        "title": "[신년기획] LG 5강 못 간다? 기자 6人 예상 일치…삼성-KT-KIA-두산 가을야구 전망",
-        "summary": "[신년기획] LG 5강 못 간다? 기자 6人 예상 일치…삼성-KT-KIA-두산 가을야구 전망 www.xportsnews.com",
+        "title": "[신년기획] LG 트윈스 '5강' 못 간다? 기자 6人 예상 일치…삼성-KT-KIA-두산 가을야구 전망",
+        "summary": "[신년기획] LG 트윈스 '5강' 못 간다? 기자 6人 예상 일치…삼성-KT-KIA-두산 가을야구 전망 www.xportsnews.com",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YNTBncDZrT3dIQndVdUloWERLOERObG9DY3podmE1eXNsYXdPLUExVGlfZXQxR0xubjlqRVllNXZMSDkyOFhMSG9HUEFBNEVleEZpVg?oc=5",
         "date": "2026년 12월 31일 21:10",
         "source": "www.xportsnews.com"
-      },
-      {
-        "title": "롯데 자이언츠, 2034년부터 돔에서 경기한다",
-        "summary": "롯데 자이언츠, 2034년부터 돔에서 경기한다 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56SGlUZkpGc29wUFNPWVZqMVdIMnJFb2JXT2tiOVBOSUxTNVdsOGtmLXJHMXMydXRhNFdkZ1Q1bU9lUGZLakp3eGoyZWRhVEZXdm5yR2ppaUZRZWR3Q19LeTdDLTJxSjk3dmlzTzkzT2tBUQ?oc=5",
-        "date": "2026년 12월 31일 20:59",
-        "source": "한겨레"
-      },
-      {
-        "title": "’마흔, 내 나이가 어때서’…프로야구, 달라진 시선",
-        "summary": "’마흔, 내 나이가 어때서’…프로야구, 달라진 시선 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ETjVrMDNScjI4OEVRQ2NOZ085X1p5LUtNdGhyM0hXT3RxWmpkVDI4blNMZ081dlg1V1NHY1ZhVUd1dk43dE0wZ1BwNFVTMWQyT3VzUTdrWUd5a253S0VnM25GcVRyOWc?oc=5",
-        "date": "2026년 12월 31일 20:24",
-        "source": "연합뉴스TV"
       }
     ],
     "이적·FA·트레이드": [
