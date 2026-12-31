@@ -1,9 +1,11 @@
-# KBO 톡톡 기출 문제 보기 출력 일꾼 8
-# 유형마다 1문제씩 눈으로 볼 수 있게 찍어요.
+# KBO 톡톡 기출 문제 확정 저장 일꾼 9
+# 통과한 100문제를 questions.json 기출 칸에 넣어요.
 
 import json
+import os
 import random
 import re
+import subprocess
 from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
@@ -404,6 +406,50 @@ def inspect(slots, years):
                     break
     return issues
 
+def load_questions():
+    for path in ["questions.json", "Questions.json"]:
+        if os.path.exists(path):
+            try:
+                with open(path, encoding="utf-8") as f:
+                    data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+            except Exception:
+                pass
+    return {"daily": [], "gichul": [], "live": {"lotte": [], "lg": []},
+            "liveReserve": {"lotte": [], "lg": []}}
+
+def save_questions(slots):
+    data = load_questions()
+    data["gichul"] = slots
+    data.setdefault("daily", [])
+    data.setdefault("live", {"lotte": [], "lg": []})
+    data.setdefault("liveReserve", {"lotte": [], "lg": []})
+    with open("questions.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    if os.path.exists("Questions.json"):
+        os.remove("Questions.json")
+        print("대문자 Questions.json 지웠어요", flush=True)
+    return data
+
+def push_files():
+    try:
+        subprocess.run(["git", "config", "user.name", "github-actions"], check=True)
+        subprocess.run(["git", "config", "user.email", "github-actions@github.com"], check=True)
+        subprocess.run(["git", "add", "-A", "questions.json", "candidates.json", "Questions.json"], check=False)
+        status = subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True)
+        print("바뀐 파일", status.stdout.strip() or "없어요", flush=True)
+        if not status.stdout.strip():
+            print("저장소에 올리기 이미 최신이에요", flush=True)
+            return True
+        subprocess.run(["git", "commit", "-m", "기출 문제 100개 확정"], check=True)
+        subprocess.run(["git", "push"], check=True)
+        print("저장소에 올리기 성공이에요", flush=True)
+        return True
+    except Exception as error:
+        print("저장소에 올리기 실패예요", error, flush=True)
+        return False
+
 def main():
     with open("materials.json", encoding="utf-8") as f:
         data = json.load(f)
@@ -417,16 +463,9 @@ def main():
     issues = inspect(slots, years)
     print("이상한 문제", len(issues), "개예요", flush=True)
     print("통과 문제", len(slots) - len(issues), "개예요", flush=True)
-    for type_name in TYPES:
-        slot = next(s for s in slots if s["type"] == type_name)
-        print("보기 문제", slot["id"], flush=True)
-        print("문제", slot["question"], flush=True)
-        for index, choice in enumerate(slot["choices"], start=1):
-            print("선지", index, choice, flush=True)
-        print("정답", slot["answerIndex"] + 1, "번", slot["answer"], flush=True)
-        if slot["type"] == "동선":
-            print("30초 힌트", slot.get("hint30", ""), flush=True)
-            print("45초 힌트", slot.get("hint45", ""), flush=True)
+    if issues:
+        print("이상한 문제 있어서 확정 안 해요", flush=True)
+        return
     output = {
         "updatedAt": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "total": len(slots),
@@ -434,8 +473,16 @@ def main():
     }
     with open("candidates.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=1)
-    print("candidates.json 저장 완료예요", flush=True)
-    print("보기 끝났어요 위에서부터 사진 보내주세요", flush=True)
+    save_questions(slots)
+    print("questions.json 기출 문제", len(slots), "개 넣었어요", flush=True)
+    for type_name in TYPES:
+        count = sum(1 for s in slots if s["type"] == type_name)
+        print(type_name, count, "문제예요", flush=True)
+    for year in YEARS:
+        count = sum(1 for s in slots if s["year"] == int(year))
+        print(year, "년 문제", count, "문제예요", flush=True)
+    push_files()
+    print("확정 끝났어요 위에서부터 사진 보내주세요", flush=True)
 
 if __name__ == "__main__":
     main()
