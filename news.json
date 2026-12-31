@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 00:37",
+  "updatedAt": "2027-01-01 01:27",
   "categories": {
     "경기 결과": [
       {
@@ -114,6 +114,20 @@
     ],
     "이적·FA·트레이드": [
       {
+        "title": "이렇게 미친 FA 타이밍 또 있을까…한화 KS 1승 영웅의 시련, 아직도 계약 소식 없을줄 누가 알았나",
+        "summary": "이렇게 미친 FA 타이밍 또 있을까…한화 KS 1승 영웅의 시련, 아직도 계약 소식 없을줄 누가 알았나 SPOTV NEWS",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5panJOdnpYVVFxc3FIR2UzdUNCdElNSFkwM2VkWFIwcWJWT2hWUC13Wlp6ODc1R2ZnR2hReV9KSi1sR0lkcjdVS3F1NTBuUUFHSHdsaHpMQ3BtNnM1c1cyeWZ5S18tNDM4LW5PMkdNdHg?oc=5",
+        "date": "2027년 01월 01일 00:45",
+        "source": "SPOTV NEWS"
+      },
+      {
+        "title": "창단 멤버가 2026 버저비터라니! '최초' FA 1000억 시대까지 열었다…\"재계약 이유 없다, 처음부터 KT라고 생각했다\"",
+        "summary": "창단 멤버가 2026 버저비터라니! '최초' FA 1000억 시대까지 열었다…\"재계약 이유 없다, 처음부터 KT라고 생각했다\" 마이데일리",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zTGZrVEo4OGZOZmNyUjc2ZEFHNjkzS1hrMXN2UlpwcEpkZkFscDFoM2E1aU1IUlBCMnJoNTBMSHAtR0EzU1VUQUVQRU9zbVEzVE56a0d3VHlUZy04cjVtV2F4cHZKZw?oc=5",
+        "date": "2027년 01월 01일 00:41",
+        "source": "마이데일리"
+      },
+      {
         "title": "KT 유니폼 그대로! 김민혁, 4년 최대 20억원에 FA 도장 찍었다",
         "summary": "KT 유니폼 그대로! 김민혁, 4년 최대 20억원에 FA 도장 찍었다 STN SPORTS",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JU2pPZDRkNjV1NS1vd19odk5VVnF3OGQwMW94NnBVQnhaTmIwYnc0Z1FzNWNFREJJdHNtcGtaNmlqcjdnR21adm5oaTRaUUMtczMtYUlPbVExdDZhOXZLb2lVY3ZLdHUwa1FMcXFnbw?oc=5",
@@ -133,20 +147,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ra2JVTkhhT1MzdHRVX3BiajFSZVJ1X1BqcWNhUTY0ZGNUeFJKaHpqdThEUHJXeUg0cFgtQk5VS3Z0aUZ2Sno3clNZNXo4eTFaNzg4?oc=5",
         "date": "2026년 12월 31일 16:34",
         "source": "매일경제"
-      },
-      {
-        "title": "프로야구 FA 총액 1천억 원 돌파…kt 김민혁 20억 원에 잔류",
-        "summary": "프로야구 FA 총액 1천억 원 돌파…kt 김민혁 20억 원에 잔류 SBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91NGJvNG94TDBxN1VWWXAwT0V1VV8yNkF6WEVwWTNER1pzM0RsVFVqZkEzUlBmM2Z5bHVndmpBZDZrR1lZMEJjM1E0bjg4LWsxRnRBdWZIRHA4QUJndlVERnNLSzN3eUlMTlE?oc=5",
-        "date": "2026년 12월 31일 16:13",
-        "source": "SBS 뉴스"
-      },
-      {
-        "title": "kt 김민혁 4년 20억에 잔류…프로야구 FA 시장 최초 1000억 돌파",
-        "summary": "kt 김민혁 4년 20억에 잔류…프로야구 FA 시장 최초 1000억 돌파 서울경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93c3VXeGV1dk81c2hTb2tIdTNNUWFMemhCdWx1ak9IN1BZSEpfaTF5TWNRNW5pUmhCelNaTElQOVFfWVpUVTBUWmY3TE8tazNpckHSAVNBVV95cUxOUUw5ZTY0WEwxeDJpR2FkZmpHaWJEYTBXMFRFMk9uZFZSMUtCUS01MmVNakZzTWw4NzRJOGxfTlljT3dDbjM2bVV1YXZSdFBQQ0RYWQ?oc=5",
-        "date": "2026년 12월 31일 16:13",
-        "source": "서울경제"
       }
     ],
     "부상·복귀": [
@@ -174,13 +174,6 @@
     ],
     "구단 소식": [
       {
-        "title": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약",
-        "summary": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약 한국연예스포츠신문",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PN0ZsT3VWNEw4NERpZFBNTW1zc3dwNHh4YUZONUJJYUR4OTRfbllIMEpsMFRHdFVDc1NmU1FXU2pyYjNMT1NYM09XU2IyMmM3MkctbC1OV1EtOEktXzFNNkREQVdRQnNjVHc?oc=5",
-        "date": "2026년 12월 31일 21:22",
-        "source": "한국연예스포츠신문"
-      },
-      {
         "title": "[원클럽맨 동행]KT, 창단 멤버 김민혁과 4년 최대 20억 잔류 계약",
         "summary": "[원클럽맨 동행]KT, 창단 멤버 김민혁과 4년 최대 20억 잔류 계약 전국뉴스",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbWg0eUx3enJMWENHY1RfOENPRFJLaF9xQmc5ODlkdjgwZTNURXFjSXUtVjZzakpPdVVtcnozd3hNMG1fSzEtVF9xd0xDdDhfaTZoQVJqZmNJUWNseWJiMU5GUU4xZWhNd1QtN0dFUUc?oc=5",
@@ -202,6 +195,13 @@
         "source": "파이트타임즈"
       },
       {
+        "title": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약",
+        "summary": "NC, 김주원 이어 박건우도 잡았다...4년 최대 60억 원 계약 한국연예스포츠신문",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PN0ZsT3VWNEw4NERpZFBNTW1zc3dwNHh4YUZONUJJYUR4OTRfbllIMEpsMFRHdFVDc1NmU1FXU2pyYjNMT1NYM09XU2IyMmM3MkctbC1OV1EtOEktXzFNNkREQVdRQnNjVHc?oc=5",
+        "date": "2026년 12월 31일 14:42",
+        "source": "한국연예스포츠신문"
+      },
+      {
         "title": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다",
         "summary": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다 조선일보",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkdBcEVsWkNZbElGelhLRTFpZG9sREZWOUxoMnNiWTNmR2txRHlDbmVDakJfWVZhd1psRGo5UGVpVVVkTFRRZUJPa01kdGlrSW1oVzVOQjJWd3FkUDFjSzlOV0hDNk5wSjFGcGVQcHV5Vm9LZFdpMDc4ODRaN3ZzYzlzOA?oc=5",
@@ -210,6 +210,20 @@
       }
     ],
     "응원·팬·구장": [
+      {
+        "title": "간절히 원할 때는 외면하더니 이제와 생색내는 ‘구도’ 부산…20년 기다린 야구팬들은 허탈하다",
+        "summary": "간절히 원할 때는 외면하더니 이제와 생색내는 ‘구도’ 부산…20년 기다린 야구팬들은 허탈하다 MHN스포츠",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qNmt1MEtSRDBkVXhGNTZhM0pUdFJGRlJDOFg5Nlc4UDA3YUZGUE1HVWxZV1llUWtDVFpKbkwtNmpTRFc4b0ZTNlh0WkE1SjZqM2l3M0tMX1RyenpZeThGUGdZSQ?oc=5",
+        "date": "2027년 01월 01일 00:52",
+        "source": "MHN스포츠"
+      },
+      {
+        "title": "부산·인천에 2034년 복합형 돔구장… 야구·K팝 공연 함께 즐긴다",
+        "summary": "부산·인천에 2034년 복합형 돔구장… 야구·K팝 공연 함께 즐긴다 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2psRDNhc1ZhUDJvWGlwcm9ndklqbDkzQXhaM0VOZDl1dEQ3T1dXWVEtQmUxeGxJdHhIdDh1WWNLZExWZTUxS2U2ZWRjTXA2LTBORzFRQXVjMkZBVDl0clVTZExUTEZRZmpLMGZsMUgxX3YzVDh4THRhNE9WZUNzb0w4eHF1Zw?oc=5",
+        "date": "2027년 01월 01일 00:45",
+        "source": "조선일보"
+      },
       {
         "title": "'프로야구·K팝' 열기 담을 돔구장‥부산·인천 낙점",
         "summary": "'프로야구·K팝' 열기 담을 돔구장‥부산·인천 낙점 MBC 뉴스",
@@ -230,20 +244,6 @@
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnJDNWxPNllzWG9pMmtrZW44MTVtY2NuOXN4NzcxRzBxdXk0VGZDcXdOR3JZOGIwbE9qZm9mOGVJY3VOb1hBQ0xFQTJDOU1MYks2U0hHWkpFb3F4VF9nRWVsMmstRHRrLW1Fc0hQdVBMVExSbkhNR0RjcEl5Z9IBdEFVX3lxTE1ZcUhqWFk1SVYtTEw0emlJdnp6d0N0QVIwTlE2elV5a0pfTEVsbS1jdHpNNGtPdVFIbTRSZWFRQnVHc0lkeGdhWGZWdnBXY293NTNlYUgxQS1yWU9UT3NOUVcwQjA3OERDX19FVzd6VGVfc3pr?oc=5",
         "date": "2026년 12월 31일 16:13",
         "source": "오마이스타"
-      },
-      {
-        "title": "고척·청라·잠실에 부산까지…프로야구 '돔구장 시대' 열리나",
-        "summary": "고척·청라·잠실에 부산까지…프로야구 '돔구장 시대' 열리나 뉴시스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhZ1BvSmRQMTVybXdvS1YxeUVPS19MTmZHMFdZZ2xfbWo0N09qZFRpTGtDM2N0Tlg0bjZMeHdsbW12NC1zMkYyTDlPdkdnREh4MFhZUzUwWU5zSEV6TkM1b9IBeEFVX3lxTE9oaHBIdzE2am1aQlRMX0R4SHZxRTBpdjBwRDN2VlNUZmRudXlWblM4bmJEUWdOcUhYb0NoRHpfd3VIM0NfQ1pyQkhyWFQzQzV4akQwWWFSaXhHZG5QSG9sQnN6UHlWWVpab3B0UkNQejdtVGk3VnZ6Uw?oc=5",
-        "date": "2026년 12월 31일 16:00",
-        "source": "뉴시스"
-      },
-      {
-        "title": "프로야구 돔 구장 시대 도래",
-        "summary": "프로야구 돔 구장 시대 도래 스포츠경향",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oYlB4bkV1d0pmN3FEMzhpYklsR2hENzZLczRRTTZCV1ZCN0ZIV0JiRHBHWkh1OHlNZlNxNk5EXzVXVEJsM2xNMjVSeFpxX1Y0TGRzM29TM0hSQ1pxVlHSAWNBVV95cUxOV2RuR094OTNhcnUxTDFWSVpDMXVHdzN0RzluYWdfdzRaaEFuc2twNEFjajBJamlzN1VuOW1kSnNJMmYtMkxId1RvWE85VEJWV29PeDQ5cUl4dk9PR0tYU1ZTeFU?oc=5",
-        "date": "2026년 12월 31일 15:44",
-        "source": "스포츠경향"
       }
     ],
     "룰·역사·레전드": []
