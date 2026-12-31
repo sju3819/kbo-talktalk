@@ -1,104 +1,113 @@
-# KBO 톡톡 1단계 출처 검사표 일꾼
-# 기출 100문제마다 출처 이름 2개와 링크 2개 칸이 비어 있는지 세어.
-
 import json
 import os
 import subprocess
-from datetime import datetime, timezone, timedelta
 
-KST = timezone(timedelta(hours=9))
-TYPES = ["셔플", "네컷 분리", "인터뷰", "비디오 판독", "유추", "소거", "A3B1", "동선", "경기 상황", "다섯 고개"]
+# 1단계: 기출 문제마다 출처 칸을 만들고, 확인한 문제부터 출처를 채워.
+# 출처는 날짜, 두 팀, 점수, 정답 선수를 직접 확인한 기사만 넣어.
 
-def source_parts(question, index):
-    sources = question.get("sources") or []
-    if index < len(sources) and isinstance(sources[index], dict):
-        item = sources[index]
-        return item.get("name", ""), item.get("link", "") or item.get("url", "")
-    number = str(index + 1)
-    name = question.get("source" + number + "Name", "")
-    link = question.get("source" + number + "Link", "") or question.get("source" + number + "Url", "")
-    return name, link
+SOURCES = {
+    "셔플-2022-1": {
+        "source1Name": "연합뉴스",
+        "source1Url": "https://cb.yna.co.kr/gate/big5/m-cn.yna.co.kr/view/AKR20220517174800007",
+        "source2Name": "OSEN",
+        "source2Url": "http://www.osen.co.kr/article/G1111845262",
+    },
+    "셔플-2022-2": {
+        "source1Name": "OSEN",
+        "source1Url": "http://www.osen.co.kr/article/G1111842566",
+        "source2Name": "스포츠조선",
+        "source2Url": "https://www.sportschosun.com/baseball/2022-05-14/202205150100116000007894",
+    },
+}
 
-def clean(text):
-    return str(text or "").replace("|", "/").replace("\n", " ")
+FIELDS = ["source1Name", "source1Url", "source2Name", "source2Url"]
 
-def push_files():
-    try:
-        subprocess.run(["git", "config", "user.name", "github-actions"], check=True)
-        subprocess.run(["git", "config", "user.email", "github-actions@github.com"], check=True)
-        subprocess.run(["git", "add", "source-check.json", "source-check.md"], check=False)
-        status = subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True)
-        print("바뀐 파일", status.stdout.strip() or "없어", flush=True)
-        if not status.stdout.strip():
-            print("저장소에 올리기 이미 최신이야", flush=True)
-            return True
-        subprocess.run(["git", "commit", "-m", "1단계 출처 검사표"], check=True)
-        subprocess.run(["git", "push"], check=True)
-        print("저장소에 올리기 성공이야", flush=True)
-        return True
-    except Exception as error:
-        print("저장소에 올리기 실패야", error, flush=True)
-        return False
 
-def main():
-    with open("questions.json", encoding="utf-8") as f:
-        data = json.load(f)
-    questions = data.get("gichul") or []
-    rows = []
-    for question in questions:
-        name1, link1 = source_parts(question, 0)
-        name2, link2 = source_parts(question, 1)
-        blanks = [not name1, not link1, not name2, not link2].count(True)
-        rows.append({
-            "id": question.get("id", ""),
-            "type": question.get("type", ""),
-            "year": question.get("year", ""),
-            "date": question.get("date", ""),
-            "away": question.get("away", ""),
-            "home": question.get("home", ""),
-            "question": question.get("question", ""),
-            "answer": question.get("answer", ""),
-            "source1Name": name1,
-            "source1Link": link1,
-            "source2Name": name2,
-            "source2Link": link2,
-            "blankCount": blanks,
-            "status": "출처 필요해" if blanks else "출처 있어",
-        })
-    blank_questions = sum(1 for row in rows if row["blankCount"] > 0)
-    blank_total = sum(row["blankCount"] for row in rows)
-    output = {
-        "updatedAt": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
-        "total": len(rows),
-        "blankQuestions": blank_questions,
-        "blankTotal": blank_total,
-        "rows": rows,
-    }
-    with open("source-check.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=1)
-    lines = []
-    lines.append("# KBO 톡톡 1단계 출처 검사표")
-    lines.append("")
-    lines.append("기출 " + str(len(rows)) + "문제야. 출처 빈 문제는 " + str(blank_questions) + "문제야.")
-    lines.append("")
-    lines.append("| 번호 | 유형 | 연도 | 날짜 | 두 팀 | 출처 1 | 출처 2 | 빈칸 |")
-    lines.append("| --- | --- | --- | --- | --- | --- | --- | --- |")
-    for row in rows:
-        source1 = row["source1Name"] or "비어 있어"
-        source2 = row["source2Name"] or "비어 있어"
-        lines.append("| " + clean(row["id"]) + " | " + clean(row["type"]) + " | " + clean(row["year"]) + " | " + clean(row["date"]) + " | " + clean(row["away"]) + " vs " + clean(row["home"]) + " | " + clean(source1) + " | " + clean(source2) + " | " + str(row["blankCount"]) + " |")
-    with open("source-check.md", "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
-    print("기출 문제", len(rows), "개야", flush=True)
-    if len(rows) != 100:
-        print("주의해 기출이 100개가 아니야", flush=True)
-    for type_name in TYPES:
-        count = sum(1 for row in rows if row["type"] == type_name)
-        print(type_name, count, "문제야", flush=True)
-    print("출처 빈 문제", blank_questions, "개야", flush=True)
-    print("빈칸 총", blank_total, "개야", flush=True)
-    push_files()
-    print("검사표 끝났어 위에서부터 사진 보내줘", flush=True)
+def run(cmd):
+    print("+", " ".join(cmd))
+    subprocess.run(cmd, check=True)
 
-if __name__ == "__main__":
-    main()
+
+with open("questions.json", encoding="utf-8") as f:
+    data = json.load(f)
+
+gichul = data.get("gichul", [])
+
+for q in gichul:
+    for field in FIELDS:
+        if field not in q or q[field] is None:
+            q[field] = ""
+    found = SOURCES.get(q.get("id"))
+    if found:
+        q.update(found)
+
+with open("questions.json", "w", encoding="utf-8") as f:
+    json.dump(data, f, ensure_ascii=False, indent=1)
+    f.write("\n")
+
+rows = []
+for q in gichul:
+    filled = all(q.get(field) for field in FIELDS)
+    rows.append({
+        "id": q.get("id", ""),
+        "type": q.get("type", ""),
+        "year": q.get("year", ""),
+        "date": q.get("date", ""),
+        "away": q.get("away", ""),
+        "home": q.get("home", ""),
+        "source1Name": q.get("source1Name", ""),
+        "source1Url": q.get("source1Url", ""),
+        "source2Name": q.get("source2Name", ""),
+        "source2Url": q.get("source2Url", ""),
+        "sourceFilled": filled,
+    })
+
+with open("source-check.json", "w", encoding="utf-8") as f:
+    json.dump(rows, f, ensure_ascii=False, indent=1)
+    f.write("\n")
+
+filled_count = sum(1 for r in rows if r["sourceFilled"])
+empty_count = len(rows) - filled_count
+blank_cells = sum(1 for r in rows for field in FIELDS if not r[field])
+
+lines = []
+lines.append("# 기출 출처 검사표")
+lines.append("")
+lines.append(f"- 기출 문제: {len(rows)}개")
+lines.append(f"- 출처 다 찬 문제: {filled_count}개")
+lines.append(f"- 출처 빈 문제: {empty_count}개")
+lines.append(f"- 빈칸 총: {blank_cells}개")
+lines.append("")
+lines.append("| 문제 | 유형 | 연도 | 날짜 | 경기 | 출처 1 | 출처 2 |")
+lines.append("| --- | --- | --- | --- | --- | --- | --- |")
+for r in rows:
+    s1 = f"[{r['source1Name']}]({r['source1Url']})" if r["source1Name"] and r["source1Url"] else "빈칸"
+    s2 = f"[{r['source2Name']}]({r['source2Url']})" if r["source2Name"] and r["source2Url"] else "빈칸"
+    lines.append(f"| {r['id']} | {r['type']} | {r['year']} | {r['date']} | {r['away']} 대 {r['home']} | {s1} | {s2} |")
+lines.append("")
+
+with open("source-check.md", "w", encoding="utf-8") as f:
+    f.write("\n".join(lines))
+
+print(f"기출 문제 {len(rows)}개야")
+print(f"출처 다 찬 문제 {filled_count}개야")
+print(f"출처 빈 문제 {empty_count}개야")
+print(f"빈칸 총 {blank_cells}개야")
+for qid in SOURCES:
+    print(f"{qid} 출처 넣었어")
+
+if os.path.isdir(".git"):
+    run(["git", "config", "user.name", "github-actions[bot]"])
+    run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
+    run(["git", "add", "questions.json", "source-check.json", "source-check.md"])
+    diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
+    if diff.returncode == 0:
+        print("바뀐 거 없어")
+    else:
+        run(["git", "commit", "-m", "기출 출처 칸 추가와 첫 2문제 출처"])
+        run(["git", "push"])
+        print("저장소에 올렸어")
+else:
+    print("여기는 저장소가 아니야. 올리기는 건너뛰었어")
+
+print("출처 일꾼 끝났어")
