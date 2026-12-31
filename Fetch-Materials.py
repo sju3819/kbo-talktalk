@@ -1,6 +1,6 @@
-# KBO 톡톡 재료 은행 모으기 일꾼 5
-# KBO 공식 일정에서 2022년부터 2026년까지 경기 날짜, 두 팀, 점수, 구장을 가져와요.
-# 달마다 한 번씩, 다 해서 45번 가져와요.
+# KBO 톡톡 재료 은행 모으기 일꾼 6
+# KBO 공식 일정에서 2022년부터 2026년까지 정규시즌이랑 가을야구 경기를 가져와요.
+# 경기 날짜, 두 팀, 점수, 구장을 materials.json에 저장해요.
 # 선발투수와 핵심 장면은 빈칸으로 두고 다음 단계에서 채워요.
 
 import html
@@ -72,7 +72,7 @@ def stadium_name(raw, year):
         return "대전 한화생명 이글스파크"
     return STADIUM_SHORT.get(raw, raw)
 
-def parse_month(data, year):
+def parse_month(data, year, season_type):
     games = []
     current = None
     for row_obj in data.get("rows") or []:
@@ -107,6 +107,7 @@ def parse_month(data, year):
         games.append({
             "date": current.isoformat(),
             "year": year,
+            "seasonType": season_type,
             "away": away,
             "home": home,
             "awayScore": int(away_score),
@@ -121,10 +122,14 @@ def parse_month(data, year):
         })
     return games
 
-def fetch_month(year, month):
+def fetch_month(year, month, season_type):
+    if season_type == "정규시즌":
+        sr_id_list = "0"
+    else:
+        sr_id_list = "1,2,3,4,5,6,7,8,9"
     body = urllib.parse.urlencode({
         "leId": "1",
-        "srIdList": "0,9",
+        "srIdList": sr_id_list,
         "seasonId": str(year),
         "gameMonth": f"{month:02d}",
         "teamId": "",
@@ -136,26 +141,31 @@ def fetch_month(year, month):
             req = urllib.request.Request(url, data=body, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=15) as res:
                 data = json.loads(res.read().decode("utf-8", "ignore"))
-            return parse_month(data, year)
+            return parse_month(data, year, season_type)
         except Exception as e:
             last_error = e
     raise last_error
 
 def main():
-    jobs = [(y, m) for y in range(2022, 2027) for m in range(3, 12)]
+    jobs = []
+    for year in range(2022, 2027):
+        for month in range(3, 11):
+            jobs.append((year, month, "정규시즌"))
+        for month in range(9, 12):
+            jobs.append((year, month, "가을야구"))
     print("달", len(jobs), "개 가져오기 시작해요", flush=True)
     years = {str(y): [] for y in range(2022, 2027)}
     seen = set()
     fail = 0
     with ThreadPoolExecutor(max_workers=6) as pool:
-        futures = {pool.submit(fetch_month, y, m): (y, m) for y, m in jobs}
+        futures = {pool.submit(fetch_month, y, m, t): (y, m, t) for y, m, t in jobs}
         for fut in as_completed(futures):
-            year, month = futures[fut]
+            year, month, season_type = futures[fut]
             try:
                 games = fut.result()
             except Exception as e:
                 fail += 1
-                print(year, month, "월 실패", type(e).__name__, e, flush=True)
+                print(year, month, "월", season_type, "실패", type(e).__name__, e, flush=True)
                 continue
             added = 0
             for game in games:
@@ -168,15 +178,14 @@ def main():
                 seen.add(key)
                 years[str(year)].append(game)
                 added += 1
-            print(year, month, "월", added, "경기 가져왔어요", flush=True)
+            print(year, month, "월", season_type, added, "경기 가져왔어요", flush=True)
     print("실패한 달", fail, "개예요", flush=True)
     for year in range(2022, 2027):
         years[str(year)].sort(key=lambda x: (x["date"], x["gameId"]))
-        print(year, len(years[str(year)]), "경기예요", flush=True)
+        fall = sum(1 for g in years[str(year)] if g["seasonType"] == "가을야구")
+        print(year, len(years[str(year)]), "경기예요 가을야구", fall, "경기예요", flush=True)
     total = sum(len(v) for v in years.values())
     print("전체", total, "경기예요", flush=True)
-    if years["2024"]:
-        print("보기", years["2024"][0], flush=True)
     if total == 0:
         raise SystemExit("경기를 하나도 못 가져왔어요. 옛날 materials.json을 그대로 둬요.")
     out = {
