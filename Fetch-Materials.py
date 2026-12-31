@@ -1,45 +1,164 @@
-# KBO 톡톡 박스스코어 문 두드리기 일꾼 14
-# 진짜 문은 /ws/Schedule.asmx/GetBoxScoreScroll이에요.
-# 보내는 방법 3가지로 두드려보고 어떤 방법이 읽히는지 봐요.
+# KBO 톡톡 재료 은행 상세 채우기 일꾼 15
+# 진짜 문 GetBoxScoreScroll에 폼으로 보내면 자료가 와요.
+# arrPitcher에서 선발투수를 읽고 tableEtc에서 결승타랑 홈런을 읽어요.
+# 보기 경기로 먼저 읽어보고, 읽히면 3677경기를 다 채워요.
+# 이미 채운 경기는 건너뛰어요. 다시 돌리면 못 채운 경기만 다시 해봐요.
 
 import json
+import re
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone, timedelta
 
+KST = timezone(timedelta(hours=9))
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36",
-    "Referer": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220402&gameId=20220402HHOB0&leId=1&section=REVIEW",
+    "Referer": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx",
     "X-Requested-With": "XMLHttpRequest",
+    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
 }
 URL = "https://www.koreabaseball.com/ws/Schedule.asmx/GetBoxScoreScroll"
-PARAMS = {"leId": 1, "srId": 0, "seasonId": 2022, "gameId": "20220402HHOB0"}
+SR_IDS = [0, 3, 4, 5, 6, 9, 1]
 
-def try_way(name, data, headers):
-    try:
-        req = urllib.request.Request(URL, data=data, headers={**HEADERS, **headers})
-        with urllib.request.urlopen(req, timeout=15) as res:
-            body = res.read().decode("utf-8", "ignore")
-        print("방식", name, "성공", len(body), "글자 선발포함", "선발" in body, "결승타포함", "결승타" in body, flush=True)
-        print("방식", name, "보기:", body[:700].replace("\n", " "), flush=True)
-        try:
-            parsed = json.loads(body)
-            inner = parsed.get("d", parsed)
-            if isinstance(inner, str):
-                inner = json.loads(inner)
-            print("방식", name, "안쪽 모양:", type(inner).__name__, list(inner.keys()) if isinstance(inner, dict) else len(inner), flush=True)
-        except Exception as e:
-            print("방식", name, "안쪽 읽기 실패", type(e).__name__, flush=True)
-    except Exception as e:
-        print("방식", name, "실패", type(e).__name__, e, flush=True)
+def cell_text(cell):
+    if isinstance(cell, dict):
+        return str(cell.get("Text") or "").strip()
+    return str(cell or "").strip()
+
+def table_rows(table):
+    rows = []
+    if not isinstance(table, dict):
+        return rows
+    for row in table.get("rows") or []:
+        cells = row.get("row") if isinstance(row, dict) else row
+        if isinstance(cells, list):
+            rows.append([cell_text(c) for c in cells])
+    return rows
+
+def parse_detail(body, game):
+    data = json.loads(body)
+    if isinstance(data, dict) and "d" in data:
+        data = data["d"]
+    if isinstance(data, str):
+        data = json.loads(data)
+    if not isinstance(data, dict):
+        return None
+    pitcher_tables = data.get("arrPitcher") or []
+    if isinstance(pitcher_tables, dict):
+        pitcher_tables = [pitcher_tables]
+    starters = []
+    results = {}
+    for table in pitcher_tables:
+        for cells in table_rows(table):
+            if len(cells) < 2:
+                continue
+            name = cells[0]
+            if not name or name == "선수명":
+                continue
+            if "선발" in cells[1]:
+                starters.append(name)
+            if len(cells) > 2 and cells[2] in ("승", "패", "세"):
+                results[cells[2]] = name
+    if len(starters) < 2:
+        return None
+    etc = {}
+    for cells in table_rows(data.get("tableEtc") or {}):
+        if len(cells) >= 2 and cells[0]:
+            etc[cells[0]] = cells[1]
+    winning_hit = etc.get("결승타", "")
+    home_runs = etc.get("홈런", "")
+    parts = []
+    if winning_hit and winning_hit not in ("없음", "-"):
+        prefix = ""
+        if game.get("homeScore", 0) > game.get("awayScore", 0) and re.search(r"(9|10|11|12)회말", winning_hit):
+            prefix = "끝내기 "
+        parts.append(prefix + "결승타 " + winning_hit)
+    if home_runs and home_runs not in ("없음", "-"):
+        parts.append("홈런 " + home_runs)
+    key_scene = ", ".join(parts)
+    if not key_scene and game.get("awayScore") == game.get("homeScore"):
+        key_scene = "무승부"
+    return {
+        "awayStarter": starters[0],
+        "homeStarter": starters[1],
+        "keyScene": key_scene,
+        "winPitcher": results.get("승", ""),
+        "losePitcher": results.get("패", ""),
+        "savePitcher": results.get("세", ""),
+    }
+
+def fetch_detail(game):
+    for sr_id in SR_IDS:
+        params = {
+            "leId": 1,
+            "srId": sr_id,
+            "seasonId": int(game["date"][:4]),
+            "gameId": game["gameId"],
+        }
+        for _ in range(2):
+            try:
+                req = urllib.request.Request(URL, data=urllib.parse.urlencode(params).encode(), headers=HEADERS)
+                with urllib.request.urlopen(req, timeout=15) as res:
+                    body = res.read().decode("utf-8", "ignore")
+                detail = parse_detail(body, game)
+            except Exception:
+                detail = None
+            if detail:
+                return detail
+    return None
+
+def needs_fill(game):
+    return not (game.get("awayStarter") and game.get("homeStarter") and game.get("keyScene"))
 
 def main():
-    try_way("폼 보내기", urllib.parse.urlencode(PARAMS).encode(),
-            {"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"})
-    try_way("제이슨 보내기", json.dumps(PARAMS).encode(),
-            {"Content-Type": "application/json; charset=utf-8"})
-    try_way("글자 제이슨 보내기", json.dumps({k: str(v) for k, v in PARAMS.items()}).encode(),
-            {"Content-Type": "application/json; charset=utf-8"})
-    print("문 두드리기 끝났어요 위에서부터 사진 보내주세요", flush=True)
+    with open("materials.json", encoding="utf-8") as f:
+        data = json.load(f)
+    years = data.get("years") or {}
+    all_games = [g for year in sorted(years) for g in years[year]]
+    print("전체", len(all_games), "경기예요", flush=True)
+    todo = [g for g in all_games if needs_fill(g) and g.get("gameId")]
+    print("채울 경기", len(todo), "경기예요", flush=True)
+    if not todo:
+        print("다 채워져 있어요", flush=True)
+        return
+    test_game = todo[0]
+    print("보기 경기", test_game["date"], test_game["away"], test_game["home"], test_game["gameId"], flush=True)
+    detail = fetch_detail(test_game)
+    print("보기 경기 읽은 결과:", detail, flush=True)
+    if not detail:
+        print("아직 못 읽어요 사진 보내주세요", flush=True)
+        return
+    done = 0
+    filled = 0
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        futures = {pool.submit(fetch_detail, g): g for g in todo}
+        for fut in as_completed(futures):
+            game = futures[fut]
+            done += 1
+            try:
+                result = fut.result()
+            except Exception:
+                result = None
+            if result:
+                game.update(result)
+                filled += 1
+            if done % 200 == 0 or done == len(todo):
+                print(done, "경기 봤어요 채운 경기", filled, "경기예요", flush=True)
+    still = [g for g in all_games if needs_fill(g)]
+    print("이번에 채운 경기", filled, "경기예요", flush=True)
+    print("아직 빈칸인 경기", len(still), "경기예요", flush=True)
+    for year in sorted(years):
+        games = years[year]
+        ok = sum(1 for g in games if not needs_fill(g))
+        print(year, ok, "/", len(games), "경기 채워졌어요", flush=True)
+    for game in all_games[:2] + all_games[-2:]:
+        print("보기", game["date"], game["away"], game.get("awayStarter"), "vs", game["home"], game.get("homeStarter"), game.get("keyScene"), flush=True)
+    data["updatedAt"] = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    data["counts"] = {y: len(v) for y, v in years.items()}
+    with open("materials.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    print("materials.json 저장 완료예요", flush=True)
 
 if __name__ == "__main__":
     main()
