@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 13:28",
+  "updatedAt": "2026-12-31 14:26",
   "categories": {
     "경기 결과": [
       {
@@ -63,6 +63,13 @@
     ],
     "선수 소식": [
       {
+        "title": "[오피셜] KT 공식 발표 떴다! 31세 창단 멤버, 4년 20억에 잔류 도장 쾅 \"프로 시작부터 지금까지 함께 한 KT, 계속 뛰어 기뻐\"",
+        "summary": "[오피셜] KT 공식 발표 떴다! 31세 창단 멤버, 4년 20억에 잔류 도장 쾅 \"프로 시작부터 지금까지 함께 한 KT, 계속 뛰어 기뻐\" 마이데일리",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jUzdyLTZWR05VRXZWRUpjVjY0NU9DT3lTRnliZUU5bjBjZ0ttWEg5ZnN5R3hTZkpMYVNhVWdKSk9zV1NWd3RXeEVGRmZiYURSR3E1TlB5QU13YzZTS3c5V0h2M2NpZw?oc=5",
+        "date": "2026년 12월 31일 14:21",
+        "source": "마이데일리"
+      },
+      {
         "title": "프로야구 kt 성장사 담긴 'kt wiz의 마법 같은 여정' 출간",
         "summary": "(서울=연합뉴스) 설하은 기자 = 프로야구 kt wiz의 13년 도전과 성장 서사가 담긴 책이 나왔다.",
         "link": "https://www.yna.co.kr/view/AKR20261231088100007",
@@ -89,50 +96,43 @@
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82dHpNb2htZlRjdzZSUVFyTEFDVnJOcnV6RUVMeGdMNEZsS3F3cllhRE5pbVk5VkhyMk5GSWo3bWFLUkR5LVJOcnRpVE41WHNiXzVMOEFkVFRRU2R5cWhwamZ1Yw?oc=5",
         "date": "2026년 12월 31일 11:41",
         "source": "MHN스포츠"
-      },
-      {
-        "title": "스토브리그 최적 보강 팀은 SSG? KIA? 두산?···다수의견과 소수의견",
-        "summary": "스토브리그 최적 보강 팀은 SSG? KIA? 두산?···다수의견과 소수의견 스포츠경향",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTUVJWHhqRmtnbzRONzRSdFFmQkhJaUV0alhNRFYwTW1EV0MxX3VhRjB0TW5nQkJFWUptTnpUM1ZjR2lJTjRrLXpadnlBVFJ6VmJOTk1qOFQzanEza3fSAWNBVV95cUxQRUxmYnhWaXc2TDV5ZjJRSDR5M2I2QlFNRkRjbWJyWVQ2N21KS2RFNHpVS0l2R0VqY3JHU1R4UGRQaEg4cTJtbjlyUG5YVmNISjBKejlPNWRWZkExX0JzQlVEMTQ?oc=5",
-        "date": "2026년 12월 31일 10:33",
-        "source": "스포츠경향"
       }
     ],
     "이적·FA·트레이드": [
+      {
+        "title": "[오피셜] KT 창단 멤버 잡았다! FA 김민혁과 '4년 최대 20억' 계약…\"야수 전력 강화해 주길\"",
+        "summary": "[오피셜] KT 창단 멤버 잡았다! FA 김민혁과 '4년 최대 20억' 계약…\"야수 전력 강화해 주길\" SPOTV NEWS",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92MVZ0S1NUc1ctMG9YMko0VUxXLWVEWXlqV0pvNUs4bFpPUFl3SGNocE83dDN2YU81VktBTk9GeVdmalpEVFpvUEVwcU9uUUxOVWs4T1hfQzgtZmZzUHowdmlOMndkdzFUV01MM1N4V0k?oc=5",
+        "date": "2026년 12월 31일 14:22",
+        "source": "SPOTV NEWS"
+      },
+      {
+        "title": "[프로야구] '원클럽맨' 김민혁, KT 잔류…4년 최대 20억에 FA 계약",
+        "summary": "[프로야구] '원클럽맨' 김민혁, KT 잔류…4년 최대 20억에 FA 계약 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OZzJUQ1hyMFpmWmVCR3BlX2VNWkxhYnNCYzc3dDAzTndzcGlFd1Q5Q2I3LUQySnVDWTVGREFEUDM2STZWcmNxNlFGbk5hcXUzQk5iMzNwR2UtMTl4?oc=5",
+        "date": "2026년 12월 31일 14:22",
+        "source": "뉴스핌"
+      },
+      {
+        "title": "프로야구 kt, FA 외야수 김민혁과 4년 최대 20억원 계약",
+        "summary": "(서울=연합뉴스) 설하은 기자 = 프로야구 kt가 내부 자유계약선수(FA)인 외야수 김민혁(31)을 붙잡았다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231102800007",
+        "date": "2026년 12월 31일 14:20",
+        "source": "연합뉴스"
+      },
+      {
+        "title": "[공식발표] 4년 20억 FA 계약 떴다! ‘야수 유일’ 창단멤버, KT 잔류 확정 \"좋은 계약 맺은 만큼 팀에 힘 보탤 것\"",
+        "summary": "[공식발표] 4년 20억 FA 계약 떴다! ‘야수 유일’ 창단멤버, KT 잔류 확정 \"좋은 계약 맺은 만큼 팀에 힘 보탤 것\" Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQjJDZG9wOXNIYkNDcF9QTU8zUzRSbXAzXzVLdTZwQ3lOemNlTFRLSENJb1JKOWtCN0dMbmNRZndjVFJoaXE2aE9nbEV2a2llZ2dEV0lMSVlubkZuTVFjX3ZVSENpWFE3ZmdJTFY1X29oWnpUaGdXczEwZjhWOVp5NGVHRdIBlwFBVV95cUxNbF9fMjhoS0o1RHUtOW9BVG1QMENDT3ZLdlU5cUtzSmhBSW1kc0VVVWlhTkRXVnROd1FFWkN4UldqOHctODdLWnBCd015WV9hWnBsWmgzOFcwY1hRbUFvaW9hNUZGdWRTMnpjWXlXbnNTYkFWQk1wSjhiaWM2WlNUYjJZVXZ2RkM3TE9VTDJZOTh0TXFSMWJj?oc=5",
+        "date": "2026년 12월 31일 14:04",
+        "source": "Chosunbiz"
+      },
       {
         "title": "김주원 310억 이어 박건우 60억... NC, FA 시장 열리기 전에 낚아챘다",
         "summary": "김주원 310억 이어 박건우 60억... NC, FA 시장 열리기 전에 낚아챘다 STN SPORTS",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45RjB2bENUWm9CYWE5dmZZOUJqc2RsLWVaODV6ajFLZ1p6b3Zzc2ROQ3JsNXR1UmkzREN3VzMtTkxITXlLb2NxM3V4QkdOS3FCcXY2cWdCNGJOUEtJbHBoRW95NVNrRW8weWVnR1lVOA?oc=5",
         "date": "2026년 12월 31일 13:15",
         "source": "STN SPORTS"
-      },
-      {
-        "title": "K리그1 울산, 양발 쓰는 '멀티형 수비수' 박대원 영입",
-        "summary": "(서울=연합뉴스) 이영호 기자 = 프로축구 K리그1 울산 HD가 수원 삼성에서 뛴 수비수 박대원(28)을 영입했다고 31일 밝혔다.",
-        "link": "https://www.yna.co.kr/view/AKR20261231082900007",
-        "date": "2026년 12월 31일 12:17",
-        "source": "연합뉴스"
-      },
-      {
-        "title": "김주원 10년 310억 역대 최고액…프로야구 '300억 시대'와 비FA 장기계약의 속내",
-        "summary": "김주원 10년 310억 역대 최고액…프로야구 '300억 시대'와 비FA 장기계약의 속내 뉴스N연합",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WR25zZ0VBaG5BS3RXN09TdWxha3VRLV9mNVZneDJUeDcyc2JHMzRyNWNFVFdsMUhXcFRpRW5IYms3bXJxNmlKLXppTnpKbnc?oc=5",
-        "date": "2026년 12월 31일 11:50",
-        "source": "뉴스N연합"
-      },
-      {
-        "title": "[엔터家] 프로야구 ㉙ㅣ 스토브리그 계약·영입부터 기부·새해 각오까지…뜨거운 겨울",
-        "summary": "[엔터家] 프로야구 ㉙ㅣ 스토브리그 계약·영입부터 기부·새해 각오까지…뜨거운 겨울 CBC뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10MDE0WUhfVGpqNEd2cHVyV2UwT2pYQTBpMTVwWGtKZkFUbWUyS3dYZTZlSUJVQW00X05qRWUzQlpwdVkxQlBQdnZTamhfOXZhc2EzZTlLaUhlOUU3VmhIRWQ5M2RSd0Ff?oc=5",
-        "date": "2026년 12월 31일 10:18",
-        "source": "CBC뉴스"
-      },
-      {
-        "title": "[프로야구] FA 영입으로 생존 경쟁에 뛰어드는 두산 윤준호·KIA 박정우",
-        "summary": "[프로야구] FA 영입으로 생존 경쟁에 뛰어드는 두산 윤준호·KIA 박정우 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FeGY3NEEwYWlURFMtQXdNR2VGWVlwUjM2UzFsRVNkN2NUOE8xLVJEM3duOU9hLVRMc0tscWU1NGl2MFB3RzlsRTFrZTBPOTZURmR6YmFYTUVfRExf?oc=5",
-        "date": "2026년 12월 31일 05:17",
-        "source": "뉴스핌"
       }
     ],
     "부상·복귀": [
@@ -174,6 +174,13 @@
     ],
     "구단 소식": [
       {
+        "title": "[공식발표] '위 캔 컴 투게더' 창단멤버 김민혁, KT와 4년 20억원에 잔류 계약",
+        "summary": "[공식발표] '위 캔 컴 투게더' 창단멤버 김민혁, KT와 4년 20억원에 잔류 계약 일간스포츠",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyZ1RQM2FUQnpyOFctb0J4MmtEbS13WlZxaXFDZzc0a0dpQ3o0MjNrUWpVOVVNbUZuczlLUl93empOa3F5Y0JmQ25wUGUxMWhSLVk5WkMxcWt1bTQ?oc=5",
+        "date": "2026년 12월 31일 14:08",
+        "source": "일간스포츠"
+      },
+      {
         "title": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다",
         "summary": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다 조선일보",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkdBcEVsWkNZbElGelhLRTFpZG9sREZWOUxoMnNiWTNmR2txRHlDbmVDakJfWVZhd1psRGo5UGVpVVVkTFRRZUJPa01kdGlrSW1oVzVOQjJWd3FkUDFjSzlOV0hDNk5wSjFGcGVQcHV5Vm9LZFdpMDc4ODRaN3ZzYzlzOA?oc=5",
@@ -200,50 +207,43 @@
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXJPeEloU1V1V1pKQy1lS0F3YTI5bklIY09kMTdKak1LY2ZObmdkQUZybHcxaVRSSDltQlU4WTlveklHcmxsQWZOLTlQTHhyRHRjMVZ4MEo3aHlPQWRZQ05UbjBLMGloSmxBQ05sQWxUTThINDhHRTFSTUoxZlVxdjhCN3d2ZGlSZ3JV?oc=5",
         "date": "2026년 12월 31일 01:14",
         "source": "조선일보"
-      },
-      {
-        "title": "[프로야구] '4년 60억' NC 박건우 \"구단에서 보여준 믿음이 자부심 되도록 활약 보여줄 것\"",
-        "summary": "[프로야구] '4년 60억' NC 박건우 \"구단에서 보여준 믿음이 자부심 되도록 활약 보여줄 것\" 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByc3Q0bFJPcFBoMy1vMGFTZlQ0bUJ3TG1LY1piNmd0emhiV0pTbzE1akxzc1AyRGVoa2RnRnREdXo0RGZ5VW1iVFlCX1Y5RHZ4UDJlWENlemlZajdT?oc=5",
-        "date": "2026년 12월 30일 21:21",
-        "source": "뉴스핌"
       }
     ],
     "응원·팬·구장": [
+      {
+        "title": "'와' 드디어 돔구장 안방 쓰나? 그런데 '롯데 817억 출연' 사직 재개발은 어떻게 되나",
+        "summary": "'와' 드디어 돔구장 안방 쓰나? 그런데 '롯데 817억 출연' 사직 재개발은 어떻게 되나 Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk5uY0s2T2tINWQyczcwSmxaSnZiUmdrOG9JZDk4dmdFTHZKVUFycDRTUHFZQWUzNVI2OGtTT29wUGNNaEZpM0ZHN2ljQjBCSnZWcWZlZVpVaTlMbzhRbUw4Uldvb2M0c2oyTGJWczNNWFlqcFFPbll2U0Z1cXoxaFNFNNIBlwFBVV95cUxPSDFrZ0pEbjVrd3RzeXp4V3cwODdqVWVCU2hwTmZhblN0azBuem1LQmx6WUk3TjBqLUZIcHFqbGlMRDRqb01vemV5MmRIbU9HVVhhbktuMkVBTnZmSkFEZzdUeHZKN3RSdHlmNlp5ZWpyZU1xX2F6RmFnZlNjUE1JVWYyc2VhSy10Q0lvZUtJQkl4eGdZUTVN?oc=5",
+        "date": "2026년 12월 31일 14:19",
+        "source": "Chosunbiz"
+      },
+      {
+        "title": "[오피셜]프로야구 본격 돔구장 시대 열린다…키움만 겪었던 ‘역차별’도 사라질 계기 마련됐다",
+        "summary": "[오피셜]프로야구 본격 돔구장 시대 열린다…키움만 겪었던 ‘역차별’도 사라질 계기 마련됐다 MHN스포츠",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54bkk2WUZib014emNzV0FxWExJdDRuTktCYktySGJ1OHBXd1EwdXhIOG5WTnRjTTduQWZjeWF1M0EyemVvSUFMS0h3RlNMVU9nOEZLUDBMTzB5RG1Od1RYWGktWQ?oc=5",
+        "date": "2026년 12월 31일 14:01",
+        "source": "MHN스포츠"
+      },
+      {
+        "title": "야구·공연 가능한 부산 북항 돔구장 1조6천억원 조달 방안은",
+        "summary": "(부산=연합뉴스) 김선호 기자 = 부산 북항이 대규모 복합형 돔구장 후보지로 최종 선정되면서 막대한 사업비를 어떻게 조달할지에 관심이 쏠린다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231086100051",
+        "date": "2026년 12월 31일 13:52",
+        "source": "연합뉴스"
+      },
+      {
+        "title": "롯데, 북항 돔·사직야구장 둘 다 쓰나…부산시 “양립” 추진, 1월 발표",
+        "summary": "롯데, 북항 돔·사직야구장 둘 다 쓰나…부산시 “양립” 추진, 1월 발표 쿠키뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BakhjdWZjLWY2c3lvOXMyR242VHdQdkY4VzhYS1JUYVU5UURtdUpuTmtSd1lkLXB0SUZpYmExbmJyX0Y0ZExKdDRITV9IRVlnZWtGWlc1ZGY1dUFYRjFfZXR3Zw?oc=5",
+        "date": "2026년 12월 31일 12:54",
+        "source": "쿠키뉴스"
+      },
       {
         "title": "부산 북항까지 돔구장 추진…프로야구 10개 구단 절반이 돔으로",
         "summary": "부산 북항까지 돔구장 추진…프로야구 10개 구단 절반이 돔으로 싱글리스트",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wblltVXBjSGZiZVFSUXl5VHpTdjNaenlhUWhnTTZXTW9ySXhUbHBETmtIUlRweXJSU3Q4TFYtM1d6WTFBR1Zac1RFaUdqNEhoeExDSUlDR09yX0RlQVlVU1FWdW5mZw?oc=5",
         "date": "2026년 12월 31일 12:05",
         "source": "싱글리스트"
-      },
-      {
-        "title": "롯데·LG·두산까지…KBO 돔구장 시대 본격화",
-        "summary": "롯데·LG·두산까지…KBO 돔구장 시대 본격화 톱스타뉴스",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsODl4T2FBTXgxM3pGc0VHbXgyWC1LSHBjVU5GbWFOOUxtQzg1TFkzMXZUNUJ3YnhFS3VWUlZ3MUxDTWd2cXVoclpNTUM3YWJwYVFJeU9jTjUxTk0zVUNSRmpmZGVrWnRjMEhfc0l2SFA1QQ?oc=5",
-        "date": "2026년 12월 31일 11:59",
-        "source": "톱스타뉴스"
-      },
-      {
-        "title": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로",
-        "summary": "(서울=연합뉴스) 이은정 기자 = 2030년대에는 한국프로야구에 본격적인 '돔구장 시대'가 열릴 전망이다.",
-        "link": "https://www.yna.co.kr/view/AKR20261231077900007",
-        "date": "2026년 12월 31일 11:49",
-        "source": "연합뉴스"
-      },
-      {
-        "title": "롯데 자이언츠, '5만 명 수용' 바다 품은 초대형 돔구장 시대 연다… 부산 북항 최종 낙점",
-        "summary": "롯데 자이언츠, '5만 명 수용' 바다 품은 초대형 돔구장 시대 연다… 부산 북항 최종 낙점 파이낸셜뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xUDlTUDluVWFMVWpaSEFZYzJjcE1xV2VxM3hVLUNOYlR0X2V1YmFZbFp4ZlVxUERGRXFIb1FaX3R4TTUyUjY1YVNLckRpRXItRkdKXzBmSjlfZw?oc=5",
-        "date": "2026년 12월 31일 11:19",
-        "source": "파이낸셜뉴스"
-      },
-      {
-        "title": "국내 지자체 돔구장 유치전 끝에 부산·인천 선정…북항에 프로야구, 문학은 공연·e스포츠",
-        "summary": "국내 지자체 돔구장 유치전 끝에 부산·인천 선정…북항에 프로야구, 문학은 공연·e스포츠 쿠키뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11c2UtZEJKT3g2VjZaX3Vqekp5NWRrQ2VzeVlSOFZOUDV0ME1jZmtPdU5kQ1ZBMzNjQ0V3WE1OT1FTT1poTkt0VGJkQjZPTkdELWFpYnBBNXV1TkJkc2VwbEI1OA?oc=5",
-        "date": "2026년 12월 31일 11:17",
-        "source": "쿠키뉴스"
       }
     ],
     "룰·역사·레전드": []
