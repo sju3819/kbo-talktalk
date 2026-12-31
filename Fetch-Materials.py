@@ -1,9 +1,11 @@
-# KBO 톡톡 기출 문제 후보 글자 틀 유형 만들기 일꾼 3
-# 쉬운 유형 40문제에 셔플, A3B1, 네컷 분리 30문제를 더 만들어요.
+# KBO 톡톡 기출 문제 후보 인터뷰 판독 동선 재료 찾기 일꾼 4
+# KBO 경기 자료 안에 인터뷰, 판독, 수훈 글자가 숨어 있는지 찾아요.
 # 자리 100개는 1번째랑 똑같이 다시 골라요. 경기가 바뀌지 않아요.
 
 import json
 import random
+import urllib.parse
+import urllib.request
 import re
 from datetime import datetime, timezone, timedelta
 
@@ -265,38 +267,106 @@ def build_text(slots, years):
         made += 1
     return made
 
+
+BOX_URL = "https://www.koreabaseball.com/ws/Schedule.asmx/GetBoxScoreScroll"
+SR_IDS = [0, 7, 3, 4, 5, 6, 9, 1, 2, 8, 10]
+KEYWORDS = ["인터뷰", "판독", "수훈", "MVP", "소감", "동선"]
+
+def headers_for(slot):
+    date = slot["gameId"][:8]
+    return {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36",
+        "Referer": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=" + date + "&gameId=" + slot["gameId"] + "&leId=1&section=REVIEW",
+        "X-Requested-With": "XMLHttpRequest",
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+    }
+
+def unwrap(body):
+    data = json.loads(body)
+    if isinstance(data, dict) and "d" in data:
+        data = data["d"]
+    if isinstance(data, str):
+        data = json.loads(data)
+    return data
+
+def fetch_boxscore(slot):
+    for sr_id in SR_IDS:
+        try:
+            params = {"leId": 1, "srId": sr_id, "seasonId": slot["year"], "gameId": slot["gameId"]}
+            req = urllib.request.Request(BOX_URL, data=urllib.parse.urlencode(params).encode(), headers=headers_for(slot))
+            with urllib.request.urlopen(req, timeout=15) as res:
+                body = res.read().decode("utf-8", "ignore")
+            data = unwrap(body)
+            if isinstance(data, dict) and str(data.get("code")) == "100":
+                return sr_id, data
+        except Exception:
+            pass
+    return None, None
+
+def find_keyword_texts(obj, path=""):
+    found = []
+    if isinstance(obj, dict):
+        for key, value in obj.items():
+            found += find_keyword_texts(value, path + "/" + str(key))
+    elif isinstance(obj, list):
+        for index, value in enumerate(obj[:20]):
+            found += find_keyword_texts(value, path + "/" + str(index))
+    elif isinstance(obj, str):
+        for keyword in KEYWORDS:
+            if keyword in obj and len(obj) < 500:
+                found.append((path, obj[:200]))
+                break
+    return found
+
+def fetch_review_contexts(slot):
+    date = slot["gameId"][:8]
+    url = ("https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=" + date +
+           "&gameId=" + slot["gameId"] + "&leId=1&section=REVIEW")
+    req = urllib.request.Request(url, headers=headers_for(slot))
+    with urllib.request.urlopen(req, timeout=15) as res:
+        html = res.read().decode("utf-8", "ignore")
+    contexts = []
+    for keyword in KEYWORDS:
+        start = 0
+        count = 0
+        while count < 2:
+            index = html.find(keyword, start)
+            if index < 0:
+                break
+            piece = html[max(0, index - 80):index + 120]
+            piece = re.sub(r"<[^>]+>", " ", piece)
+            piece = re.sub(r"\s+", " ", piece).strip()
+            contexts.append(keyword + ": " + piece[:200])
+            start = index + len(keyword)
+            count += 1
+    return len(html), contexts
+
 def main():
     with open("materials.json", encoding="utf-8") as f:
         data = json.load(f)
     years = data.get("years") or {}
     slots = pick_slots(years)
     print("전체 자리", len(slots), "개예요", flush=True)
-    made = build_easy(slots, years)
-    print("쉬운 유형", made, "문제 만들었어요", flush=True)
-    made_text = build_text(slots, years)
-    print("글자 틀 유형", made_text, "문제 만들었어요", flush=True)
-    print("문제 다 합치면", made + made_text, "문제예요", flush=True)
-    for type_name in EASY_TYPES + TEXT_TYPES:
-        count = sum(1 for s in slots if s["type"] == type_name and s["question"])
-        print(type_name, count, "문제예요", flush=True)
-    bad_choices = [s for s in slots if s["question"] and len(s["choices"]) != 4]
-    print("선지 4개 아닌 문제", len(bad_choices), "개예요", flush=True)
-    bad_answer = [s for s in slots if s["question"] and s["choices"][s["answerIndex"]] != s["answer"]]
-    print("정답 자리 틀린 문제", len(bad_answer), "개예요", flush=True)
-    dup_choices = [s for s in slots if s["question"] and len(set(s["choices"])) != 4]
-    print("선지 겹치는 문제", len(dup_choices), "개예요", flush=True)
-    for type_name in TEXT_TYPES:
+    for type_name in ["인터뷰", "비디오 판독", "동선"]:
         slot = next(s for s in slots if s["type"] == type_name)
-        print("보기 문제", slot["id"], slot["question"], flush=True)
-        print("보기 선지", slot["choices"], "정답", slot["answer"], flush=True)
-    output = {
-        "updatedAt": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
-        "total": len(slots),
-        "slots": slots,
-    }
-    with open("candidates.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=1)
-    print("candidates.json 저장 완료예요", flush=True)
+        print("보기 경기", slot["id"], slot["date"], slot["away"], "vs", slot["home"], slot["gameId"], flush=True)
+        sr_id, box = fetch_boxscore(slot)
+        if box is None:
+            print("박스스코어 못 열었어요", flush=True)
+        else:
+            print("박스스코어 srId", sr_id, "자료 이름", list(box.keys()), flush=True)
+            found = find_keyword_texts(box)
+            print("박스스코어에서 찾은 글자", len(found), "개예요", flush=True)
+            for path, text in found[:10]:
+                print("찾은 글자", path, text, flush=True)
+        try:
+            size, contexts = fetch_review_contexts(slot)
+            print("리뷰 페이지", size, "글자 찾은 글자", len(contexts), "개예요", flush=True)
+            for context in contexts[:10]:
+                print("리뷰 찾은 글자", context, flush=True)
+        except Exception as e:
+            print("리뷰 페이지 실패", type(e).__name__, e, flush=True)
+    print("재료 찾기 끝났어요 위에서부터 사진 보내주세요", flush=True)
 
 if __name__ == "__main__":
     main()
