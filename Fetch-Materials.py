@@ -1,5 +1,5 @@
-# KBO 톡톡 기출 문제 후보 고치기 일꾼 7
-# 이상한 문제를 고쳐서 다시 만들어요. 동선 힌트도 넣어요.
+# KBO 톡톡 기출 문제 보기 출력 일꾼 8
+# 유형마다 1문제씩 눈으로 볼 수 있게 찍어요.
 
 import json
 import random
@@ -414,30 +414,19 @@ def main():
     build_easy(slots, years)
     build_text(slots, years)
     build_hard(slots, years)
-    print("검사할 문제", len(slots), "문제예요", flush=True)
-    for type_name in TYPES:
-        count = sum(1 for s in slots if s["type"] == type_name and s["question"])
-        print(type_name, count, "문제예요", flush=True)
-    for year in YEARS:
-        count = sum(1 for s in slots if s["year"] == int(year) and s["question"])
-        print(year, "년 문제", count, "문제예요", flush=True)
     issues = inspect(slots, years)
     print("이상한 문제", len(issues), "개예요", flush=True)
     print("통과 문제", len(slots) - len(issues), "개예요", flush=True)
-    reasons = {}
-    for reason_list in issues.values():
-        for reason in reason_list:
-            reasons[reason] = reasons.get(reason, 0) + 1
-    for reason in sorted(reasons):
-        print("이상한 이유", reason, reasons[reason], "개예요", flush=True)
-    shown = 0
-    for slot in slots:
-        if slot["id"] in issues and shown < 20:
-            print("이상한 문제 보기", slot["id"], ", ".join(issues[slot["id"]]), flush=True)
-            print("문제 글자", slot["question"][:160], flush=True)
-            shown += 1
-    dong = next(s for s in slots if s["type"] == "동선")
-    print("동선 힌트 보기", dong["id"], "30초 힌트", dong.get("hint30", ""), "45초 힌트", dong.get("hint45", ""), flush=True)
+    for type_name in TYPES:
+        slot = next(s for s in slots if s["type"] == type_name)
+        print("보기 문제", slot["id"], flush=True)
+        print("문제", slot["question"], flush=True)
+        for index, choice in enumerate(slot["choices"], start=1):
+            print("선지", index, choice, flush=True)
+        print("정답", slot["answerIndex"] + 1, "번", slot["answer"], flush=True)
+        if slot["type"] == "동선":
+            print("30초 힌트", slot.get("hint30", ""), flush=True)
+            print("45초 힌트", slot.get("hint45", ""), flush=True)
     output = {
         "updatedAt": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "total": len(slots),
@@ -446,7 +435,7 @@ def main():
     with open("candidates.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=1)
     print("candidates.json 저장 완료예요", flush=True)
-    print("고치기 끝났어요 위에서부터 사진 보내주세요", flush=True)
+    print("보기 끝났어요 위에서부터 사진 보내주세요", flush=True)
 
 if __name__ == "__main__":
     main()
