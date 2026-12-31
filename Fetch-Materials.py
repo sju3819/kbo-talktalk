@@ -1,8 +1,7 @@
-# KBO 톡톡 리뷰 줄 다 보기 일꾼 12
-# 리뷰새것에 타자 표만 있고 투수 표가 없어요.
-# 줄을 다 찍어보고, 문 주소 목록도 다 찍어봐요.
+# KBO 톡톡 안쪽 글 보기 일꾼 13
+# 리뷰새것에 표 제목만 있고 선수 이름이 없어요.
+# 안쪽 글에 자료가 숨어 있는지 찾아 찍어봐요.
 
-import html
 import re
 import urllib.parse
 import urllib.request
@@ -20,33 +19,31 @@ def fetch(url):
     with urllib.request.urlopen(req, timeout=15) as res:
         return res.read().decode("utf-8", "ignore")
 
-def html_to_lines(raw):
-    raw = re.sub(r"<script.*?</script>", " ", raw, flags=re.S | re.I)
-    raw = re.sub(r"<style.*?</style>", " ", raw, flags=re.S | re.I)
-    raw = re.sub(r"</t[dh]>", " | ", raw, flags=re.I)
-    raw = re.sub(r"</tr>", "\n", raw, flags=re.I)
-    raw = re.sub(r"<br[^>]*>", "\n", raw, flags=re.I)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
-    lines = []
-    for line in text.split("\n"):
-        line = re.sub(r"\s+", " ", line).strip(" |")
-        if line:
-            lines.append(line)
-    return lines
+def snippets(text, keyword, cap=4):
+    out = []
+    for match in re.finditer(re.escape(keyword), text, flags=re.I):
+        piece = re.sub(r"\s+", " ", text[max(0, match.start() - 110):match.start() + 210]).strip()
+        if piece not in out:
+            out.append(piece)
+        if len(out) >= cap:
+            break
+    return out
 
 def main():
     main_page = fetch(BASE + "/Schedule/GameCenter/Main.aspx?gameDate=20220402&gameId=20220402HHOB0&leId=1&section=REVIEW")
     doors = sorted(set(re.findall(r"[\'\"](/Schedule/GameCenter/[^\'\"]+\.aspx)[\'\"]", main_page)))
-    print("문 주소", len(doors), "개예요", flush=True)
-    for door in doors:
-        print("문 주소:", door, flush=True)
-    for name, path in [("새것", "/Schedule/GameCenter/ReviewNew.aspx"), ("리뷰", "/Schedule/GameCenter/Review.aspx")]:
-        raw = fetch(BASE + path + "?" + urllib.parse.urlencode(PARAMS))
-        lines = html_to_lines(raw)
-        print(name, len(raw), "글자 줄", len(lines), "개예요", flush=True)
-        for i, line in enumerate(lines):
-            print(name, "줄", i, "번:", line[:190], flush=True)
-    print("줄 다 보기 끝났어요 위에서부터 사진 보내주세요", flush=True)
+    print("문 주소 목록:", " , ".join(doors), flush=True)
+    raw = fetch(BASE + "/Schedule/GameCenter/ReviewNew.aspx?" + urllib.parse.urlencode(PARAMS))
+    print("리뷰새것", len(raw), "글자예요", flush=True)
+    scripts = re.findall(r"<script[^>]*>(.*?)</script>", raw, flags=re.S | re.I)
+    print("안쪽 글", len(scripts), "개 길이", [len(s) for s in scripts], "예요", flush=True)
+    urls = sorted(set(re.findall(r"[\'\"]([^\'\"]*(?:\.aspx|\.asmx)[^\'\"]*)[\'\"]", raw)))
+    for url in urls:
+        print("안쪽 문 주소:", url, flush=True)
+    for keyword in ["결승타", "등판", "ajax", "선발", "주요기록"]:
+        for piece in snippets(raw, keyword):
+            print("조각", keyword, ":", piece[:320], flush=True)
+    print("안쪽 글 보기 끝났어요 위에서부터 사진 보내주세요", flush=True)
 
 if __name__ == "__main__":
     main()
