@@ -1,13 +1,244 @@
 {
-  "updatedAt": null,
+  "updatedAt": "2026-12-31 11:40",
   "categories": {
-    "경기 결과": [],
-    "순위·기록": [],
-    "선수 소식": [],
-    "이적·FA·트레이드": [],
-    "부상·복귀": [],
-    "구단 소식": [],
-    "응원·팬·구장": [],
+    "경기 결과": [
+      {
+        "title": "[단독]미국서 배운 야구, 한국서 터뜨린 92홈런…마이너 유턴파 김동엽 ‘현역 은퇴’",
+        "summary": "[단독]미국서 배운 야구, 한국서 터뜨린 92홈런…마이너 유턴파 김동엽 ‘현역 은퇴’ 문화일보",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KUDdqclpOUDIxaUxQXzRnM3AwaXI1OE41eW1mcVV1bm40VVV5S0xFZjU0UDA3QU9EYnRENW5NN3A0aVFtTXF6Ti14b1loNHhL?oc=5",
+        "date": "2026년 12월 31일 11:13",
+        "source": "문화일보"
+      },
+      {
+        "title": "139세이브 고우석의 가치는…LG 재계약 조건에 관심",
+        "summary": "139세이브 고우석의 가치는…LG 재계약 조건에 관심 파이트타임즈",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1NUpDVmFYc3dtWjM2NjRzQWJYMzh5VHZ3RGVySktGU1pia2hiQTd3TUhiV1pINEVUZUxhRFh2WENOMl9OMjZHdXJMTTRveUJRVmgwZzBOanNjZ00wU3JyV3RYZ05Cdw?oc=5",
+        "date": "2026년 12월 31일 09:59",
+        "source": "파이트타임즈"
+      },
+      {
+        "title": "프로야구 ‘홈런 삼국지’, 베리 본즈, 왕정치 그리고 최정 이야기",
+        "summary": "프로야구 ‘홈런 삼국지’, 베리 본즈, 왕정치 그리고 최정 이야기 뉴시안",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DUHZpejFSM0JLdjN4dXBvTjFXV01UV0ZrRFBBZWMybGlNa045cmRGUS1CeWhOLUtVUHluVDQ3SkxXRHhSR0NIS2ZyRWUzbXVkYWx4SFhlV3BONUpCWmFGMlBDVlNuQU03YTNSWg?oc=5",
+        "date": "2026년 12월 31일 09:24",
+        "source": "뉴시안"
+      },
+      {
+        "title": "[헐크 이만수의 힘] 제10회 포수상·홈런상 원지우·엄준상…야구를 잘하는 선수를 넘어 좋은 세상을 꿈꾸는 선수로",
+        "summary": "[헐크 이만수의 힘] 제10회 포수상·홈런상 원지우·엄준상…야구를 잘하는 선수를 넘어 좋은 세상을 꿈꾸는 선수로 내외경제TV",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITmQyOXFrVFhyWklobGdoZ3ZvUHJ0cWd4c0szazBFRU1USWpFMjJrS2FYOEVKeGNtSFdfNUE4a083MTFtaHJYcFpzVzZUel9FaHJON0tzbkVSNlQ0bFR2dVo4SGhONjhpeHNN?oc=5",
+        "date": "2026년 12월 31일 06:00",
+        "source": "내외경제TV"
+      },
+      {
+        "title": "프로야구 삼성 라이온즈, 선발야구로 2연패 정조준",
+        "summary": "프로야구 삼성 라이온즈, 선발야구로 2연패 정조준 경상일보",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94d3NobHFSYzlURWxaejR4QzdKekpqX2dPX1FvZ2MxVzQ0VTZVZGRsS0dCTndIZ3hCNDdlalRxS0FWQ1VLckFyWGtBYVNRVGtNaWxwVWdnNUZqaXNDYzYyRm03ejF6OFNVaTRjUA?oc=5",
+        "date": "2026년 12월 30일 00:00",
+        "source": "경상일보"
+      }
+    ],
+    "순위·기록": [
+      {
+        "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
+        "summary": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위 스포츠조선",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZ1JzQ1dWcUFXZXFxY2Y0UG5JTkZMVTdLWDAyV3Rldll6VVZkNHZYdGRna2JHYXk1MzRuakJiS1owNWVhS3FjZU5lQmJPTGlGRG02blJETkhrb2tsbGJhRkFJWUVhX21odm9CS2RjTmctY2J0ZW9iRldhd29zUQ?oc=5",
+        "date": "2026년 12월 31일 00:57",
+        "source": "스포츠조선"
+      },
+      {
+        "title": "프로야구 ’팀 홈런 1위‘가 우승확률 24.4%밖에 안 되는 이유",
+        "summary": "프로야구 ’팀 홈런 1위‘가 우승확률 24.4%밖에 안 되는 이유 뉴시안",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XcGMzcDAtY2EyNnZwdUVCMzJwNWFHRkhBaXl6UDBJek9xQ2k4cEo1bG0teHJKaDl4OHdMcTBaV1pvNlN6Wm5paHpIb3JVVmRqN3Naa2RMS3VhQ1lEOUZGWkNTV2RrcDhocllFUA?oc=5",
+        "date": "2026년 12월 30일 08:37",
+        "source": "뉴시안"
+      }
+    ],
+    "선수 소식": [
+      {
+        "title": "스토브리그 최적 보강 팀은 SSG? KIA? 두산?···다수의견과 소수의견",
+        "summary": "스토브리그 최적 보강 팀은 SSG? KIA? 두산?···다수의견과 소수의견 스포츠경향",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTUVJWHhqRmtnbzRONzRSdFFmQkhJaUV0alhNRFYwTW1EV0MxX3VhRjB0TW5nQkJFWUptTnpUM1ZjR2lJTjRrLXpadnlBVFJ6VmJOTk1qOFQzanEza3fSAWNBVV95cUxQRUxmYnhWaXc2TDV5ZjJRSDR5M2I2QlFNRkRjbWJyWVQ2N21KS2RFNHpVS0l2R0VqY3JHU1R4UGRQaEg4cTJtbjlyUG5YVmNISjBKejlPNWRWZkExX0JzQlVEMTQ?oc=5",
+        "date": "2026년 12월 31일 10:33",
+        "source": "스포츠경향"
+      },
+      {
+        "title": "롯데 자이언츠, 2034년부터 돔에서 경기한다",
+        "summary": "롯데 자이언츠, 2034년부터 돔에서 경기한다 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56SGlUZkpGc29wUFNPWVZqMVdIMnJFb2JXT2tiOVBOSUxTNVdsOGtmLXJHMXMydXRhNFdkZ1Q1bU9lUGZLakp3eGoyZWRhVEZXdm5yR2ppaUZRZWR3Q19LeTdDLTJxSjk3dmlzTzkzT2tBUQ?oc=5",
+        "date": "2026년 12월 31일 10:24",
+        "source": "한겨레"
+      },
+      {
+        "title": "MLB 올스타·164km 괴물…거물급 외인들의 KBO 러시",
+        "summary": "MLB 올스타·164km 괴물…거물급 외인들의 KBO 러시 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hNzFYVlpRVm02ZTNYMHpJNFBXWXFMOXRxM1hXSW96eFR3Q0dSLThKUElfSGIta0lpR1JBVzFwbDVsZ1FlYzNTZjJzU29YQ05oc3d0c2VnbVlyQ0lVZnZnONIBeEFVX3lxTE1YSkdvZG5ZX0pyZmtTcmMxc09QOXFUcFJBWFphQ3EyRzRTY2RKNXN3TUdkWXhja09KOTJ3NFpWZEZHWWh5V2JBaXJhS2pOeFFSTDY2S25UTWpYUHA1dzE5M3dUc0poYVJmYlRubXRtS0lJRkNOQnp3OQ?oc=5",
+        "date": "2026년 12월 31일 10:07",
+        "source": "뉴시스"
+      },
+      {
+        "title": "아는 후배 하나 없어도 벌써 9200만원…삼성 '가을 영웅'이 '겨울 영웅' 된 사연 [IS 스타]",
+        "summary": "아는 후배 하나 없어도 벌써 9200만원…삼성 '가을 영웅'이 '겨울 영웅' 된 사연 [IS 스타] 일간스포츠",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RN2pYMkROR3R6MmduWU5kOURrMk1Pd196UmdWekRQcHJTY1hseGw5alNWZG9mVlh6d0JvRTBMWTNqRVoxYWVhdUc3NVdzMTlFU29XazNrZlQwNGM?oc=5",
+        "date": "2026년 12월 31일 09:31",
+        "source": "일간스포츠"
+      },
+      {
+        "title": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
+        "summary": "KBO리그 2026 판타지 최고 타자는 오스틴 딘 재경일보",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTX0IwSFExZHdrS0thdkZrb01wS3Rpa3E2dEpXYi1maGhUWnNNX0lCbDdCZ0hzOEF0SlU0V2hORTMwdUZSWGRic29zTQ?oc=5",
+        "date": "2026년 12월 31일 09:19",
+        "source": "재경일보"
+      }
+    ],
+    "이적·FA·트레이드": [
+      {
+        "title": "[엔터家] 프로야구 ㉙ㅣ 스토브리그 계약·영입부터 기부·새해 각오까지…뜨거운 겨울",
+        "summary": "[엔터家] 프로야구 ㉙ㅣ 스토브리그 계약·영입부터 기부·새해 각오까지…뜨거운 겨울 CBC뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10MDE0WUhfVGpqNEd2cHVyV2UwT2pYQTBpMTVwWGtKZkFUbWUyS3dYZTZlSUJVQW00X05qRWUzQlpwdVkxQlBQdnZTamhfOXZhc2EzZTlLaUhlOUU3VmhIRWQ5M2RSd0Ff?oc=5",
+        "date": "2026년 12월 31일 10:18",
+        "source": "CBC뉴스"
+      },
+      {
+        "title": "[프로야구] FA 영입으로 생존 경쟁에 뛰어드는 두산 윤준호·KIA 박정우",
+        "summary": "[프로야구] FA 영입으로 생존 경쟁에 뛰어드는 두산 윤준호·KIA 박정우 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FeGY3NEEwYWlURFMtQXdNR2VGWVlwUjM2UzFsRVNkN2NUOE8xLVJEM3duOU9hLVRMc0tscWU1NGl2MFB3RzlsRTFrZTBPOTZURmR6YmFYTUVfRExf?oc=5",
+        "date": "2026년 12월 31일 05:17",
+        "source": "뉴스핌"
+      },
+      {
+        "title": "NC, 이번엔 박건우 4년 60억 비FA 계약",
+        "summary": "NC, 이번엔 박건우 4년 60억 비FA 계약 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WNEdZUXh5V0pFcFFBUExMU3F6NEhnd2kzY0NWSVFYRGJjUy1PS3dWeTVGcVNXbEMxeFBCLTE1Z0tEZl9PdkpDbXl3dEkxR25HWm9penZMZXBnVlVYS3JhMnpqR2Q3QU5SaW54MElmcnB4QlFW0gFmQVVfeXFMT2lpckFYNHBadnVlMlFUOW10NVhvdDY5aGZzclg4Rk1QcGRYNzlyemFad0kzanZNdXBMOVJFQkl1NXJsRUVhUVI3UEotaTVCNzAzZzJKSzQ5X3MtTmNCRElZTVhxdDdn?oc=5",
+        "date": "2026년 12월 31일 04:30",
+        "source": "동아일보"
+      },
+      {
+        "title": "프로야구 NC, 박건우와 4년 총액 60억 비FA 계약",
+        "summary": "프로야구 NC, 박건우와 4년 총액 60억 비FA 계약 한스경제",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwZlU2WGw5N0Y0NFhkdnFPYlFDNUdNbVZuMkhFM09tX2dxR0xxNFozVHB1LUVfVTB4VEtvMWR3ZGZFdGt2Z0RwWFlwZDV6RHM5YmFTT2VieE04ZXFkendXWUpvLXFGQUV2STVB0gFvQVVfeXFMTVdFZnBiRVhpN2UybVdJamF0R2kwOTlVZ0JVUVJETWtVeE12VmtMNnFXMnB5MU1PNEJoR0VrOTAtREpaeHlXV090YTgxMjNRM2hRNnYxRUYtZm93ZkRMbVM5TWJoWGR6LWVwZEpEb1l3?oc=5",
+        "date": "2026년 12월 30일 19:51",
+        "source": "한스경제"
+      },
+      {
+        "title": "프로야구 FA 미계약 7명 전원 보상 규정에 발목…원소속팀과 협상 이어간다",
+        "summary": "프로야구 FA 미계약 7명 전원 보상 규정에 발목…원소속팀과 협상 이어간다 위키트리",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56c29MX19aUjJKN2pib05UejZ3cGNHQXZ4T2xIcm03clpZSnV1ZDlKT05CNkN3d05OYVJYVnZIZHAyNTZUMmpzTlVoRTZjT2JnX3hpWjln?oc=5",
+        "date": "2026년 12월 30일 19:34",
+        "source": "위키트리"
+      }
+    ],
+    "부상·복귀": [
+      {
+        "title": "’SSG 베테랑 3인방’ 김광현·노경은·최정, ’재활캠프’서 복귀 시동",
+        "summary": "’SSG 베테랑 3인방’ 김광현·노경은·최정, ’재활캠프’서 복귀 시동 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSEwwYkVJZ3RETllrR3I4QU1vUkpSclJHSURkQzRVVXViTWk1UnpQUkxYaWpkMEotdV90ZURqUEpuOUE1SURhSk03REdlSUlmcGRFVklvUkMtZGNVY0gyVDlwOEJaSnM?oc=5",
+        "date": "2026년 12월 31일 11:28",
+        "source": "연합뉴스TV"
+      },
+      {
+        "title": "SSG 구심점 김광현·최정·노경은, 새해부터 미국에서 재활 캠프 돌입",
+        "summary": "SSG 구심점 김광현·최정·노경은, 새해부터 미국에서 재활 캠프 돌입 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SR016cmVzelAyVnlYMzZ3c0I0SU00WkZsVHF3eWZxX2RPQmdvaHk5RTAyUmhmV2JIcmhOd3hBVDVzNmNwRERIdVdtZlNJM1NkWjRVVVJjU09VODdGNFI3SNIBeEFVX3lxTE4tVXRXb2ZaRFgtZnJuMUNvd05KbF9xQi1JQXlXaFFJLUxFeEZEMktuYkdNOEdkOGdhWGdOcUN3ZEQ3OXJhWDE0U1lrZ291NFp3VFF0UFlUWnFtak81WVZ4c01hZnhJMU9aeVJqZlBLTVF2X2k5QS05NQ?oc=5",
+        "date": "2026년 12월 31일 10:58",
+        "source": "뉴시스"
+      },
+      {
+        "title": "[프로야구] SSG 베테랑 김광현·노경은·최정, 美 재활캠프서 복귀 시동",
+        "summary": "[프로야구] SSG 베테랑 김광현·노경은·최정, 美 재활캠프서 복귀 시동 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRWGxLUkY2OXh2WDJFX3BzcUp3S1g1TENDQnkzTGo3RXJqS2JxbnVZOTJxaWNYMTdWT0JZOWNpYU83LTJYenZNYXYtQWRQODhFaDBsbFV0YmRzekJR?oc=5",
+        "date": "2026년 12월 31일 10:33",
+        "source": "뉴스핌"
+      },
+      {
+        "title": "SSG 랜더스 김광현·노경은·최정, 미국 재활캠프서 복귀 시동",
+        "summary": "(서울=연합뉴스) 이은정 기자 = 프로야구 SSG 랜더스의 베테랑 김광현·노경은·최정이 미국에서의 집중 재활 훈련으로 새 시즌 복귀에 시동을 건...",
+        "link": "https://www.yna.co.kr/view/AKR20261231055500007",
+        "date": "2026년 12월 31일 10:14",
+        "source": "연합뉴스"
+      },
+      {
+        "title": "\"아시아 안 가요\" 깜짝뉴스, KBO행 그저 루머였다, 고환암 이겨낸 거포 친정 뉴욕 양키스 '전격 복귀'",
+        "summary": "\"아시아 안 가요\" 깜짝뉴스, KBO행 그저 루머였다, 고환암 이겨낸 거포 친정 뉴욕 양키스 '전격 복귀' 스포츠조선",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81Y1BRcEpocFZONTVBVy1xN2JXTGxieXQtU19QbDlzUmItQ1piUlpJbU5qaVJ1cEJ6cWdadDNMWmp0VW5oSHBwYjBsMzlNV3pXN2dDdXdUQjlDZEV5dnROSU9LWG44eWJzaHJ4MmM0NnNMQ1dySHUxOHBTRloyUQ?oc=5",
+        "date": "2026년 12월 30일 19:25",
+        "source": "스포츠조선"
+      }
+    ],
+    "구단 소식": [
+      {
+        "title": "다시 담금질의 시간...프로야구 10개 구단 1월 말 일제히 스프링캠프 출발",
+        "summary": "다시 담금질의 시간...프로야구 10개 구단 1월 말 일제히 스프링캠프 출발 서울신문",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12Vzlzcmd4NUNHTFFIenBsaExUVkg2X1N5Qi1BOHFMTkRZWjlEVTJkUFY1QXpjMEZldHZxNktWeUZ3eWVReUhSWnlKMFV0OGkzcFFESTNlVWxOdVI3LVh5SkJWVk5FSDF6a0RvZ0V2SkhEUjRWU1B0Tg?oc=5",
+        "date": "2026년 12월 31일 10:27",
+        "source": "서울신문"
+      },
+      {
+        "title": "계약금 한 푼 없이 입단해 1군 데뷔 첫해 우승 반지까지…연봉도 우승 보너스도 부모님께 드리는 삼성의 효자 [오!쎈 대구]",
+        "summary": "계약금 한 푼 없이 입단해 1군 데뷔 첫해 우승 반지까지…연봉도 우승 보너스도 부모님께 드리는 삼성의 효자 [오!쎈 대구] 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYmdYc3JTSXR2UUh4N2gwOTMwalVrSkRDVjczRTE1UG1wRC1ZdGZFQ3Nkb21KMkx6anRBYlBRMW9ObVRUdk1ybmR5QXFOM2tCNm9HbWl5NTEwRVFBWHM3QTZ5NkZQWGstSU9RODZhdEZxU1pJQzBQa19adklVWDBVR19VYw?oc=5",
+        "date": "2026년 12월 31일 10:10",
+        "source": "조선일보"
+      },
+      {
+        "title": "'와 어떻게 아직도 뛰어?' KBO에서 실패했는데, 8년째 재계약 초대박",
+        "summary": "'와 어떻게 아직도 뛰어?' KBO에서 실패했는데, 8년째 재계약 초대박 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXJPeEloU1V1V1pKQy1lS0F3YTI5bklIY09kMTdKak1LY2ZObmdkQUZybHcxaVRSSDltQlU4WTlveklHcmxsQWZOLTlQTHhyRHRjMVZ4MEo3aHlPQWRZQ05UbjBLMGloSmxBQ05sQWxUTThINDhHRTFSTUoxZlVxdjhCN3d2ZGlSZ3JV?oc=5",
+        "date": "2026년 12월 31일 01:14",
+        "source": "조선일보"
+      },
+      {
+        "title": "[프로야구] '4년 60억' NC 박건우 \"구단에서 보여준 믿음이 자부심 되도록 활약 보여줄 것\"",
+        "summary": "[프로야구] '4년 60억' NC 박건우 \"구단에서 보여준 믿음이 자부심 되도록 활약 보여줄 것\" 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByc3Q0bFJPcFBoMy1vMGFTZlQ0bUJ3TG1LY1piNmd0emhiV0pTbzE1akxzc1AyRGVoa2RnRnREdXo0RGZ5VW1iVFlCX1Y5RHZ4UDJlWENlemlZajdT?oc=5",
+        "date": "2026년 12월 30일 21:21",
+        "source": "뉴스핌"
+      },
+      {
+        "title": "프로야구 NC, 박건우도 ’다년계약’으로 잡았다…4년 총액 60억 원",
+        "summary": "프로야구 NC, 박건우도 ’다년계약’으로 잡았다…4년 총액 60억 원 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OOGNGOGhQOHFmWEh0ZzFDUG9rYTBiRlpSNE5YRURWNm5LYllxeHBFSFIwbkhxSVAyb1M0dGJoQjhRQVJjWER1OGV6VURRVDNuTnRjM0xzRlZBa0ZrREFxZjVFbGdyZG8?oc=5",
+        "date": "2026년 12월 30일 14:48",
+        "source": "연합뉴스TV"
+      }
+    ],
+    "응원·팬·구장": [
+      {
+        "title": "롯데 자이언츠, '5만 명 수용' 바다 품은 초대형 돔구장 시대 연다… 부산 북항 최종 낙점",
+        "summary": "롯데 자이언츠, '5만 명 수용' 바다 품은 초대형 돔구장 시대 연다… 부산 북항 최종 낙점 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xUDlTUDluVWFMVWpaSEFZYzJjcE1xV2VxM3hVLUNOYlR0X2V1YmFZbFp4ZlVxUERGRXFIb1FaX3R4TTUyUjY1YVNLckRpRXItRkdKXzBmSjlfZw?oc=5",
+        "date": "2026년 12월 31일 11:19",
+        "source": "파이낸셜뉴스"
+      },
+      {
+        "title": "국내 지자체 돔구장 유치전 끝에 부산·인천 선정…북항에 프로야구, 문학은 공연·e스포츠",
+        "summary": "국내 지자체 돔구장 유치전 끝에 부산·인천 선정…북항에 프로야구, 문학은 공연·e스포츠 쿠키뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11c2UtZEJKT3g2VjZaX3Vqekp5NWRrQ2VzeVlSOFZOUDV0ME1jZmtPdU5kQ1ZBMzNjQ0V3WE1OT1FTT1poTkt0VGJkQjZPTkdELWFpYnBBNXV1TkJkc2VwbEI1OA?oc=5",
+        "date": "2026년 12월 31일 11:17",
+        "source": "쿠키뉴스"
+      },
+      {
+        "title": "유희관 전 프로야구 선수, 한국모빌리티고서 '판타스틱 RAS 티볼 아카데미' 특별강연…학생들의 꿈과 도전 응원",
+        "summary": "유희관 전 프로야구 선수, 한국모빌리티고서 '판타스틱 RAS 티볼 아카데미' 특별강연…학생들의 꿈과 도전 응원 한국강사신문",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3akx2RExDWm9pN21XcHhPcHhWcGQxZ2E4Qzl2OTkwMVFjSV9YZm5hQ3FHUW90dzZVZHhDTllFVjF1YWtDZkF0WFdXeFZEZFRNQjJ5M3RjRFRnN3lnLTI3aWtyejJBcldha1JBaU5TTjA?oc=5",
+        "date": "2026년 12월 31일 11:11",
+        "source": "한국강사신문"
+      },
+      {
+        "title": "[공식발표] '롯데 초대박?' 부산 북항돔, 5만명 이상 초대형 돔구장 후보지 낙점",
+        "summary": "[공식발표] '롯데 초대박?' 부산 북항돔, 5만명 이상 초대형 돔구장 후보지 낙점 일간스포츠",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BMm1tLXNSZm9rRkFPUmp4Yl84MTRCYkQ5OFFTSzg2dkMzRE4taVFWdHMwTGNxYmZxcWNIcF9fZTk1ZEVlNU5tWjZRd1ctWWlVQkhYT3REdllMQjQ?oc=5",
+        "date": "2026년 12월 31일 10:47",
+        "source": "일간스포츠"
+      },
+      {
+        "title": "[공식발표] 롯데 자이언츠 대박 사건! 부산 북항 돔구장 유치 성공!…\"롯데 홈구장 활용할 것\" 2034년 돔구장 시대 연다",
+        "summary": "[공식발표] 롯데 자이언츠 대박 사건! 부산 북항 돔구장 유치 성공!…\"롯데 홈구장 활용할 것\" 2034년 돔구장 시대 연다 Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZHI4NDZMczBFVjVJTmE0WW96VEJnQlB4X2x5eVZtc1lGQ2R1bFVReVZ0c3BWWG94cnVpREVsMkh0ZkV5OE9UalFPUWJ6WnhLcEQ4X0lSTlNZd2M3MjlRaG83Vy1XYUY2YUM2bTJXRE5fdGJYT2lDNENqeG5xaUpya2had9IBlwFBVV95cUxNbnFOVmktQUQ3bm1xU0EtaDNObmtYdlBKTXhmVXFIWlctMG5KRVZzbXRGTGJIeC1SenFvX3lGVkJRWExyWExNcXZVWWZiSTF0SlRjWFZGcjVRakxpYXY4dWlnRFBlUHNCNTdiUHhndGdUVUlqRGx6UjU0ekNGTUhWR3VjODAzQjdCZmlfb043SERSMUw4MmEw?oc=5",
+        "date": "2026년 12월 31일 10:41",
+        "source": "Chosunbiz"
+      }
+    ],
     "룰·역사·레전드": []
   }
 }
