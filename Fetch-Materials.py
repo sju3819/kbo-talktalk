@@ -1,5 +1,5 @@
-# KBO 톡톡 기출 문제 후보 검사 일꾼 6
-# 문제 100개를 다시 만들어서 이상한 문제를 찾아요.
+# KBO 톡톡 기출 문제 후보 고치기 일꾼 7
+# 이상한 문제를 고쳐서 다시 만들어요. 동선 힌트도 넣어요.
 
 import json
 import random
@@ -81,11 +81,19 @@ def key_player(scene):
     token = re.sub(r"[0-9]+$", "", token)
     return token
 
+def short_scene(scene):
+    return (scene or "").split(",")[0].strip()
+
 def masked_scene(slot):
-    scene = slot["keyScene"]
+    scene = short_scene(slot["keyScene"])
     player = key_player(scene)
     if player:
         scene = scene.replace(player, "□□")
+    scene = re.sub(r"[가-힣]{2,4}([0-9]+호)", r"□□\1", scene)
+    for name in [slot.get("awayStarter", ""), slot.get("homeStarter", ""),
+                 slot.get("winPitcher", ""), slot.get("losePitcher", ""), slot.get("savePitcher", "")]:
+        if name and name != player:
+            scene = scene.replace(name, "□□")
     return scene
 
 def slot_rng(slot):
@@ -176,15 +184,10 @@ def other_infos(game):
     ]
 
 def split_pieces(text):
-    words = text.split()
-    if len(words) >= 4:
-        size = (len(words) + 3) // 4
-        pieces = [" ".join(words[i:i + size]) for i in range(0, len(words), size)]
-    else:
-        size = max(1, (len(text) + 3) // 4)
-        pieces = [text[i:i + size] for i in range(0, len(text), size)]
+    size = max(1, (len(text) + 3) // 4)
+    pieces = [text[i:i + size] for i in range(0, len(text), size)]
     while len(pieces) < 4:
-        pieces.append("")
+        pieces.append("·")
     return pieces[:4]
 
 def build_text(slots, years):
@@ -298,8 +301,8 @@ def build_hard(slots, years):
         elif slot["type"] == "비디오 판독":
             slot["question"] = (slot["date"] + " " + slot["away"] + " vs " + slot["home"] +
                                 " 경기 비디오 판독 화면이야. 핵심 장면 설명으로 맞는 거 골라줘.")
-            correct = slot["keyScene"]
-            slot["choices"], slot["answerIndex"] = make_choices(slot, correct, scenes)
+            correct = short_scene(slot["keyScene"])
+            slot["choices"], slot["answerIndex"] = make_choices(slot, correct, [short_scene(s) for s in scenes])
             slot["stars"] = 3
         else:
             answer_base = base_answer(slot["keyScene"])
@@ -316,12 +319,37 @@ def build_hard(slots, years):
                 slot["question"] = (slot["date"] + " " + slot["away"] + " vs " + slot["home"] +
                                     " 경기 동선 문제야. 주인공 " + player +
                                     " 움직인 길 설명으로 맞는 거 골라줘.")
-                correct = slot["keyScene"]
-                slot["choices"], slot["answerIndex"] = make_choices(slot, correct, scenes)
+                correct = short_scene(slot["keyScene"])
+                slot["choices"], slot["answerIndex"] = make_choices(slot, correct, [short_scene(s) for s in scenes])
             slot["stars"] = 3
+            slot["hint30"] = str(slot["year"]) + "년 " + slot["stadium"] + " 경기야."
+            slot["hint45"] = slot["home"] + " 선발은 " + slot["homeStarter"] + "야."
         slot["answer"] = correct
         made += 1
     return made
+
+def ambiguous_dongseon(scene):
+    return "만루" in (scene or "") or ("홈런" in (scene or "") and "루서" in (scene or ""))
+
+def fix_dongseon_slots(slots, years):
+    used = set(s["gameId"] for s in slots)
+    changed = 0
+    for slot in slots:
+        if slot["type"] != "동선" or not ambiguous_dongseon(slot["keyScene"]):
+            continue
+        for game in years.get(str(slot["year"]), []):
+            if game.get("gameId") in used or not good_game(game):
+                continue
+            if ambiguous_dongseon(game.get("keyScene", "")) or not base_answer(game.get("keyScene", "")):
+                continue
+            used.discard(slot["gameId"])
+            used.add(game["gameId"])
+            for field in ["gameId", "date", "away", "home", "awayScore", "homeScore", "stadium",
+                          "awayStarter", "homeStarter", "keyScene", "winPitcher", "losePitcher", "savePitcher"]:
+                slot[field] = game.get(field, "")
+            changed += 1
+            break
+    return changed
 
 MASKED_TYPES = ["경기 상황", "유추", "다섯 고개", "인터뷰", "동선"]
 
@@ -343,7 +371,7 @@ def inspect(slots, years):
             add(slot, "경기 겹쳐")
         if len(slot["question"]) > 200:
             add(slot, "문제 글자 너무 길어")
-        if len(slot["keyScene"]) > 60:
+        if len(short_scene(slot["keyScene"])) > 60:
             add(slot, "핵심 장면 너무 길어")
         player = key_player(slot["keyScene"])
         if slot["type"] in MASKED_TYPES and player and player in slot["question"]:
@@ -369,7 +397,7 @@ def inspect(slots, years):
                 if choice != slot["answer"] and can_make(choice, cards):
                     add(slot, "카드로 다른 선지도 만들 수 있어")
                     break
-        if slot["type"] in ["비디오 판독", "동선"] and slot["answer"] == slot["keyScene"]:
+        if slot["type"] in ["비디오 판독", "동선"] and slot["answer"] == short_scene(slot["keyScene"]):
             for choice in slot["choices"]:
                 if choice != slot["answer"] and key_player(choice) == player and player:
                     add(slot, "선지 장면 주인공 똑같아")
@@ -381,6 +409,8 @@ def main():
         data = json.load(f)
     years = data.get("years") or {}
     slots = pick_slots(years)
+    changed = fix_dongseon_slots(slots, years)
+    print("동선 경기 바꾼 문제", changed, "개예요", flush=True)
     build_easy(slots, years)
     build_text(slots, years)
     build_hard(slots, years)
@@ -406,7 +436,17 @@ def main():
             print("이상한 문제 보기", slot["id"], ", ".join(issues[slot["id"]]), flush=True)
             print("문제 글자", slot["question"][:160], flush=True)
             shown += 1
-    print("검사 끝났어요 위에서부터 사진 보내주세요", flush=True)
+    dong = next(s for s in slots if s["type"] == "동선")
+    print("동선 힌트 보기", dong["id"], "30초 힌트", dong.get("hint30", ""), "45초 힌트", dong.get("hint45", ""), flush=True)
+    output = {
+        "updatedAt": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
+        "total": len(slots),
+        "slots": slots,
+    }
+    with open("candidates.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=1)
+    print("candidates.json 저장 완료예요", flush=True)
+    print("고치기 끝났어요 위에서부터 사진 보내주세요", flush=True)
 
 if __name__ == "__main__":
     main()
