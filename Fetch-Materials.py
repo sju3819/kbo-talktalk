@@ -1,5 +1,5 @@
-# KBO 톡톡 기출 문제 후보 쉬운 유형 만들기 일꾼 2
-# 경기 상황, 소거, 유추, 다섯 고개 40문제를 만들어요.
+# KBO 톡톡 기출 문제 후보 글자 틀 유형 만들기 일꾼 3
+# 쉬운 유형 40문제에 셔플, A3B1, 네컷 분리 30문제를 더 만들어요.
 # 자리 100개는 1번째랑 똑같이 다시 골라요. 경기가 바뀌지 않아요.
 
 import json
@@ -150,6 +150,121 @@ def build_easy(slots, years):
         made += 1
     return made
 
+
+TEXT_TYPES = ["셔플", "A3B1", "네컷 분리"]
+
+def can_make(name, cards):
+    pool = list(cards)
+    for char in name:
+        if char not in pool:
+            return False
+        pool.remove(char)
+    return True
+
+def game_infos(slot):
+    return [
+        slot["date"] + " 경기",
+        slot["stadium"] + " 구장",
+        "선발 " + slot["awayStarter"] + " vs " + slot["homeStarter"],
+        slot["away"] + " " + str(slot["awayScore"]) + " 대 " + str(slot["homeScore"]) + " " + slot["home"],
+    ]
+
+def other_infos(game):
+    return [
+        str(game.get("date", "")) + " 경기",
+        str(game.get("stadium", "")) + " 구장",
+        "선발 " + str(game.get("awayStarter", "")) + " vs " + str(game.get("homeStarter", "")),
+        str(game.get("away", "")) + " " + str(game.get("awayScore")) + " 대 " + str(game.get("homeScore")) + " " + str(game.get("home", "")),
+    ]
+
+def split_pieces(text):
+    words = text.split()
+    if len(words) >= 4:
+        size = (len(words) + 3) // 4
+        pieces = [" ".join(words[i:i + size]) for i in range(0, len(words), size)]
+    else:
+        size = max(1, (len(text) + 3) // 4)
+        pieces = [text[i:i + size] for i in range(0, len(text), size)]
+    while len(pieces) < 4:
+        pieces.append("")
+    return pieces[:4]
+
+def build_text(slots, years):
+    made = 0
+    for slot in slots:
+        if slot["type"] not in TEXT_TYPES:
+            continue
+        rng = slot_rng(slot)
+        year_games = years.get(str(slot["year"]), [])
+        players = []
+        for game in year_games:
+            players += [game.get("awayStarter", ""), game.get("homeStarter", ""), key_player(game.get("keyScene", ""))]
+        player = key_player(slot["keyScene"])
+        if slot["type"] == "셔플":
+            cards = list(player)
+            char_pool = []
+            for name in players:
+                if name and name != player:
+                    char_pool += list(name)
+            rng.shuffle(char_pool)
+            for char in char_pool:
+                if len(cards) >= 10:
+                    break
+                cards.append(char)
+            rng.shuffle(cards)
+            slot["cards"] = cards
+            slot["question"] = ("카드 10장이야. 글자는 '" + " · ".join(cards) +
+                                "'야. 카드 글자로 만들 수 있는 주인공 이름은 누구야?")
+            correct = player
+            trap_pool = [name for name in players if name and not can_make(name, cards)]
+            slot["choices"], slot["answerIndex"] = make_choices(slot, correct, trap_pool)
+            slot["stars"] = 2
+        elif slot["type"] == "A3B1":
+            infos = game_infos(slot)
+            odd_kind = rng.randrange(4)
+            odd_info = ""
+            others = [g for g in year_games if g.get("gameId") != slot["gameId"]]
+            rng.shuffle(others)
+            for game in others:
+                candidate = other_infos(game)[odd_kind]
+                if candidate and candidate not in infos:
+                    odd_info = candidate
+                    break
+            chosen = [info for index, info in enumerate(infos) if index != odd_kind]
+            slot["question"] = (slot["away"] + " vs " + slot["home"] +
+                                " 경기 정보 3개랑 다른 경기 정보 1개 섞여 있어. 다른 경기 정보 골라줘.")
+            correct = odd_info
+            choices = chosen + [correct]
+            rng.shuffle(choices)
+            slot["choices"] = choices
+            slot["answerIndex"] = choices.index(correct)
+            slot["stars"] = 3
+        else:
+            pieces = split_pieces(masked_scene(slot))
+            order = [0, 1, 2, 3]
+            rng.shuffle(order)
+            shown = [pieces[index] for index in order]
+            correct_order = [str(order.index(index) + 1) for index in range(4)]
+            correct = "-".join(correct_order)
+            slot["pieces"] = shown
+            slot["question"] = ("네컷 분리야. 1조각 '" + shown[0] + "' 2조각 '" + shown[1] +
+                                "' 3조각 '" + shown[2] + "' 4조각 '" + shown[3] +
+                                "'야. 바른 순서 골라줘.")
+            perms = [correct]
+            while len(perms) < 4:
+                perm = [1, 2, 3, 4]
+                rng.shuffle(perm)
+                text = "-".join(str(n) for n in perm)
+                if text not in perms:
+                    perms.append(text)
+            rng.shuffle(perms)
+            slot["choices"] = perms
+            slot["answerIndex"] = perms.index(correct)
+            slot["stars"] = 3
+        slot["answer"] = correct
+        made += 1
+    return made
+
 def main():
     with open("materials.json", encoding="utf-8") as f:
         data = json.load(f)
@@ -158,7 +273,10 @@ def main():
     print("전체 자리", len(slots), "개예요", flush=True)
     made = build_easy(slots, years)
     print("쉬운 유형", made, "문제 만들었어요", flush=True)
-    for type_name in EASY_TYPES:
+    made_text = build_text(slots, years)
+    print("글자 틀 유형", made_text, "문제 만들었어요", flush=True)
+    print("문제 다 합치면", made + made_text, "문제예요", flush=True)
+    for type_name in EASY_TYPES + TEXT_TYPES:
         count = sum(1 for s in slots if s["type"] == type_name and s["question"])
         print(type_name, count, "문제예요", flush=True)
     bad_choices = [s for s in slots if s["question"] and len(s["choices"]) != 4]
@@ -167,7 +285,7 @@ def main():
     print("정답 자리 틀린 문제", len(bad_answer), "개예요", flush=True)
     dup_choices = [s for s in slots if s["question"] and len(set(s["choices"])) != 4]
     print("선지 겹치는 문제", len(dup_choices), "개예요", flush=True)
-    for type_name in EASY_TYPES:
+    for type_name in TEXT_TYPES:
         slot = next(s for s in slots if s["type"] == type_name)
         print("보기 문제", slot["id"], slot["question"], flush=True)
         print("보기 선지", slot["choices"], "정답", slot["answer"], flush=True)
