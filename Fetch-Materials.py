@@ -1,88 +1,213 @@
-# KBO 톡톡 상세 문 찾기 일꾼 9
-# 메인에서 찾은 문 GetKboGameList부터 두드려봐요.
-# 페이지 안쪽 글에서 Review랑 ajax 조각도 찾아 찍어요.
-# 쿠키 들고 후보 문도 다시 두드려봐요.
+# KBO 톡톡 재료 은행 상세 채우기 일꾼 10
+# 진짜 문은 Review.aspx랑 ReviewNew.aspx예요.
+# leId, srId, seasonId, gameId를 보내야 선발투수가 나와요.
+# 보기 경기로 먼저 읽어보고, 읽히면 3677경기를 다 채워요.
+# 이미 채운 경기는 건너뛰어요. 다시 돌리면 못 채운 경기만 다시 해봐요.
 
 import html
-import http.cookiejar
 import json
 import re
+import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone, timedelta
 
+KST = timezone(timedelta(hours=9))
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36",
-    "Referer": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220402&gameId=20220402HHOB0&leId=1&section=REVIEW",
+    "Referer": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx",
+    "X-Requested-With": "XMLHttpRequest",
 }
 BASE = "https://www.koreabaseball.com"
-GAME_ID = "20220402HHOB0"
-GAME_DATE = "20220402"
-JAR = http.cookiejar.CookieJar()
-OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(JAR))
+WAYS = [
+    ("리뷰새것 보내기", "POST", BASE + "/Schedule/GameCenter/ReviewNew.aspx"),
+    ("리뷰 보내기", "POST", BASE + "/Schedule/GameCenter/Review.aspx"),
+    ("리뷰새것 열기", "GET", BASE + "/Schedule/GameCenter/ReviewNew.aspx"),
+    ("리뷰 열기", "GET", BASE + "/Schedule/GameCenter/Review.aspx"),
+]
+SR_IDS = [0, 3, 4, 5, 6, 9, 1]
+STARTER_RE = re.compile(r"^([^|]{2,20}?)\s*\|\s*선발(?:\s*\||\s|$)")
+RESULT_RE = re.compile(r"^([^|]{2,20}?)\s*\|\s*(?:선발|구원|마무리)\s*\|\s*(승|패|세)(?:\s*\||\s|$)")
+NEXT_LABELS = ["2루타", "3루타", "도루자", "도루", "실책", "병살타", "잔루", "심판", "관중", "경기시간", "폭투", "보크", "포일", "홈런", "결승타"]
 
-def fetch(url, data=None, headers=None):
-    req = urllib.request.Request(url, data=data, headers={**HEADERS, **(headers or {})})
-    with OPENER.open(req, timeout=15) as res:
-        return res.read().decode("utf-8", "ignore")
+def html_to_lines(raw):
+    raw = re.sub(r"<script.*?</script>", " ", raw, flags=re.S | re.I)
+    raw = re.sub(r"<style.*?</style>", " ", raw, flags=re.S | re.I)
+    raw = re.sub(r"</t[dh]>", " | ", raw, flags=re.I)
+    raw = re.sub(r"</tr>", "\n", raw, flags=re.I)
+    raw = re.sub(r"<br[^>]*>", "\n", raw, flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    lines = []
+    for line in text.split("\n"):
+        line = re.sub(r"\s+", " ", line).strip(" |")
+        if line:
+            lines.append(line)
+    return lines
 
-def post_json(url, payload):
-    return fetch(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json; charset=utf-8"})
+def label_value(text, label, start=0):
+    match = re.search(label + r"\s*[:：|]?\s*([^\n|]+)", text[start:])
+    if not match:
+        return ""
+    value = match.group(1).strip()
+    for next_label in NEXT_LABELS:
+        if next_label == label:
+            continue
+        pos = value.find(next_label)
+        if pos > 0:
+            value = value[:pos].strip(" ,")
+    return value
 
-def snippets(text, keywords, cap):
-    seen = set()
-    out = []
-    for keyword in keywords:
-        for match in re.finditer(re.escape(keyword), text, flags=re.I):
-            piece = re.sub(r"\s+", " ", text[max(0, match.start() - 90):match.start() + 160]).strip()
-            if piece not in seen:
-                seen.add(piece)
-                out.append(piece)
-            if len(out) >= cap:
-                return out
-    return out
+def parse_detail(raw, game):
+    lines = html_to_lines(raw)
+    text = "\n".join(lines)
+    away, home = game["away"], game["home"]
+    starters = []
+    results = {}
+    current_team = None
+    for line in lines:
+        for team in (away, home):
+            if team in line and "투수" in line:
+                current_team = team
+        match = STARTER_RE.search(line)
+        if match:
+            name = match.group(1).strip()
+            if name and name != "선수명":
+                starters.append((current_team, name))
+        result = RESULT_RE.search(line)
+        if result:
+            results[result.group(2)] = result.group(1).strip()
+    if len(starters) < 2:
+        return None
+    by_team = {team: name for team, name in starters if team in (away, home)}
+    if away in by_team and home in by_team:
+        away_starter, home_starter = by_team[away], by_team[home]
+    else:
+        away_starter, home_starter = starters[0][1], starters[1][1]
+    start = text.find("주요기록")
+    if start < 0:
+        start = max(0, text.find("결승타"))
+    winning_hit = label_value(text, "결승타", start)
+    home_runs = label_value(text, "홈런", start)
+    parts = []
+    if winning_hit and winning_hit not in ("없음", "-"):
+        prefix = ""
+        if game.get("homeScore", 0) > game.get("awayScore", 0) and re.search(r"(9|10|11|12)회말", winning_hit):
+            prefix = "끝내기 "
+        parts.append(prefix + "결승타 " + winning_hit)
+    if home_runs and home_runs not in ("없음", "-"):
+        parts.append("홈런 " + home_runs)
+    key_scene = ", ".join(parts)
+    if not key_scene and game.get("awayScore") == game.get("homeScore"):
+        key_scene = "무승부"
+    return {
+        "awayStarter": away_starter,
+        "homeStarter": home_starter,
+        "keyScene": key_scene,
+        "winPitcher": results.get("승", ""),
+        "losePitcher": results.get("패", ""),
+        "savePitcher": results.get("세", ""),
+    }
+
+def fetch_way(way, game, sr_id):
+    name, method, url = way
+    params = {
+        "leId": 1,
+        "srId": sr_id,
+        "seasonId": int(game["date"][:4]),
+        "gameId": game["gameId"],
+    }
+    last_error = None
+    for _ in range(2):
+        try:
+            if method == "POST":
+                data = urllib.parse.urlencode(params).encode()
+                headers = {**HEADERS, "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"}
+                req = urllib.request.Request(url, data=data, headers=headers)
+            else:
+                req = urllib.request.Request(url + "?" + urllib.parse.urlencode(params), headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=12) as res:
+                return res.read().decode("utf-8", "ignore")
+        except Exception as e:
+            last_error = e
+    raise last_error
+
+def fetch_detail(game, ways):
+    for way in ways:
+        for sr_id in SR_IDS:
+            try:
+                detail = parse_detail(fetch_way(way, game, sr_id), game)
+            except Exception:
+                detail = None
+            if detail:
+                return detail
+            if sr_id == 0 and way != ways[0]:
+                break
+    return None
+
+def needs_fill(game):
+    return not (game.get("awayStarter") and game.get("homeStarter") and game.get("keyScene"))
 
 def main():
-    main_url = BASE + "/Schedule/GameCenter/Main.aspx?gameDate=" + GAME_DATE + "&gameId=" + GAME_ID + "&leId=1&section=REVIEW"
-    main_page = fetch(main_url)
-    print("메인 페이지", len(main_page), "글자 쿠키", len(JAR), "개예요", flush=True)
-    for piece in snippets(main_page, ["Review.aspx", "AjaxHtml", "section=REVIEW", "data-url"], 12):
-        print("메인 조각:", piece[:240], flush=True)
-    scripts = re.findall(r"<script[^>]+src=[\'\"]([^\'\"]+)[\'\"]", main_page, flags=re.I)
-    for src in scripts:
-        if "AjaxHtml" in src or "GameList" in src:
+    with open("materials.json", encoding="utf-8") as f:
+        data = json.load(f)
+    years = data.get("years") or {}
+    all_games = [g for year in sorted(years) for g in years[year]]
+    print("전체", len(all_games), "경기예요", flush=True)
+    todo = [g for g in all_games if needs_fill(g) and g.get("gameId")]
+    print("채울 경기", len(todo), "경기예요", flush=True)
+    if not todo:
+        print("다 채워져 있어요", flush=True)
+        return
+    test_game = todo[0]
+    print("보기 경기", test_game["date"], test_game["away"], test_game["home"], test_game["gameId"], flush=True)
+    good_ways = []
+    for way in WAYS:
+        try:
+            raw = fetch_way(way, test_game, 0)
+            lines = html_to_lines(raw)
+            print("방식", way[0], "성공", len(raw), "글자 선발포함", "선발" in raw, "결승타포함", "결승타" in raw, flush=True)
+            for line in [x for x in lines if "선발" in x or "결승타" in x][:5]:
+                print("방식", way[0], "줄:", line[:170], flush=True)
+            detail = parse_detail(raw, test_game)
+            print("방식", way[0], "읽은 결과:", detail, flush=True)
+            if detail:
+                good_ways.append(way)
+        except Exception as e:
+            print("방식", way[0], "실패", type(e).__name__, e, flush=True)
+    if not good_ways:
+        print("아직 못 읽어요 위에 방식 줄 사진 보내주세요", flush=True)
+        return
+    ways = good_ways + [w for w in WAYS if w not in good_ways]
+    done = 0
+    filled = 0
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        futures = {pool.submit(fetch_detail, g, ways): g for g in todo}
+        for fut in as_completed(futures):
+            game = futures[fut]
+            done += 1
             try:
-                js = fetch(src)
-                print("파일", src.split("/")[-1].split("?")[0], len(js), "글자예요", flush=True)
-                for piece in snippets(js, ["ajax", "url"], 5):
-                    print("파일 조각:", piece[:240], flush=True)
-            except Exception as e:
-                print("파일 실패", src, type(e).__name__, e, flush=True)
-    payloads = [
-        {},
-        {"gameDate": GAME_DATE},
-        {"leId": 1, "gameDate": GAME_DATE},
-        {"date": GAME_DATE},
-    ]
-    for payload in payloads:
-        try:
-            body = post_json(BASE + "/ws/Main.asmx/GetKboGameList", payload)
-            print("GetKboGameList", payload, "성공", len(body), "글자 선발포함", "선발" in body, flush=True)
-            print("GetKboGameList 보기:", body[:400].replace("\n", " "), flush=True)
-        except Exception as e:
-            print("GetKboGameList", payload, "실패", type(e).__name__, e, flush=True)
-    try:
-        body = post_json(BASE + "/ws/Schedule.asmx/GetScheduleList", {"leId": 1, "srIdList": "0,9", "seasonId": 2022, "gameMonth": "04", "teamId": ""})
-        print("GetScheduleList 대조 성공", len(body), "글자예요", flush=True)
-    except Exception as e:
-        print("GetScheduleList 대조 실패", type(e).__name__, e, flush=True)
-    payload = {"leId": 1, "srId": 0, "seasonId": 2022, "gameId": GAME_ID, "gameDate": GAME_DATE}
-    for name in ["GetGameScore", "GetGameRecord", "GetBoxScore", "GetReview"]:
-        try:
-            body = post_json(BASE + "/ws/Schedule.asmx/" + name, payload)
-            print("후보", name, "성공", len(body), "글자 선발포함", "선발" in body, "결승타포함", "결승타" in body, flush=True)
-            print("후보", name, "보기:", body[:300].replace("\n", " "), flush=True)
-        except Exception as e:
-            print("후보", name, "실패", type(e).__name__, e, flush=True)
-    print("문 찾기 끝났어요 위에서부터 사진 보내주세요", flush=True)
+                detail = fut.result()
+            except Exception:
+                detail = None
+            if detail:
+                game.update(detail)
+                filled += 1
+            if done % 200 == 0 or done == len(todo):
+                print(done, "경기 봤어요 채운 경기", filled, "경기예요", flush=True)
+    still = [g for g in all_games if needs_fill(g)]
+    print("이번에 채운 경기", filled, "경기예요", flush=True)
+    print("아직 빈칸인 경기", len(still), "경기예요", flush=True)
+    for year in sorted(years):
+        games = years[year]
+        ok = sum(1 for g in games if not needs_fill(g))
+        print(year, ok, "/", len(games), "경기 채워졌어요", flush=True)
+    for game in all_games[:2] + all_games[-2:]:
+        print("보기", game["date"], game["away"], game.get("awayStarter"), "vs", game["home"], game.get("homeStarter"), game.get("keyScene"), flush=True)
+    data["updatedAt"] = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    data["counts"] = {y: len(v) for y, v in years.items()}
+    with open("materials.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    print("materials.json 저장 완료예요", flush=True)
 
 if __name__ == "__main__":
     main()
