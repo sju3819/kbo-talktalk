@@ -1,9 +1,9 @@
 # 기출 출처 검사표
 
 - 기출 문제: 100개
-- 출처 다 찬 문제: 59개
-- 출처 빈 문제: 41개
-- 빈칸 총: 162개
+- 출처 다 찬 문제: 99개
+- 출처 빈 문제: 1개
+- 빈칸 총: 2개
 
 | 문제 | 유형 | 연도 | 날짜 | 경기 | 출처 1 | 출처 2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@
 | 셔플-2026-2 | 셔플 | 2026 | 2026-05-08 | KT 대 키움 | [뉴센](https://m.newsen.com/news_view.php?uid=202605082136281031) | [스타뉴스](https://www.starnewskorea.com/en/sports/2026/05/10/2026050815492516087) |
 | 네컷 분리-2022-1 | 네컷 분리 | 2022 | 2022-07-12 | 삼성 대 KT | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220712&gameId=20220712SSKT0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr:443/page/view/2022071222524906210) |
 | 네컷 분리-2022-2 | 네컷 분리 | 2022 | 2022-09-14 | SSG 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220914&gameId=20220914SKLT0&leId=1&section=REVIEW) | [스포츠서울](https://www.sportsseoul.com:443/news/read/1150694?ref=naver) |
-| 네컷 분리-2023-1 | 네컷 분리 | 2023 | 2023-04-25 | NC 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230425&gameId=20230425NCHT0&leId=1&section=REVIEW) | [SPOTV NEWS](https://www.spotvnews.co.kr/news/articleView.html?idxno=639859) |
+| 네컷 분리-2023-1 | 네컷 분리 | 2023 | 2023-04-25 | NC 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230425&gameId=20230425NCHT0&leId=1&section=REVIEW) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=639859) |
 | 네컷 분리-2023-2 | 네컷 분리 | 2023 | 2023-04-07 | 삼성 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230407&gameId=20230407SSLG0&leId=1&section=REVIEW) | [일간스포츠](https://isplus.com/article/view/isp202510020001) |
 | 네컷 분리-2024-1 | 네컷 분리 | 2024 | 2024-08-03 | SSG 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240803&gameId=20240803SKSS0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2026-12-04/202612040100028190001827) |
 | 네컷 분리-2024-2 | 네컷 분리 | 2024 | 2024-06-11 | 키움 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240611&gameId=20240611WOLT0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2024-06-22/202406220100165730023259) |
@@ -35,7 +35,7 @@
 | 인터뷰-2024-2 | 인터뷰 | 2024 | 2024-03-26 | 키움 대 NC | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240326&gameId=20240326WONC0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112900059) |
 | 인터뷰-2025-1 | 인터뷰 | 2025 | 2025-09-18 | LG 대 KT | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250918&gameId=20250918LGKT2&leId=1&section=REVIEW) | [일간스포츠](https://isplus.com/article/view/isp202607090257) |
 | 인터뷰-2025-2 | 인터뷰 | 2025 | 2025-06-04 | 삼성 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250604&gameId=20250604SSSK0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112351196) |
-| 인터뷰-2026-1 | 인터뷰 | 2026 | 2026-08-12 | KT 대 NC | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260812&gameId=20260812KTNC0&leId=1&section=REVIEW) | 빈칸 |
+| 인터뷰-2026-1 | 인터뷰 | 2026 | 2026-08-12 | KT 대 NC | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260812&gameId=20260812KTNC0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112752404) |
 | 인터뷰-2026-2 | 인터뷰 | 2026 | 2026-10-10 | NC 대 한화 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20261010&gameId=20261010NCHH0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112569906) |
 | 비디오 판독-2022-1 | 비디오 판독 | 2022 | 2022-04-12 | SSG 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220412&gameId=20220412SKLG0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2022-05-22/202205220100181730012411) |
 | 비디오 판독-2022-2 | 비디오 판독 | 2022 | 2022-09-22 | 두산 대 키움 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220922&gameId=20220922OBWO0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2026-04-22/202604220100153710009975) |
@@ -56,7 +56,7 @@
 | 유추-2025-1 | 유추 | 2025 | 2025-04-12 | 롯데 대 NC | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250412&gameId=20250412LTNC0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2026/06/12/2026061215320541870) |
 | 유추-2025-2 | 유추 | 2025 | 2025-04-19 | 롯데 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250419&gameId=20250419LTSS0&leId=1&section=REVIEW) | [스포츠서울](https://www.sportsseoul.com/news/read/1537259?ref=naver) |
 | 유추-2026-1 | 유추 | 2026 | 2026-05-30 | KIA 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260530&gameId=20260530HTLG0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2025123114092159236) |
-| 유추-2026-2 | 유추 | 2026 | 2026-04-25 | 롯데 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260425&gameId=20260425LTHT0&leId=1&section=REVIEW) | [SPOTV NEWS](https://www.spotvnews.co.kr/news/articleView.html?idxno=792294) |
+| 유추-2026-2 | 유추 | 2026 | 2026-04-25 | 롯데 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260425&gameId=20260425LTHT0&leId=1&section=REVIEW) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=792294) |
 | 소거-2022-1 | 소거 | 2022 | 2022-08-30 | 롯데 대 키움 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220830&gameId=20220830LTWO0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2024/07/31/2024073106364552873) |
 | 소거-2022-2 | 소거 | 2022 | 2022-10-05 | LG 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20221005&gameId=20221005LGHT0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2024/01/29/2024012915083434282) |
 | 소거-2023-1 | 소거 | 2023 | 2023-08-17 | SSG 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230817&gameId=20230817SKLT0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2023/08/17/2023081713502045525) |
@@ -67,43 +67,43 @@
 | 소거-2025-2 | 소거 | 2025 | 2025-04-19 | NC 대 한화 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250419&gameId=20250419NCHH0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2026/05/20/2026052000370443347) |
 | 소거-2026-1 | 소거 | 2026 | 2026-09-08 | KIA 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260908&gameId=20260908HTSS0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2025123114092159236) |
 | 소거-2026-2 | 소거 | 2026 | 2026-04-04 | SSG 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260404&gameId=20260404SKLT0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2026072122105637363) |
-| A3B1-2022-1 | A3B1 | 2022 | 2022-09-13 | LG 대 두산 | 빈칸 | 빈칸 |
-| A3B1-2022-2 | A3B1 | 2022 | 2022-10-06 | LG 대 KIA | 빈칸 | 빈칸 |
-| A3B1-2023-1 | A3B1 | 2023 | 2023-06-11 | 롯데 대 삼성 | 빈칸 | 빈칸 |
-| A3B1-2023-2 | A3B1 | 2023 | 2023-04-26 | KT 대 키움 | 빈칸 | 빈칸 |
-| A3B1-2024-1 | A3B1 | 2024 | 2024-04-21 | LG 대 SSG | 빈칸 | 빈칸 |
-| A3B1-2024-2 | A3B1 | 2024 | 2024-08-09 | 두산 대 SSG | 빈칸 | 빈칸 |
-| A3B1-2025-1 | A3B1 | 2025 | 2025-05-27 | 롯데 대 삼성 | 빈칸 | 빈칸 |
-| A3B1-2025-2 | A3B1 | 2025 | 2025-07-23 | SSG 대 삼성 | 빈칸 | 빈칸 |
-| A3B1-2026-1 | A3B1 | 2026 | 2026-07-30 | 두산 대 SSG | 빈칸 | 빈칸 |
-| A3B1-2026-2 | A3B1 | 2026 | 2026-06-18 | 키움 대 삼성 | 빈칸 | 빈칸 |
-| 동선-2022-1 | 동선 | 2022 | 2022-04-02 | 롯데 대 키움 | 빈칸 | 빈칸 |
-| 동선-2022-2 | 동선 | 2022 | 2022-04-02 | 삼성 대 KT | 빈칸 | 빈칸 |
-| 동선-2023-1 | 동선 | 2023 | 2023-04-02 | 롯데 대 두산 | 빈칸 | 빈칸 |
-| 동선-2023-2 | 동선 | 2023 | 2023-09-22 | 두산 대 삼성 | 빈칸 | 빈칸 |
-| 동선-2024-1 | 동선 | 2024 | 2024-07-11 | 한화 대 키움 | 빈칸 | 빈칸 |
-| 동선-2024-2 | 동선 | 2024 | 2024-03-23 | 한화 대 LG | 빈칸 | 빈칸 |
-| 동선-2025-1 | 동선 | 2025 | 2025-03-25 | 한화 대 LG | 빈칸 | 빈칸 |
-| 동선-2025-2 | 동선 | 2025 | 2025-03-25 | 두산 대 KT | 빈칸 | 빈칸 |
-| 동선-2026-1 | 동선 | 2026 | 2026-09-11 | SSG 대 KIA | 빈칸 | 빈칸 |
-| 동선-2026-2 | 동선 | 2026 | 2026-06-18 | KT 대 두산 | 빈칸 | 빈칸 |
-| 경기 상황-2022-1 | 경기 상황 | 2022 | 2022-04-26 | NC 대 두산 | 빈칸 | 빈칸 |
-| 경기 상황-2022-2 | 경기 상황 | 2022 | 2022-04-24 | 롯데 대 삼성 | 빈칸 | 빈칸 |
-| 경기 상황-2023-1 | 경기 상황 | 2023 | 2023-08-25 | LG 대 NC | 빈칸 | 빈칸 |
-| 경기 상황-2023-2 | 경기 상황 | 2023 | 2023-07-06 | KT 대 LG | 빈칸 | 빈칸 |
-| 경기 상황-2024-1 | 경기 상황 | 2024 | 2024-09-12 | 롯데 대 KIA | 빈칸 | 빈칸 |
-| 경기 상황-2024-2 | 경기 상황 | 2024 | 2024-06-02 | LG 대 두산 | 빈칸 | 빈칸 |
-| 경기 상황-2025-1 | 경기 상황 | 2025 | 2025-07-29 | 삼성 대 한화 | 빈칸 | 빈칸 |
-| 경기 상황-2025-2 | 경기 상황 | 2025 | 2025-04-04 | KT 대 SSG | 빈칸 | 빈칸 |
-| 경기 상황-2026-1 | 경기 상황 | 2026 | 2026-04-26 | LG 대 두산 | 빈칸 | 빈칸 |
-| 경기 상황-2026-2 | 경기 상황 | 2026 | 2026-06-05 | 한화 대 롯데 | 빈칸 | 빈칸 |
-| 다섯 고개-2022-1 | 다섯 고개 | 2022 | 2022-08-25 | KIA 대 LG | 빈칸 | 빈칸 |
-| 다섯 고개-2022-2 | 다섯 고개 | 2022 | 2022-05-11 | NC 대 롯데 | 빈칸 | 빈칸 |
-| 다섯 고개-2023-1 | 다섯 고개 | 2023 | 2023-06-07 | KT 대 롯데 | 빈칸 | 빈칸 |
-| 다섯 고개-2023-2 | 다섯 고개 | 2023 | 2023-06-23 | 삼성 대 SSG | 빈칸 | 빈칸 |
-| 다섯 고개-2024-1 | 다섯 고개 | 2024 | 2024-08-10 | 두산 대 SSG | 빈칸 | 빈칸 |
-| 다섯 고개-2024-2 | 다섯 고개 | 2024 | 2024-09-05 | SSG 대 LG | 빈칸 | 빈칸 |
-| 다섯 고개-2025-1 | 다섯 고개 | 2025 | 2025-07-19 | 두산 대 SSG | 빈칸 | 빈칸 |
-| 다섯 고개-2025-2 | 다섯 고개 | 2025 | 2025-09-17 | SSG 대 NC | 빈칸 | 빈칸 |
-| 다섯 고개-2026-1 | 다섯 고개 | 2026 | 2026-05-28 | LG 대 롯데 | 빈칸 | 빈칸 |
-| 다섯 고개-2026-2 | 다섯 고개 | 2026 | 2026-05-10 | LG 대 한화 | 빈칸 | 빈칸 |
+| A3B1-2022-1 | A3B1 | 2022 | 2022-09-13 | LG 대 두산 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220913&gameId=20220913LGOB0&leId=1&section=REVIEW) | [스포탈코리아](https://www.sportalkorea.com/news/articleView.html?idxno=2024092311062862) |
+| A3B1-2022-2 | A3B1 | 2022 | 2022-10-06 | LG 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20221006&gameId=20221006LGHT0&leId=1&section=REVIEW) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=655829) |
+| A3B1-2023-1 | A3B1 | 2023 | 2023-06-11 | 롯데 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230611&gameId=20230611LTSS0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2025060920054789857) |
+| A3B1-2023-2 | A3B1 | 2023 | 2023-04-26 | KT 대 키움 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230426&gameId=20230426KTWO0&leId=1&section=REVIEW) | [스포츠서울](https://www.sportsseoul.com/news/read/1302062?ref=naver) |
+| A3B1-2024-1 | A3B1 | 2024 | 2024-04-21 | LG 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240421&gameId=20240421LGSK1&leId=1&section=REVIEW) | [스포츠서울](https://www.sportsseoul.com/news/read/1465541?ref=naver) |
+| A3B1-2024-2 | A3B1 | 2024 | 2024-08-09 | 두산 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240809&gameId=20240809OBSK0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2024/08/09/2024080918004854440) |
+| A3B1-2025-1 | A3B1 | 2025 | 2025-05-27 | 롯데 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250527&gameId=20250527LTSS0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2026-06-25/202606250100184040012133) |
+| A3B1-2025-2 | A3B1 | 2025 | 2025-07-23 | SSG 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250723&gameId=20250723SKSS0&leId=1&section=REVIEW) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=775032) |
+| A3B1-2026-1 | A3B1 | 2026 | 2026-07-30 | 두산 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260730&gameId=20260730OBSK0&leId=1&section=REVIEW) | 빈칸 |
+| A3B1-2026-2 | A3B1 | 2026 | 2026-06-18 | 키움 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260618&gameId=20260618WOSS0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2026-06-18/202606180100130400008460) |
+| 동선-2022-1 | 동선 | 2022 | 2022-04-02 | 롯데 대 키움 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220402&gameId=20220402LTWO0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2025-04-08/202504080100062430008444) |
+| 동선-2022-2 | 동선 | 2022 | 2022-04-02 | 삼성 대 KT | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220402&gameId=20220402SSKT0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2026/04/02/2026040209025137477) |
+| 동선-2023-1 | 동선 | 2023 | 2023-04-02 | 롯데 대 두산 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230402&gameId=20230402LTOB0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2025-08-16/202508160100107530014505) |
+| 동선-2023-2 | 동선 | 2023 | 2023-09-22 | 두산 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230922&gameId=20230922OBSS0&leId=1&section=REVIEW) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=638379) |
+| 동선-2024-1 | 동선 | 2024 | 2024-07-11 | 한화 대 키움 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240711&gameId=20240711HHWO0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2025-08-12/202508120100083780010782) |
+| 동선-2024-2 | 동선 | 2024 | 2024-03-23 | 한화 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240323&gameId=20240323HHLG0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2026-06-25/202606250100176100011584) |
+| 동선-2025-1 | 동선 | 2025 | 2025-03-25 | 한화 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250325&gameId=20250325HHLG0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2025121217473838663) |
+| 동선-2025-2 | 동선 | 2025 | 2025-03-25 | 두산 대 KT | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250325&gameId=20250325OBKT0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2025/01/22/2025012210115247813) |
+| 동선-2026-1 | 동선 | 2026 | 2026-09-11 | SSG 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260911&gameId=20260911SKHT0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2025011304052383826) |
+| 동선-2026-2 | 동선 | 2026 | 2026-06-18 | KT 대 두산 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260618&gameId=20260618KTOB0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2025123114092159236) |
+| 경기 상황-2022-1 | 경기 상황 | 2022 | 2022-04-26 | NC 대 두산 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220426&gameId=20220426NCOB0&leId=1&section=REVIEW) | [스포츠서울](https://www.sportsseoul.com/news/read/1386936?ref=naver) |
+| 경기 상황-2022-2 | 경기 상황 | 2022 | 2022-04-24 | 롯데 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220424&gameId=20220424LTSS0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2026-06-25/202606250100179470011846) |
+| 경기 상황-2023-1 | 경기 상황 | 2023 | 2023-08-25 | LG 대 NC | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230825&gameId=20230825LGNC0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2023/10/30/2023103019185748779) |
+| 경기 상황-2023-2 | 경기 상황 | 2023 | 2023-07-06 | KT 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230706&gameId=20230706KTLG0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2023-11-08/202311090100067830008428) |
+| 경기 상황-2024-1 | 경기 상황 | 2024 | 2024-09-12 | 롯데 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240912&gameId=20240912LTHT0&leId=1&section=REVIEW) | [네이버 뉴스](https://n.news.naver.com/mnews/article/032/0003485362?sid=102) |
+| 경기 상황-2024-2 | 경기 상황 | 2024 | 2024-06-02 | LG 대 두산 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240602&gameId=20240602LGOB0&leId=1&section=REVIEW) | [네이버 뉴스](https://n.news.naver.com/mnews/article/469/0000934236?sid=102) |
+| 경기 상황-2025-1 | 경기 상황 | 2025 | 2025-07-29 | 삼성 대 한화 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250729&gameId=20250729SSHH0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2026062417113968594) |
+| 경기 상황-2025-2 | 경기 상황 | 2025 | 2025-04-04 | KT 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250404&gameId=20250404KTSK0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2025123114092159236) |
+| 경기 상황-2026-1 | 경기 상황 | 2026 | 2026-04-26 | LG 대 두산 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260426&gameId=20260426LGOB0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112868907) |
+| 경기 상황-2026-2 | 경기 상황 | 2026 | 2026-06-05 | 한화 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260605&gameId=20260605HHLT0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2026090620360898009) |
+| 다섯 고개-2022-1 | 다섯 고개 | 2022 | 2022-08-25 | KIA 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220825&gameId=20220825HTLG0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2026032610325686169) |
+| 다섯 고개-2022-2 | 다섯 고개 | 2022 | 2022-05-11 | NC 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220511&gameId=20220511NCLT0&leId=1&section=REVIEW) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=582666) |
+| 다섯 고개-2023-1 | 다섯 고개 | 2023 | 2023-06-07 | KT 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230607&gameId=20230607KTLT0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112589135) |
+| 다섯 고개-2023-2 | 다섯 고개 | 2023 | 2023-06-23 | 삼성 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230623&gameId=20230623SSSK0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2026032610325686169) |
+| 다섯 고개-2024-1 | 다섯 고개 | 2024 | 2024-08-10 | 두산 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240810&gameId=20240810OBSK0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2024091017343960811) |
+| 다섯 고개-2024-2 | 다섯 고개 | 2024 | 2024-09-05 | SSG 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240905&gameId=20240905SKLG0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr/page/view/2026070516054690368) |
+| 다섯 고개-2025-1 | 다섯 고개 | 2025 | 2025-07-19 | 두산 대 SSG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250719&gameId=20250719OBSK0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112620809) |
+| 다섯 고개-2025-2 | 다섯 고개 | 2025 | 2025-09-17 | SSG 대 NC | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250917&gameId=20250917SKNC0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2025-09-09/202509090100065580010296) |
+| 다섯 고개-2026-1 | 다섯 고개 | 2026 | 2026-05-28 | LG 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260528&gameId=20260528LGLT0&leId=1&section=REVIEW) | [스포츠조선](https://www.sportschosun.com/baseball/2026-06-26/202606260100185500012241) |
+| 다섯 고개-2026-2 | 다섯 고개 | 2026 | 2026-05-10 | LG 대 한화 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260510&gameId=20260510LGHH0&leId=1&section=REVIEW) | [OSEN](http://www.osen.co.kr/article/G1112813048) |
