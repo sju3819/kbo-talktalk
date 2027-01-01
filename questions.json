@@ -818,7 +818,7 @@
    ],
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260515&gameId=20260515LTOB0&leId=1&section=REVIEW",
-   "source2Name": "www.osen.co.kr",
+   "source2Name": "OSEN",
    "source2Url": "http://www.osen.co.kr/article/G1112861838"
   },
   {
@@ -1010,7 +1010,7 @@
    "stars": 2,
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240326&gameId=20240326WONC0&leId=1&section=REVIEW",
-   "source2Name": "www.osen.co.kr",
+   "source2Name": "OSEN",
    "source2Url": "http://www.osen.co.kr/article/G1112900059"
   },
   {
@@ -1074,7 +1074,7 @@
    "stars": 2,
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250604&gameId=20250604SSSK0&leId=1&section=REVIEW",
-   "source2Name": "www.osen.co.kr",
+   "source2Name": "OSEN",
    "source2Url": "http://www.osen.co.kr/article/G1112351196"
   },
   {
@@ -1138,7 +1138,7 @@
    "stars": 3,
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20261010&gameId=20261010NCHH0&leId=1&section=REVIEW",
-   "source2Name": "www.osen.co.kr",
+   "source2Name": "OSEN",
    "source2Url": "http://www.osen.co.kr/article/G1112569906"
   },
   {
@@ -1234,7 +1234,7 @@
    "stars": 2,
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20231013&gameId=20231013LGNC0&leId=1&section=REVIEW",
-   "source2Name": "www.osen.co.kr",
+   "source2Name": "OSEN",
    "source2Url": "http://www.osen.co.kr/article/G1112300299"
   },
   {
@@ -1426,7 +1426,7 @@
    "stars": 2,
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260730&gameId=20260730HTSS0&leId=1&section=REVIEW",
-   "source2Name": "www.osen.co.kr",
+   "source2Name": "OSEN",
    "source2Url": "http://www.osen.co.kr/article/G1112900551"
   },
   {
@@ -1487,11 +1487,11 @@
    ],
    "answer": "키움",
    "answerIndex": 2,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220714&gameId=20220714WOSK0&leId=1&section=REVIEW",
+   "source2Name": "연합뉴스",
+   "source2Url": "https://www.yna.co.kr/view/AKR20260822021500007?input=1195m"
   },
   {
    "id": "유추-2022-2",
@@ -1520,10 +1520,10 @@
    "answer": "키움",
    "answerIndex": 0,
    "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220828&gameId=20220828WOLG0&leId=1&section=REVIEW",
+   "source2Name": "일간스포츠",
+   "source2Url": "https://isplus.com/article/view/isp202208310003"
   },
   {
    "id": "유추-2023-1",
@@ -1551,11 +1551,11 @@
    ],
    "answer": "NC",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 2,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20231005&gameId=20231005NCSK0&leId=1&section=REVIEW",
+   "source2Name": "마이데일리",
+   "source2Url": "https://www.mydaily.co.kr/page/view/2025121217473838663"
   },
   {
    "id": "유추-2023-2",
@@ -1583,11 +1583,11 @@
    ],
    "answer": "두산",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230407&gameId=20230407OBHT0&leId=1&section=REVIEW",
+   "source2Name": "네이버 뉴스",
+   "source2Url": "https://n.news.naver.com/mnews/article/119/0003098671?sid=101"
   },
   {
    "id": "유추-2024-1",
@@ -1616,10 +1616,10 @@
    "answer": "KT",
    "answerIndex": 0,
    "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240426&gameId=20240426KTSK0&leId=1&section=REVIEW",
+   "source2Name": "마이데일리",
+   "source2Url": "https://www.mydaily.co.kr/page/view/2025123114092159236"
   },
   {
    "id": "유추-2024-2",
@@ -1647,11 +1647,11 @@
    ],
    "answer": "KT",
    "answerIndex": 3,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 2,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240718&gameId=20240718KTWO0&leId=1&section=REVIEW",
+   "source2Name": "마이데일리",
+   "source2Url": "https://www.mydaily.co.kr/page/view/2025123114092159236"
   },
   {
    "id": "유추-2025-1",
@@ -1679,11 +1679,11 @@
    ],
    "answer": "롯데",
    "answerIndex": 3,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250412&gameId=20250412LTNC0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2026/06/12/2026061215320541870"
   },
   {
    "id": "유추-2025-2",
@@ -1711,11 +1711,11 @@
    ],
    "answer": "롯데",
    "answerIndex": 2,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250419&gameId=20250419LTSS0&leId=1&section=REVIEW",
+   "source2Name": "스포츠서울",
+   "source2Url": "https://www.sportsseoul.com/news/read/1537259?ref=naver"
   },
   {
    "id": "유추-2026-1",
@@ -1743,11 +1743,11 @@
    ],
    "answer": "KIA",
    "answerIndex": 2,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260530&gameId=20260530HTLG0&leId=1&section=REVIEW",
+   "source2Name": "마이데일리",
+   "source2Url": "https://www.mydaily.co.kr/page/view/2025123114092159236"
   },
   {
    "id": "유추-2026-2",
@@ -1775,11 +1775,11 @@
    ],
    "answer": "롯데",
    "answerIndex": 2,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260425&gameId=20260425LTHT0&leId=1&section=REVIEW",
+   "source2Name": "SPOTV NEWS",
+   "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=792294"
   },
   {
    "id": "소거-2022-1",
@@ -1808,10 +1808,10 @@
    "answer": "롯데",
    "answerIndex": 0,
    "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220830&gameId=20220830LTWO0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2024/07/31/2024073106364552873"
   },
   {
    "id": "소거-2022-2",
@@ -1839,11 +1839,11 @@
    ],
    "answer": "LG",
    "answerIndex": 1,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20221005&gameId=20221005LGHT0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2024/01/29/2024012915083434282"
   },
   {
    "id": "소거-2023-1",
@@ -1871,11 +1871,11 @@
    ],
    "answer": "SSG",
    "answerIndex": 1,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230817&gameId=20230817SKLT0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2023/08/17/2023081713502045525"
   },
   {
    "id": "소거-2023-2",
@@ -1903,11 +1903,11 @@
    ],
    "answer": "롯데",
    "answerIndex": 1,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 2,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230502&gameId=20230502LTHT0&leId=1&section=REVIEW",
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2026-06-21/202606210100142770009361"
   },
   {
    "id": "소거-2024-1",
@@ -1936,10 +1936,10 @@
    "answer": "KT",
    "answerIndex": 1,
    "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240602&gameId=20240602KTHT0&leId=1&section=REVIEW",
+   "source2Name": "네이버 뉴스",
+   "source2Url": "https://n.news.naver.com/mnews/article/469/0000922972?sid=102"
   },
   {
    "id": "소거-2024-2",
@@ -1967,11 +1967,11 @@
    ],
    "answer": "롯데",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240731&gameId=20240731LTSK0&leId=1&section=REVIEW",
+   "source2Name": "연합뉴스",
+   "source2Url": "https://www.yna.co.kr/view/AKR20260723095800007?input=1195m"
   },
   {
    "id": "소거-2025-1",
@@ -1999,11 +1999,11 @@
    ],
    "answer": "한화",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250527&gameId=20250527HHLG0&leId=1&section=REVIEW",
+   "source2Name": "OSEN",
+   "source2Url": "http://www.osen.co.kr/article/G1112850676"
   },
   {
    "id": "소거-2025-2",
@@ -2031,11 +2031,11 @@
    ],
    "answer": "NC",
    "answerIndex": 3,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250419&gameId=20250419NCHH0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2026/05/20/2026052000370443347"
   },
   {
    "id": "소거-2026-1",
@@ -2063,11 +2063,11 @@
    ],
    "answer": "KIA",
    "answerIndex": 3,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 2,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260908&gameId=20260908HTSS0&leId=1&section=REVIEW",
+   "source2Name": "마이데일리",
+   "source2Url": "https://www.mydaily.co.kr/page/view/2025123114092159236"
   },
   {
    "id": "소거-2026-2",
@@ -2095,11 +2095,11 @@
    ],
    "answer": "SSG",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260404&gameId=20260404SKLT0&leId=1&section=REVIEW",
+   "source2Name": "마이데일리",
+   "source2Url": "https://www.mydaily.co.kr/page/view/2026072122105637363"
   },
   {
    "id": "A3B1-2022-1",
