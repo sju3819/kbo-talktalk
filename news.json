@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 03:20",
+  "updatedAt": "2027-01-02 04:12",
   "categories": {
     "경기 결과": [
       {
@@ -33,13 +33,6 @@
         "source": "CBC뉴스"
       },
       {
-        "title": "양현종·최정·최형우, 2027시즌 KBO 대기록 사냥 나선다",
-        "summary": "양현종·최정·최형우, 2027시즌 KBO 대기록 사냥 나선다 톱스타뉴스",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRdDh4MEFCVEFCUGJHUUtPaDRmdWJSUzdXQm9OZTBjMVRZN0Q1THlBc1FpUGVORWtTNXRtdy1qVl8xNzJUVXd0d19UcnpuNERvZmhsSGhNb0pLUVNxdUtycXdHQlN6WWFoMXVxc1Q1US1wdw?oc=5",
-        "date": "2027년 01월 01일 13:15",
-        "source": "톱스타뉴스"
-      },
-      {
         "title": "'이럴 수가' 韓야구 올림픽 진출 초비상! 프리미어12 1위만이 살길인데, 日 최정예 출격 예고 \"빅리거도 출전 제안할 것\"",
         "summary": "'이럴 수가' 韓야구 올림픽 진출 초비상! 프리미어12 1위만이 살길인데, 日 최정예 출격 예고 \"빅리거도 출전 제안할 것\" 조선일보",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk9qUi1YVXdYM1FydXlSMmR2SWdiVlhKdUFMNFVBeW0zeGVGQzVCRl9rSFBxeDB6R1BldXA5U21tVy1sWUdGTUw1cGVSX2VZOTdjX3JvOG14YkdnRjdrdU93V3prR19KV2QzWVpFbElSSVhiSWpEd1ZjU1VzQ3NkeHhjUQ?oc=5",
@@ -59,9 +52,23 @@
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPVk1tMFMzSS1pUld0dmxsSVk1ckJ1VnBIQS1HQzhlTzc3cHl6eWxFZXJwMlJIWm1uSHJtLTFsQ0tmUkptcEMwM3l1SnE?oc=5",
         "date": "2026년 12월 31일 17:00",
         "source": "대구MBC"
+      },
+      {
+        "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
+        "summary": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위 스포츠조선",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZ1JzQ1dWcUFXZXFxY2Y0UG5JTkZMVTdLWDAyV3Rldll6VVZkNHZYdGRna2JHYXk1MzRuakJiS1owNWVhS3FjZU5lQmJPTGlGRG02blJETkhrb2tsbGJhRkFJWUVhX21odm9CS2RjTmctY2J0ZW9iRldhd29zUQ?oc=5",
+        "date": "2026년 12월 31일 00:57",
+        "source": "스포츠조선"
       }
     ],
     "선수 소식": [
+      {
+        "title": "연평균 30억원이 기본?... KBO리그 몸값 ‘뉴노멀’에 이의 있습니다",
+        "summary": "연평균 30억원이 기본?... KBO리그 몸값 ‘뉴노멀’에 이의 있습니다 주간조선",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yNU9TdW1HQTFhcnBqVDJrMXFjbWR2MVRMcjFQWERzVy05bGNIUkpmcHNIQXQ0RVlJbXduUnY2S085cjZVbTdvUkVMclR2Z284a3BIU1c4UjBLVGllMUNHYVR3TzFTVmViLWRz?oc=5",
+        "date": "2027년 01월 02일 04:00",
+        "source": "주간조선"
+      },
       {
         "title": "KIA에서 잘 나가던 시절이 그립다…국가대표 유격수의 회상, 퇴출 당해도 잊을수 없는 순간",
         "summary": "KIA에서 잘 나가던 시절이 그립다…국가대표 유격수의 회상, 퇴출 당해도 잊을수 없는 순간 SPOTV NEWS",
@@ -89,16 +96,16 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUWVCQjB4WEstZ3B3aGhFVFRUM2dxTl9KTVQ3dm01WWVlcnRoRjdNS0ZqN3M4X09UYk5zQjJfRmZFN2Q1cWxUUmJfRGRtaU9MTGg0ckxDbl9WdDQwbjB2QzBMZlZLcU0?oc=5",
         "date": "2027년 01월 01일 19:50",
         "source": "연합뉴스TV"
-      },
-      {
-        "title": "KBO MVP 폰세, 토론토 5선발 도전…좌타자 피OPS 1.010이 걸림돌",
-        "summary": "KBO MVP 폰세, 토론토 5선발 도전…좌타자 피OPS 1.010이 걸림돌 위키트리",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqOU5tWWZ2VTN2MFlOcDU4Ukp5SjIyYzhoWlpZcjhTQ216TVlrejRjQm1UQUdGQUpZSGFfUlNleE1xeHRoOG5oUElYaWpHNFhtVDNuSExn?oc=5",
-        "date": "2027년 01월 01일 19:30",
-        "source": "위키트리"
       }
     ],
     "이적·FA·트레이드": [
+      {
+        "title": "“2027년엔 또 어떤 시간이 기다릴지 모르겠지만…” 최주환 방출요청 논란, 부활은 키움에서 하는 게 가장 쉽다",
+        "summary": "“2027년엔 또 어떤 시간이 기다릴지 모르겠지만…” 최주환 방출요청 논란, 부활은 키움에서 하는 게 가장 쉽다 마이데일리",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zT2dqRzA0MGJOZThLamlrOVlLbWFORzhsWmlkRVpZeTE5VWs4aHI5bWNZRU1lRllsNnhwSy1xOG1aMzF0bl9vQjRXMU54MVlNWHVUazUxTS1nNmVSNWdXZFRkcDRndw?oc=5",
+        "date": "2027년 01월 02일 04:00",
+        "source": "마이데일리"
+      },
       {
         "title": "KBO리그 FA 시장 1018억 원…국제 경쟁력 입증 과제",
         "summary": "KBO리그 FA 시장 1018억 원…국제 경쟁력 입증 과제 메디컬투데이",
@@ -126,13 +133,6 @@
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FMGxpVGZJNk9ycE5KbmFnM0xYbEw2WjZ1eXd5ZjZwS1BQdG44UE1XdFNXOVdPSmxCUGRIaFJrT0FuWGlnRG9iUk15eFYtR2NuT0xRSE4zNkJReVV6VHlGTU5RdjlIN1MwMGhSOEFlNC1CTjRpcXhwbkZVZlN5d9IBdEFVX3lxTFBwYlhDQk1SMGZfXzktb0hfVkVvY1IzQ0RISVRpS1RHOWpnMFpydktrT01QTElxOWNYM0RQWEc4ZXZMeWE1UEdPN2txNDhBNDNNYlJFckNSTmJvWEJCYWppMFJLUXB2MURqU25BM0U0dVYzakxF?oc=5",
         "date": "2027년 01월 01일 16:58",
         "source": "오마이스타"
-      },
-      {
-        "title": "'충격' 한국야구 또 우물 안 개구리 논란, FA 1000억 돌파에도 세계랭킹 5위라니→'2위' 대만에도 밀렸다",
-        "summary": "'충격' 한국야구 또 우물 안 개구리 논란, FA 1000억 돌파에도 세계랭킹 5위라니→'2위' 대만에도 밀렸다 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZy1uaHpFeVNDOXlZNWpqc0ZHaUM1OThveDhXUUE3bUlXc3lGRnA5MTRhS05vNUlmU2pVMHlKNEF1SnZ2YzdGeHQzUHZsYWVQZ3o2dkJVdUt6RFJvNTVzNFZnZzZQeTVXdV9LRWVZNjFNQU9lZE5YampxalB3VWJEZ01ybw?oc=5",
-        "date": "2027년 01월 01일 16:12",
-        "source": "조선일보"
       }
     ],
     "부상·복귀": [
@@ -160,13 +160,6 @@
         "source": "파이트타임즈"
       },
       {
-        "title": "일본은 오타니 활용법 고민…한국 야구는 감독도 없다",
-        "summary": "일본은 오타니 활용법 고민…한국 야구는 감독도 없다 데일리안",
-        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUWNWR0pNTDRyQnNjRWljVFNpOW1NRC1YN1R2Z2h3bWF4Q1Y1SDBtc2NndmVKb21MVDY4UlhWZVdneDE2UVlZcFppdzd2RzZYejN3a1lsc3NKQTQyRVhVV2RWUkJNMk1taW81aW5yMEU1di1KTTBpendBbGJCSXBJOVNqa1JDaVMwWWdTZUdBcmExckVmRTctdWJ1RGx6S1kzWlJQYnFFRUtNdkc0VXh6ZzhmUHppd3lnNFpaSFRBdTlWZmxwSEpjazJKT3c1ZGMxTTR3OG9zM0ZicTI2azhEV1JqZUZhdzFOMU1ld2s2WmU0ZVpTSEJqTnh0M0NjVVUtUzBMWnFXTUNUUGRocm51NE9HX3RTMXFS?oc=5",
-        "date": "2027년 01월 01일 15:30",
-        "source": "데일리안"
-      },
-      {
         "title": "이승엽은 \"일본서 확신을 얻었다\"고 했다…한국 야구가 그를 대표팀 감독으로 필요로 하는 이유다",
         "summary": "이승엽은 \"일본서 확신을 얻었다\"고 했다…한국 야구가 그를 대표팀 감독으로 필요로 하는 이유다 MHN스포츠",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hNU9VeEhDUjV0aTF1MXh5ajdzb08yeV9PdlZMUXdDNHNkQ1M1OHZjVm04U0pmVmRWOEZiR1Rva2tVTVJWdXhPTkNZZFFvdVFlejFGZmpzQnNEcy1lalZPazB1dw?oc=5",
@@ -179,9 +172,23 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tc0loamZGVXhWMjhua014TnhBYXZnNVd0bERNS1dHc0xHejYtVUhKOVJZWnF2TlBjR19ZM3JRc3ZSRmJ2ajNpamJpSWZfcElnczNlLUVkaU5ySnpESWYzRTkxUVFzak0?oc=5",
         "date": "2027년 01월 01일 12:57",
         "source": "제민일보"
+      },
+      {
+        "title": "미드필더 박태준, 성남·광주 이어 수원서 이정효 감독과 호흡",
+        "summary": "(서울=연합뉴스) 배진남 기자 = 국가대표 미드필더 박태준(27)이 성남FC, 광주FC에 이어 수원 삼성에서 이정효 감독과 인연을 이어간다.",
+        "link": "https://www.yna.co.kr/view/AKR20270101037900007",
+        "date": "2027년 01월 01일 11:46",
+        "source": "연합뉴스"
       }
     ],
     "응원·팬·구장": [
+      {
+        "title": "'국민 스포츠' 프로야구, 4년 연속 1천만 관중 신화 쓸까?",
+        "summary": "'국민 스포츠' 프로야구, 4년 연속 1천만 관중 신화 쓸까? YTN star",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IZFpORVNlS3QxSGplOUJyUG1qbGgyXzVWMUhEQ0N1ZU95UVRPMFh4emV4VzlkWlhkNmN1T3ZBVmdoSGoxNFZtbUtLUHJBX2xQUjZuM2UtaG1fblNvNmRv?oc=5",
+        "date": "2027년 01월 02일 00:30",
+        "source": "YTN star"
+      },
       {
         "title": "KS서 와르르→또 KBO 떠나게 됐지만, \"평생 기억하겠다\" 약속…스쿠발 응원 댓글까지",
         "summary": "KS서 와르르→또 KBO 떠나게 됐지만, \"평생 기억하겠다\" 약속…스쿠발 응원 댓글까지 SPOTV NEWS",
@@ -204,18 +211,11 @@
         "source": "세계일보"
       },
       {
-        "title": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요",
-        "summary": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요 엑스포츠뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OekJGVkNKUmF0MnlKMmQ1WUpzRlpUVFhvaGFuUUQ1WTQxakNtQVc2NmMwa1RQUHkxcGNUdGJxc3VxaTc3UTNXemhiWk5lS0hOcWJWWA?oc=5",
-        "date": "2027년 01월 01일 08:51",
-        "source": "엑스포츠뉴스"
-      },
-      {
-        "title": "부산·인천에 2034년 복합형 돔구장… 야구·K팝 공연 함께 즐긴다",
-        "summary": "부산·인천에 2034년 복합형 돔구장… 야구·K팝 공연 함께 즐긴다 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2psRDNhc1ZhUDJvWGlwcm9ndklqbDkzQXhaM0VOZDl1dEQ3T1dXWVEtQmUxeGxJdHhIdDh1WWNLZExWZTUxS2U2ZWRjTXA2LTBORzFRQXVjMkZBVDl0clVTZExUTEZRZmpLMGZsMUgxX3YzVDh4THRhNE9WZUNzb0w4eHF1Zw?oc=5",
-        "date": "2027년 01월 01일 00:54",
-        "source": "조선일보"
+        "title": "한국 프로야구 본격 `돔구장 시대`…10개 구단 중 절반이 돔으로",
+        "summary": "한국 프로야구 본격 `돔구장 시대`…10개 구단 중 절반이 돔으로 헤럴드경제 미주판",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02c052aWVQU1hSNDNEaUk2dlM4OWFRTjEwSnI4eWNCQ0N6Q3VIME9xaDRzZVRrOGdiNndoVkFWQ3JleWlPaHkxaXg0ZVlReGwzZDFnUzZvSVdDQQ?oc=5",
+        "date": "2027년 01월 01일 10:18",
+        "source": "헤럴드경제 미주판"
       }
     ],
     "룰·역사·레전드": [
