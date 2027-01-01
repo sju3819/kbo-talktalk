@@ -1,152 +1,73 @@
 {
-  "updatedAt": "2027-01-01 11:53",
+  "updatedAt": "2027-01-01 12:42",
   "categories": {
-    "경기 결과": [
-      {
-        "title": "한동희 35홈런? 구승민 부활? 10년 만에 PS 노리는 롯데 자이언츠, 2027년 베스트 시나리오",
-        "summary": "한동희 35홈런? 구승민 부활? 10년 만에 PS 노리는 롯데 자이언츠, 2027년 베스트 시나리오 일간스포츠",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGaVhobTc4TnRvNWxDcEJfb29iN09ISlZnX091U0llUmJnYXM4cmJGV3BVSXkyMjE1VmRXMEdoenotZXdFdVg0TlNIbXRwQkZtWktqT2I4S3lTczA?oc=5",
-        "date": "2027년 01월 01일 00:10",
-        "source": "일간스포츠"
-      },
-      {
-        "title": "'부캉아, 또 너야?' 롯데 6연승 이끈 영물, 이번엔 초대형 북항돔 선물하나",
-        "summary": "'부캉아, 또 너야?' 롯데 6연승 이끈 영물, 이번엔 초대형 북항돔 선물하나 일간스포츠",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xRHFtTE1mVnl1VWF6YnJoZGRBOWJJNUVaTFFiNl8yYUdRMXBhdmV1ejBpejZlY2tiOU9QZGZBQUdRQ3ZGZmNUNVM5MTNJXzF6UlVvRFl4U0Zid1k?oc=5",
-        "date": "2026년 12월 31일 13:01",
-        "source": "일간스포츠"
-      },
-      {
-        "title": "[단독]미국서 배운 야구, 한국서 터뜨린 92홈런…마이너 유턴파 김동엽 ‘현역 은퇴’",
-        "summary": "[단독]미국서 배운 야구, 한국서 터뜨린 92홈런…마이너 유턴파 김동엽 ‘현역 은퇴’ 문화일보",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KUDdqclpOUDIxaUxQXzRnM3AwaXI1OE41eW1mcVV1bm40VVV5S0xFZjU0UDA3QU9EYnRENW5NN3A0aVFtTXF6Ti14b1loNHhL?oc=5",
-        "date": "2026년 12월 31일 11:13",
-        "source": "문화일보"
-      },
-      {
-        "title": "프로야구 ‘홈런 삼국지’, 베리 본즈, 왕정치 그리고 최정 이야기",
-        "summary": "프로야구 ‘홈런 삼국지’, 베리 본즈, 왕정치 그리고 최정 이야기 뉴시안",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DUHZpejFSM0JLdjN4dXBvTjFXV01UV0ZrRFBBZWMybGlNa045cmRGUS1CeWhOLUtVUHluVDQ3SkxXRHhSR0NIS2ZyRWUzbXVkYWx4SFhlV3BONUpCWmFGMlBDVlNuQU03YTNSWg?oc=5",
-        "date": "2026년 12월 31일 09:24",
-        "source": "뉴시안"
-      },
-      {
-        "title": "프로야구 삼성 라이온즈, 선발야구로 2연패 정조준",
-        "summary": "프로야구 삼성 라이온즈, 선발야구로 2연패 정조준 경상일보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94d3NobHFSYzlURWxaejR4QzdKekpqX2dPX1FvZ2MxVzQ0VTZVZGRsS0dCTndIZ3hCNDdlalRxS0FWQ1VLckFyWGtBYVNRVGtNaWxwVWdnNUZqaXNDYzYyRm03ejF6OFNVaTRjUA?oc=5",
-        "date": "2026년 12월 30일 00:00",
-        "source": "경상일보"
-      }
-    ],
-    "순위·기록": [
-      {
-        "title": "'이럴 수가' 韓야구 올림픽 진출 초비상! 프리미어12 1위만이 살길인데, 日 최정예 출격 예고 \"빅리거도 출전 제안할 것\"",
-        "summary": "'이럴 수가' 韓야구 올림픽 진출 초비상! 프리미어12 1위만이 살길인데, 日 최정예 출격 예고 \"빅리거도 출전 제안할 것\" 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk9qUi1YVXdYM1FydXlSMmR2SWdiVlhKdUFMNFVBeW0zeGVGQzVCRl9rSFBxeDB6R1BldXA5U21tVy1sWUdGTUw1cGVSX2VZOTdjX3JvOG14YkdnRjdrdU93V3prR19KV2QzWVpFbElSSVhiSWpEd1ZjU1VzQ3NkeHhjUQ?oc=5",
-        "date": "2027년 01월 01일 11:11",
-        "source": "조선일보"
-      },
-      {
-        "title": "데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는 5강, LG는 가을야구 탈락",
-        "summary": "데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는 5강, LG는 가을야구 탈락 MHN스포츠",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTDFLUnZtUEpKMjFXQkhWZGlqV0QwclBrVzF1ZVZfTzdjWndqZ3pvMzZuZjdiQjJpcEt1bHN1N05sZXhnRFVYRjc4dnBYYXhvOG1yZG41YjZFYmp0OTZSakdIMA?oc=5",
-        "date": "2027년 01월 01일 07:13",
-        "source": "MHN스포츠"
-      },
-      {
-        "title": "[오피셜] 전격 은퇴 '공식발표'…日 프로야구 최초 기록 세웠는데→'육성 선수의 기적' 주인공, 27세에 결단 \"야구계 떠날 것\"",
-        "summary": "[오피셜] 전격 은퇴 '공식발표'…日 프로야구 최초 기록 세웠는데→'육성 선수의 기적' 주인공, 27세에 결단 \"야구계 떠날 것\" www.xportsnews.com",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83Z3Z4UGFvblNCSmFzazR6SENTU2NiN19KU18zR3hCU21nMFYxMWtDTmJBNlpURjh3aGpxSldUYVN1aDdocnMzUDlyWld4TWtwWUd6NA?oc=5",
-        "date": "2027년 01월 01일 02:21",
-        "source": "www.xportsnews.com"
-      },
-      {
-        "title": "'2점대 ERA 유일' 600점 넘어 압도적 1위…美매체 KBO투수 순위→올러·라일리 가뿐히 제쳤다",
-        "summary": "'2점대 ERA 유일' 600점 넘어 압도적 1위…美매체 KBO투수 순위→올러·라일리 가뿐히 제쳤다 스포츠조선",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4Nzhud3J0WTJTYlV0TUI5RE9rRjhqcFI2cDU5ZEJfZ3BnZ1E0UlBGQll2SkpueWlqWDlFSFduR2NZeW1hN2ZENmdrZnFuZWRZVFdyMFpDaGZuNmdiRFN6WndWR0Z6R3Q5U29ESUxQVm1wRF9feUc2LW1rSzUtdw?oc=5",
-        "date": "2027년 01월 01일 00:12",
-        "source": "스포츠조선"
-      },
-      {
-        "title": "대구 야구 관련 유물·기록물 공개 모집",
-        "summary": "대구 야구 관련 유물·기록물 공개 모집 대구MBC",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPVk1tMFMzSS1pUld0dmxsSVk1ckJ1VnBIQS1HQzhlTzc3cHl6eWxFZXJwMlJIWm1uSHJtLTFsQ0tmUkptcEMwM3l1SnE?oc=5",
-        "date": "2026년 12월 31일 17:00",
-        "source": "대구MBC"
-      }
-    ],
+    "경기 결과": [],
+    "순위·기록": [],
     "선수 소식": [
       {
-        "title": "[오피셜]한국 야구 세계 랭킹 5위 추락...프리미어 12서 명예 회복 해야 하는데 일본 빅리거까지 나온다고? 괜찮을까",
-        "summary": "[오피셜]한국 야구 세계 랭킹 5위 추락...프리미어 12서 명예 회복 해야 하는데 일본 빅리거까지 나온다고? 괜찮을까 MHN스포츠",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DOXhodEV3WjNxWTc2aFJ3Q2tSYmRNY0lxaXo5T0NSTS05UlhRN19MaW5FM3gxREtieGZ1S2hiNjBMdXFxYmlhZ1ZJLW9fY3IxZWlLVVdhVy1qY1R4dnZFYk1Vbw?oc=5",
-        "date": "2027년 01월 01일 11:28",
-        "source": "MHN스포츠"
+        "title": "한국 야구, 2026년 WBSC 세계랭킹 5위로 마감",
+        "summary": "(서울=연합뉴스) 이대호 기자 = 한국 남자 야구가 2026년 세계야구소프트볼연맹(WBSC) 세계랭킹을 5위로 마쳤다.",
+        "link": "https://www.yna.co.kr/view/AKR20270101021100007",
+        "date": "2027년 01월 01일 08:28",
+        "source": "연합뉴스"
       },
       {
-        "title": "‘1박 2일’ 야구선수 특집 박재현, 딘딘 긁었다",
-        "summary": "‘1박 2일’ 야구선수 특집 박재현, 딘딘 긁었다 비즈엔터",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVUzd5cHNQQjNXNUdQcjQxRU1Tbl9nZktBbTJxc1IyUkcxYzZCYXZ5anhSci1CYXY0bTdTbVZJdjVoSTFZY0dST0NZWW9aX2djbXdtS09kZTduMGZGUGxJbU1acTFYMUhzcS00RHpIRjE?oc=5",
-        "date": "2027년 01월 01일 10:00",
-        "source": "비즈엔터"
+        "title": "[프로농구 안양전적] 정관장 100-64 삼성",
+        "summary": "◇ 31일 전적(안양 정관장 아레나)",
+        "link": "https://www.yna.co.kr/view/AKR20261231168500007",
+        "date": "2026년 12월 31일 23:21",
+        "source": "연합뉴스"
       },
       {
-        "title": "[오피셜] 이정후와 뛸 수 있었는데…\"내 야구 인생 끝났다\" 28세 특급 유망주 깜짝 은퇴 선언, 왜 이런 선택을",
-        "summary": "[오피셜] 이정후와 뛸 수 있었는데…\"내 야구 인생 끝났다\" 28세 특급 유망주 깜짝 은퇴 선언, 왜 이런 선택을 SPOTV NEWS",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Kc1NITFUwWWdtYlFqZDFzVlYxSzBEQmk4MDk1cUNvRGFLaUhYZUhJdmN3Sno3bzhUcEdGR2FMZGRHYlNJZDZVRUF0X1c2anh0OHFXTTlIZzY0dTd0M2tSOXpEQ1MxQm9ZaWYyU25DSXM?oc=5",
-        "date": "2027년 01월 01일 09:39",
-        "source": "SPOTV NEWS"
+        "title": "프로야구 kt 성장사 담긴 'kt wiz의 마법 같은 여정' 출간",
+        "summary": "(서울=연합뉴스) 설하은 기자 = 프로야구 kt wiz의 13년 도전과 성장 서사가 담긴 책이 나왔다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231088100007",
+        "date": "2026년 12월 31일 13:23",
+        "source": "연합뉴스"
       },
       {
-        "title": "2027 프리미어12, 한국 야구의 LA행 운명 가른다",
-        "summary": "2027 프리미어12, 한국 야구의 LA행 운명 가른다 재경일보",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SM2xJOW1DUWMyaVlTVVhlR0psU3pkbUV2bWNxS0V0d1FCenBXWmJrbHprZkxQUTNnUDZFV051ckxOdWUzY2VCaU5JTQ?oc=5",
-        "date": "2027년 01월 01일 09:33",
-        "source": "재경일보"
+        "title": "프로야구 키움 정철원, 모교 안산공고에 400만원 상당 용품 기증",
+        "summary": "(서울=연합뉴스) 설하은 기자 = 프로야구 키움 히어로즈는 투수 정철원이 전날 모교 안산공고를 찾아 야구부에 400만원 상당의 기능성 이너웨어를...",
+        "link": "https://www.yna.co.kr/view/AKR20261230119600007",
+        "date": "2026년 12월 30일 14:46",
+        "source": "연합뉴스"
       },
       {
-        "title": "삼성 이 정도면 반칙 수준인데…외국인 투수가 3명? 가성비까지? \"오러클린 너무 훌륭해\"",
-        "summary": "삼성 이 정도면 반칙 수준인데…외국인 투수가 3명? 가성비까지? \"오러클린 너무 훌륭해\" SPOTV NEWS",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95RzRRWUhBdVZyNExTMXRfVGlyaGdieFRUN3RoRVlkclNmRTRBR2ZIZ2NkU2tGNEdaQ0xYMnFRZW1oVV9IWnlnNm9tbTRiS015S0VNc25zUjItTGpVT1lXTWg1YTkxRXhtLVlCZGNwNUE?oc=5",
-        "date": "2027년 01월 01일 09:08",
-        "source": "SPOTV NEWS"
+        "title": "전 MLB 스타 테세이라 \"의회 개입 안 돼…내가 MLB-선수 중재\"",
+        "summary": "(서울=연합뉴스) 설하은 기자 = 미국프로야구 메이저리그(MLB) 스타 플레이어 출신으로 미국 연방 하원의원에 당선된 마크 테세이라가 직장폐쇄(...",
+        "link": "https://www.yna.co.kr/view/AKR20261230114800007",
+        "date": "2026년 12월 30일 14:36",
+        "source": "연합뉴스"
       }
     ],
     "이적·FA·트레이드": [
       {
-        "title": "FA 1000억 찍었는데, 여전히 우물 안 개구리? 韓 야구 랭킹 5위 추락…'숙적' 日 1위 유지, 베네수엘라 3위 점프",
-        "summary": "FA 1000억 찍었는데, 여전히 우물 안 개구리? 韓 야구 랭킹 5위 추락…'숙적' 日 1위 유지, 베네수엘라 3위 점프 SPOTV NEWS",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yUzk0RVBDVThucXZiMWNYcEhmZXRGdlJhMGJKbHAwLW5qOERFd2pCZzVSWmlXZTJvOVdSRVJtNlV6c3Zoa2tRUjFNenJ4alE0ejhKSkVhMnVkbVktNWpXcnd4VnBBVkZrSERzTEVpUkg?oc=5",
-        "date": "2027년 01월 01일 11:38",
-        "source": "SPOTV NEWS"
+        "title": "프로야구 FA 총액 1천억원 돌파…kt 김민혁 20억원에 잔류(종합)",
+        "summary": "(서울=연합뉴스) 설하은 이은정 기자 = 프로야구 단일 시즌 자유계약선수(FA) 계약 총액이 사상 처음으로 1천억원을 돌파했다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231102851007",
+        "date": "2026년 12월 31일 15:46",
+        "source": "연합뉴스"
       },
       {
-        "title": "'LG→두산' 트레이드→78억 FA 대박 쳤는데…36세 1루수 왜 또 고개 숙였나 \"야구가 노력만으로 되는 게 아냐\"",
-        "summary": "'LG→두산' 트레이드→78억 FA 대박 쳤는데…36세 1루수 왜 또 고개 숙였나 \"야구가 노력만으로 되는 게 아냐\" 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdy1pNzRHcFJhM2txZ3dPLUoyRnlqSGlOZDFudkE1N2o3REFIa3FFaTMwS09qd2tpRkRpcHVBTi1TS1pKZHQ5T2cwNUtYUlBWODY1ZHpfcmNnSjRTQVJ1STM0Rlo2ZGtaN29WYjI4SlFYdkJhZ2szMThYZ1Zoa3RWa1BWYw?oc=5",
-        "date": "2027년 01월 01일 05:40",
-        "source": "조선일보"
+        "title": "프로야구 kt, FA 외야수 김민혁과 4년 최대 20억원 계약",
+        "summary": "(서울=연합뉴스) 설하은 기자 = 프로야구 kt가 내부 자유계약선수(FA)인 외야수 김민혁(31)을 붙잡았다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231102800007",
+        "date": "2026년 12월 31일 14:20",
+        "source": "연합뉴스"
       },
       {
-        "title": "프로야구 FA 김민혁, KT와 4년 20억원 계약",
-        "summary": "프로야구 FA 김민혁, KT와 4년 20억원 계약 프리진경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2RzVvUXRoekRtd2dDbC1Keng3elRYeVR3T3VwVnZYY0hzUHVlRjh1dFNHSlZqaHpNc2tjUFhRWkNnbWhLSm1KX01rVEpObkdDWDAtcDZ4ajlabFJtRUkwZ056RkV4eXgxQVI1MA?oc=5",
-        "date": "2027년 01월 01일 03:47",
-        "source": "프리진경제"
+        "title": "K리그1 울산, 양발 쓰는 '멀티형 수비수' 박대원 영입",
+        "summary": "(서울=연합뉴스) 이영호 기자 = 프로축구 K리그1 울산 HD가 수원 삼성에서 뛴 수비수 박대원(28)을 영입했다고 31일 밝혔다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231082900007",
+        "date": "2026년 12월 31일 12:17",
+        "source": "연합뉴스"
       },
       {
-        "title": "프로야구 ‘FA 1000억 시대’ 열렸다",
-        "summary": "프로야구 ‘FA 1000억 시대’ 열렸다 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dmlBTFRMSF9QTVh3RnhsNXY4RGw2V1FOSEpwYndTdTA0ajF5Q3A2VmRDR3V5bjdaMllFXzZpekQ0VWFCNHFVQ2VrcVc0aGxSMHR0SVo3Q2JkQVFZcFVBOF9xYmhicHRPY2hmc3Z4bXh2ZmtH0gFmQVVfeXFMTU9nSkd6a1BsZ2EwLXBSVEs2VURGT0o5SFBfSGJZbzlDVUhLVTVuTUlvS1kzbDNDYlF1LU40cElEc1FkVjFHaS1Kb0lvR2VHa1VtU3VPVS13ak9nRlpIZzBJV0RKWUdR?oc=5",
-        "date": "2027년 01월 01일 01:40",
-        "source": "동아일보"
-      },
-      {
-        "title": "이렇게 미친 FA 타이밍 또 있을까…한화 KS 1승 영웅의 시련, 아직도 계약 소식 없을줄 누가 알았나",
-        "summary": "이렇게 미친 FA 타이밍 또 있을까…한화 KS 1승 영웅의 시련, 아직도 계약 소식 없을줄 누가 알았나 SPOTV NEWS",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5panJOdnpYVVFxc3FIR2UzdUNCdElNSFkwM2VkWFIwcWJWT2hWUC13Wlp6ODc1R2ZnR2hReV9KSi1sR0lkcjdVS3F1NTBuUUFHSHdsaHpMQ3BtNnM1c1cyeWZ5S18tNDM4LW5PMkdNdHg?oc=5",
-        "date": "2027년 01월 01일 00:45",
-        "source": "SPOTV NEWS"
+        "title": "프로야구 NC, 박건우와 4년 총액 60억원에 비FA 다년계약",
+        "summary": "(서울=연합뉴스) 장현구 기자 = 프로야구 NC 다이노스가 주전 외야수 박건우(36)와 2031년까지 동행을 이어간다.",
+        "link": "https://www.yna.co.kr/view/AKR20261230099700007",
+        "date": "2026년 12월 30일 13:20",
+        "source": "연합뉴스"
       }
     ],
     "부상·복귀": [
@@ -156,13 +77,6 @@
         "link": "https://www.yna.co.kr/view/AKR20261231055500007",
         "date": "2026년 12월 31일 10:14",
         "source": "연합뉴스"
-      },
-      {
-        "title": "\"아시아 안 가요\" 깜짝뉴스, KBO행 그저 루머였다, 고환암 이겨낸 거포 친정 뉴욕 양키스 '전격 복귀'",
-        "summary": "\"아시아 안 가요\" 깜짝뉴스, KBO행 그저 루머였다, 고환암 이겨낸 거포 친정 뉴욕 양키스 '전격 복귀' 스포츠조선",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81Y1BRcEpocFZONTVBVy1xN2JXTGxieXQtU19QbDlzUmItQ1piUlpJbU5qaVJ1cEJ6cWdadDNMWmp0VW5oSHBwYjBsMzlNV3pXN2dDdXdUQjlDZEV5dnROSU9LWG44eWJzaHJ4MmM0NnNMQ1dySHUxOHBTRloyUQ?oc=5",
-        "date": "2026년 12월 30일 19:25",
-        "source": "스포츠조선"
       },
       {
         "title": "K리그1 복귀 수원, '이정효 감독과 인연' 풀백 심상민 영입",
@@ -181,13 +95,6 @@
         "source": "연합뉴스"
       },
       {
-        "title": "이구치 日 야구대표팀 감독, 프리미어12에 빅리거 합류 추진…“출전 제안할 것”",
-        "summary": "이구치 日 야구대표팀 감독, 프리미어12에 빅리거 합류 추진…“출전 제안할 것” 스포츠경향",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxS0xobnA0VEk3UnEwODI3aFFRSDJqTk1kMVBnT3l0WWZ0aXRWXzJlSUdkTHJFSXdGSXJCay1kcnFUdGo0S0IydFlvNkRmQXNQWllwUmxrUG5DSnloN0HSAWNBVV95cUxPX1NLZmRxb0VaMHpnSHFnM1JNajV0MklqcDJtQ2VNcW4xbmtWbU5TanlpMlVuN0lKd01sWU9HYklLbWlqZVZNWjJUWkhGeHhFNVhzdjBBN2pZME9EMC1QSndDY28?oc=5",
-        "date": "2027년 01월 01일 09:37",
-        "source": "스포츠경향"
-      },
-      {
         "title": "일본 야구대표팀 감독 \"프리미어12에 빅리거 합류 추진\"",
         "summary": "(서울=연합뉴스) 이은정 기자 = 일본 야구대표팀이 2028 로스앤젤레스(LA) 올림픽 출전권이 걸린 2027 세계야구소프트볼연맹(WBSC) 프...",
         "link": "https://www.yna.co.kr/view/AKR20270101026500007",
@@ -195,55 +102,41 @@
         "source": "연합뉴스"
       },
       {
-        "title": "프로야구 KT, 외야수 김민혁과 재계약…4년 총액 20억 원",
-        "summary": "프로야구 KT, 외야수 김민혁과 재계약…4년 총액 20억 원 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SHAzWTNiTTRjT2RHT0NGeE1PMUtSbXNieHJCancxRGdDTzhFR1FyLS1HUUpzQUNwRjlPNk43UnUxMVBCMVlyaDB5VDlsVzd5aVlxMEhwY0VCUzdlVjB0SENhTlRQN0E?oc=5",
-        "date": "2027년 01월 01일 08:55",
-        "source": "연합뉴스TV"
-      },
-      {
-        "title": "두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…‘국민타자’ 이승엽이 전한 진심 “아직 부족함이 많지만…”",
-        "summary": "두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…‘국민타자’ 이승엽이 전한 진심 “아직 부족함이 많지만…” OSEN",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13bEdkLWdTblBENW11OUcwdFROakhTUTJkTWd1MktwWFd0SDExekpRMG9VMlF2Q2VCTkRaX1dBZHJ3cWdCOUlfMkF0dUVudWdKelpfQg?oc=5",
-        "date": "2027년 01월 01일 06:10",
-        "source": "OSEN"
+        "title": "SSG 추신수 보좌역 부부, 한부모가정에 후원금 5천만원 기부",
+        "summary": "(서울=연합뉴스) 이은정 기자 = 프로야구 SSG 랜더스 추신수 구단주 보좌역과 아내 하원미 씨가 한부모가정을 위한 후원금 5천만원을 기부했다....",
+        "link": "https://www.yna.co.kr/view/AKR20261230062400007",
+        "date": "2026년 12월 30일 10:20",
+        "source": "연합뉴스"
       }
     ],
     "응원·팬·구장": [
       {
-        "title": "[야구] LG 트윈스 응원단 양효주, 팬이 뽑은 최고 치어리더",
-        "summary": "[야구] LG 트윈스 응원단 양효주, 팬이 뽑은 최고 치어리더 천지일보",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQW44cjFPWjhMaUhobDBEWmRUOG94a2FwWERiWkM1NFVSek45RzdveHFCLVREaU1PSXppS1dXWENoQ3gwVFk1RmdBd2FpVVdSZVlVWlhqRkdNZm9vX2xXclNfYWZJc1l2Wmc?oc=5",
-        "date": "2027년 01월 01일 11:03",
-        "source": "천지일보"
+        "title": "팬이 뽑은 최고 치어리더에 LG 트윈스 응원단 양효주",
+        "summary": "(서울=연합뉴스) 장현구 기자 = 팬들이 뽑은 프로야구 2026시즌 최고의 치어리더에 LG 트윈스 응원단 소속 양효주가 뽑혔다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231098000007",
+        "date": "2026년 12월 31일 15:05",
+        "source": "연합뉴스"
       },
       {
-        "title": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요",
-        "summary": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요 엑스포츠뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OekJGVkNKUmF0MnlKMmQ1WUpzRlpUVFhvaGFuUUQ1WTQxakNtQVc2NmMwa1RQUHkxcGNUdGJxc3VxaTc3UTNXemhiWk5lS0hOcWJWWA?oc=5",
-        "date": "2027년 01월 01일 08:51",
-        "source": "엑스포츠뉴스"
+        "title": "부산 북항 돔구장 건립…롯데 홈구장 사직구장 재건축 어쩌나",
+        "summary": "(부산=연합뉴스) 김선호 기자 = 부산 북항이 스포츠·공연 복합형 돔구장 최종 후보지로 선정되면서 기존 사직야구장의 재건축 여부에 관심이 쏠린다...",
+        "link": "https://www.yna.co.kr/view/AKR20261231094900051",
+        "date": "2026년 12월 31일 14:32",
+        "source": "연합뉴스"
       },
       {
-        "title": "\"롯데 야구, 사직 떠나 북항 돔구장으로?\"…정부, 부산 4만석 돔 후보지 선정",
-        "summary": "\"롯데 야구, 사직 떠나 북항 돔구장으로?\"…정부, 부산 4만석 돔 후보지 선정 데일리25",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Pa0lzT21qQWRiOWhRVmJyYlAxV1VtN0FNd2xDOG82SmJuLVE2TnBQYjMzZmxhNDBsSndYNGdFSktyTkZIQjVuN0h4Yk5YUXBHVUR1cDlrb09pQzh5T1BJWXdmT0FYOUdOaGRNUjJ3?oc=5",
-        "date": "2027년 01월 01일 03:26",
-        "source": "데일리25"
+        "title": "야구·공연 가능한 부산 북항 돔구장 1조6천억원 조달 방안은",
+        "summary": "(부산=연합뉴스) 김선호 기자 = 부산 북항이 대규모 복합형 돔구장 후보지로 최종 선정되면서 막대한 사업비를 어떻게 조달할지에 관심이 쏠린다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231086100051",
+        "date": "2026년 12월 31일 13:52",
+        "source": "연합뉴스"
       },
       {
-        "title": "부산·인천에 2034년 복합형 돔구장… 야구·K팝 공연 함께 즐긴다",
-        "summary": "부산·인천에 2034년 복합형 돔구장… 야구·K팝 공연 함께 즐긴다 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2psRDNhc1ZhUDJvWGlwcm9ndklqbDkzQXhaM0VOZDl1dEQ3T1dXWVEtQmUxeGxJdHhIdDh1WWNLZExWZTUxS2U2ZWRjTXA2LTBORzFRQXVjMkZBVDl0clVTZExUTEZRZmpLMGZsMUgxX3YzVDh4THRhNE9WZUNzb0w4eHF1Zw?oc=5",
-        "date": "2027년 01월 01일 00:45",
-        "source": "조선일보"
-      },
-      {
-        "title": "'프로야구·K팝' 열기 담을 돔구장‥부산·인천 낙점",
-        "summary": "'프로야구·K팝' 열기 담을 돔구장‥부산·인천 낙점 MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DZWRtcUdfU3RjWkdiQ0tpTGlwclRrRWdYamdDRTZiWThyOVQ5alctZWVDUkxzZkZzcHRIcnJwWUxlTnpQNGV3ZG5oaW10WEJvOGNLTVFyOFRleDFnS2xwSG5oM0NhWnlDSjgwR1Jxbk9pZ1lFSW1LTFFn0gF6QVVfeXFMTUI5UGFaQ0hvTFh0M0c1UFdaWmxpeVMxcy1ndk9yUXJueUFHWjc4Vm5kcEpSR2Q5ZXVZMDRKTmk5b3htMmJiQlJhZG1RQXZIc3R3aFdJaHlmUUVVWndvdXVJZ001LXRpekdpeEpmdVV1OWpBbTBGLVpuOXc?oc=5",
-        "date": "2026년 12월 31일 20:26",
-        "source": "MBC 뉴스"
+        "title": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로",
+        "summary": "(서울=연합뉴스) 이은정 기자 = 2030년대에는 한국프로야구에 본격적인 '돔구장 시대'가 열릴 전망이다.",
+        "link": "https://www.yna.co.kr/view/AKR20261231077900007",
+        "date": "2026년 12월 31일 11:49",
+        "source": "연합뉴스"
       }
     ],
     "룰·역사·레전드": []
