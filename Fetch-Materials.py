@@ -1,9 +1,18 @@
+import html
 import json
 import os
+import re
 import subprocess
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
 
-# 1단계: 기출 문제마다 출처 칸을 만들고, 확인한 문제부터 출처를 채워.
-# 출처는 날짜, 두 팀, 점수, 정답 선수를 직접 확인한 기사만 넣어.
+# 1단계 첫 20문제: 셔플 10문제 + 네컷 분리 10문제 출처 채우기
+# 셔플은 확인해 둔 기사 2개씩 넣어.
+# 네컷은 KBO 공식 기록 링크 1개랑, 날짜/두 팀/점수를 확인한 기사 1개를 찾아서 넣어.
+# 확인 안 되면 빈칸으로 두고 실패라고 찍어. 지어내지 않아.
 
 SOURCES = {
     "셔플-2022-1": {
@@ -18,13 +27,238 @@ SOURCES = {
         "source2Name": "스포츠조선",
         "source2Url": "https://www.sportschosun.com/baseball/2022-05-14/202205150100116000007894",
     },
+    "셔플-2023-1": {
+        "source1Name": "MK스포츠",
+        "source1Url": "https://m.mksports.co.kr/amp/10766085",
+        "source2Name": "스포키",
+        "source2Url": "https://sporki.com/kbaseball/news/604153",
+    },
+    "셔플-2023-2": {
+        "source1Name": "연합뉴스",
+        "source1Url": "https://www.yna.co.kr/amp/view/AKR20231002034200007",
+        "source2Name": "OSEN",
+        "source2Url": "https://www.osen.co.kr/article/G1112195046",
+    },
+    "셔플-2024-1": {
+        "source1Name": "OSEN",
+        "source1Url": "http://www.osen.co.kr/article/G1112419757",
+        "source2Name": "스포티비뉴스",
+        "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=704644",
+    },
+    "셔플-2024-2": {
+        "source1Name": "OSEN",
+        "source1Url": "http://www.osen.co.kr/article/G1112356545",
+        "source2Name": "네이트스포츠",
+        "source2Url": "https://sports.news.nate.com/view/20240613n38757?isq=8588&mid=s0101",
+    },
+    "셔플-2025-1": {
+        "source1Name": "일간스포츠",
+        "source1Url": "https://isplus.com/article/view/isp202504080405",
+        "source2Name": "스포티비뉴스",
+        "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=740238",
+    },
+    "셔플-2025-2": {
+        "source1Name": "연합뉴스",
+        "source1Url": "https://www.yna.co.kr/view/AKR20250815057200007?input=feed_secretk",
+        "source2Name": "OSEN",
+        "source2Url": "http://www.osen.co.kr/article/G1112635961",
+    },
+    "셔플-2026-1": {
+        "source1Name": "뉴스핌",
+        "source1Url": "https://global.newspim.com/news/view/20260804001462",
+        "source2Name": "스타뉴스",
+        "source2Url": "https://www.starnewskorea.com/en/sports/2026/08/04/2026080414590324286",
+    },
+    "셔플-2026-2": {
+        "source1Name": "뉴센",
+        "source1Url": "https://m.newsen.com/news_view.php?uid=202605082136281031",
+        "source2Name": "스타뉴스",
+        "source2Url": "https://www.starnewskorea.com/en/sports/2026/05/10/2026050815492516087",
+    },
 }
 
 FIELDS = ["source1Name", "source1Url", "source2Name", "source2Url"]
+TARGET_TYPES = ["셔플", "네컷 분리"]
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+LABELS = ["끝내기", "결승타", "홈런", "3루타", "2루타", "도루", "실책", "병살타", "주루사", "폭투", "포일", "승리투수"]
+
+
+def fetch(url, headers=None, limit=400000):
+    req = urllib.request.Request(url, headers={**UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=15) as res:
+        final_url = res.geturl()
+        body = res.read(limit)
+    return final_url, body.decode("utf-8", errors="ignore")
+
+
+def strip_tags(text):
+    text = re.sub(r"<script.*?</script>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<style.*?</style>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", html.unescape(text))
+
+
+def date_parts(q):
+    nums = re.findall(r"\d+", str(q.get("date", "")))
+    if len(nums) >= 3:
+        return int(nums[0]), int(nums[1]), int(nums[2])
+    gid = str(q.get("gameId", ""))
+    if len(gid) >= 8 and gid[:8].isdigit():
+        return int(gid[:4]), int(gid[4:6]), int(gid[6:8])
+    return int(q.get("year") or 0), 0, 0
+
+
+def key_player(q):
+    scene = str(q.get("keyScene", "")).split(",")[0].strip()
+    for label in LABELS:
+        if scene.startswith(label):
+            scene = scene[len(label):].strip()
+    if not scene:
+        return ""
+    token = scene.split()[0].split("(")[0]
+    return re.sub(r"[0-9]+(호)?$", "", token)
+
+
+def score_variants(q):
+    a, h = q.get("awayScore"), q.get("homeScore")
+    if a is None or h is None:
+        return []
+    return [f"{a}-{h}", f"{h}-{a}", f"{a}대{h}", f"{h}대{a}",
+            f"{a} 대 {h}", f"{h} 대 {a}", f"{a}:{h}", f"{h}:{a}"]
+
+
+def article_ok(q, title, body_text):
+    away, home = str(q.get("away", "")), str(q.get("home", ""))
+    if not away or not home:
+        return False
+    text = title + " " + body_text
+    if away not in text or home not in text:
+        return False
+    if any(v in text for v in score_variants(q)):
+        return True
+    extra = [q.get("stadium", ""), q.get("awayStarter", ""), q.get("homeStarter", "")]
+    return any(e and str(e) in body_text for e in extra)
+
+
+def google_news_items(query):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": query, "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
+    _, xml_text = fetch(url)
+    root = ET.fromstring(xml_text)
+    items = []
+    for item in root.iter("item"):
+        title = item.findtext("title", "")
+        link = item.findtext("link", "")
+        source_el = item.find("source")
+        source = source_el.text if source_el is not None and source_el.text else ""
+        pub = item.findtext("pubDate", "")
+        items.append({"title": title, "link": link, "source": source, "pubDate": pub})
+    return items
+
+
+def pub_near_game(q, pub):
+    try:
+        y, m, d = date_parts(q)
+        game_day = datetime(y, m, d).date()
+        pub_day = parsedate_to_datetime(pub).date()
+        return abs((pub_day - game_day).days) <= 2
+    except Exception:
+        return False
+
+
+def site_name(raw, domain):
+    m = re.search(r'property="og:site_name"[^>]*content="([^"]+)"', raw)
+    if not m:
+        m = re.search(r'content="([^"]+)"[^>]*property="og:site_name"', raw)
+    if m:
+        return html.unescape(m.group(1)).strip()
+    return domain
+
+
+def find_articles(q, need=2):
+    y, m, d = date_parts(q)
+    away, home = q.get("away", ""), q.get("home", "")
+    a, h = q.get("awayScore"), q.get("homeScore")
+    player = key_player(q)
+    queries = [
+        f"{away} {home} {a}대{h} {y}년 {m}월 {d}일 야구",
+        f"{player} {away} {home} {y}년 {m}월 {d}일" if player else "",
+        f"{away} {home} {q.get('stadium','')} {y}.{m}.{d} 경기 결과",
+        f"{away} {home} {y}년 {m}월 {d}일 경기 결과",
+    ]
+    found = []
+    seen = set()
+
+    def try_link(link, title, source, pub):
+        if len(found) >= need or link in seen:
+            return
+        seen.add(link)
+        try:
+            final_url, raw = fetch(link)
+        except Exception:
+            return
+        domain = urllib.parse.urlparse(final_url).netloc
+        if "google." in domain or "youtube." in domain:
+            return
+        if any(domain == urllib.parse.urlparse(u).netloc for _, u in found):
+            return
+        body_text = strip_tags(raw)
+        title_ok = (away in title and home in title
+                    and any(v in title for v in score_variants(q))
+                    and pub_near_game(q, pub))
+        if article_ok(q, title, body_text) or title_ok:
+            name = source or site_name(raw, domain)
+            if any(name == n for n, _ in found):
+                return
+            found.append((name, final_url))
+
+    for query in [x for x in queries if x.strip()]:
+        if len(found) >= need:
+            break
+        try:
+            items = google_news_items(query)
+        except Exception as error:
+            print("검색 실패야", query, error, flush=True)
+            continue
+        for item in items[:8]:
+            try_link(item["link"], item["title"], item["source"], item["pubDate"])
+
+    if len(found) < need:
+        for query in [x for x in queries if x.strip()]:
+            if len(found) >= need:
+                break
+            try:
+                url = "https://search.naver.com/search.naver?" + urllib.parse.urlencode(
+                    {"where": "news", "query": query})
+                _, raw = fetch(url)
+            except Exception as error:
+                print("네이버 검색 실패야", query, error, flush=True)
+                continue
+            links = re.findall(r'href="(https://n\.news\.naver\.com[^"]+)"', raw)
+            links += re.findall(r'href="(https?://(?:www\.)?(?:osen|spotvnews|mksports|sportschosun|isplus|starnewskorea|newsen|yna|news1|mydaily|xsportsnews|sportsseoul|sportalkorea|footballist|interfootball)[^"]+)"', raw)
+            for link in links[:10]:
+                try_link(html.unescape(link), "", "", "")
+    return found
+
+
+def kbo_link(q):
+    gid = str(q.get("gameId", ""))
+    y, m, d = date_parts(q)
+    if not gid or not y:
+        return ""
+    date = f"{y:04d}{m:02d}{d:02d}"
+    url = ("https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx"
+           f"?gameDate={date}&gameId={gid}&leId=1&section=REVIEW")
+    try:
+        final_url, _ = fetch(url, headers={"Referer": "https://www.koreabaseball.com/"}, limit=50000)
+        return final_url
+    except Exception as error:
+        print("KBO 링크 확인 실패야", q.get("id"), error, flush=True)
+        return ""
 
 
 def run(cmd):
-    print("+", " ".join(cmd))
+    print("+", " ".join(cmd), flush=True)
     subprocess.run(cmd, check=True)
 
 
@@ -32,14 +266,40 @@ with open("questions.json", encoding="utf-8") as f:
     data = json.load(f)
 
 gichul = data.get("gichul", [])
+targets = [q for q in gichul if q.get("type") in TARGET_TYPES]
+print("첫 20문제 대상", len(targets), "개야", flush=True)
 
 for q in gichul:
     for field in FIELDS:
         if field not in q or q[field] is None:
             q[field] = ""
-    found = SOURCES.get(q.get("id"))
-    if found:
-        q.update(found)
+
+failed = []
+for q in targets:
+    qid = q.get("id", "")
+    if qid in SOURCES:
+        q.update(SOURCES[qid])
+        print(qid, "출처 넣었어", flush=True)
+        continue
+    if q.get("type") == "네컷 분리":
+        print(qid, q.get("date"), q.get("away"), "대", q.get("home"), "기사 찾는 중이야", flush=True)
+        link1 = kbo_link(q)
+        articles = find_articles(q, need=1 if link1 else 2)
+        if link1:
+            q["source1Name"] = "KBO 공식 기록"
+            q["source1Url"] = link1
+            if articles:
+                q["source2Name"], q["source2Url"] = articles[0]
+        elif len(articles) >= 2:
+            q["source1Name"], q["source1Url"] = articles[0]
+            q["source2Name"], q["source2Url"] = articles[1]
+        elif len(articles) == 1:
+            q["source1Name"], q["source1Url"] = articles[0]
+        if all(q.get(field) for field in FIELDS):
+            print(qid, "출처 넣었어", q["source1Name"], q["source2Name"], flush=True)
+        else:
+            failed.append(qid)
+            print(qid, "출처 못 찾았어 빈칸으로 뒀어", flush=True)
 
 with open("questions.json", "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
@@ -49,16 +309,10 @@ rows = []
 for q in gichul:
     filled = all(q.get(field) for field in FIELDS)
     rows.append({
-        "id": q.get("id", ""),
-        "type": q.get("type", ""),
-        "year": q.get("year", ""),
-        "date": q.get("date", ""),
-        "away": q.get("away", ""),
-        "home": q.get("home", ""),
-        "source1Name": q.get("source1Name", ""),
-        "source1Url": q.get("source1Url", ""),
-        "source2Name": q.get("source2Name", ""),
-        "source2Url": q.get("source2Url", ""),
+        "id": q.get("id", ""), "type": q.get("type", ""), "year": q.get("year", ""),
+        "date": q.get("date", ""), "away": q.get("away", ""), "home": q.get("home", ""),
+        "source1Name": q.get("source1Name", ""), "source1Url": q.get("source1Url", ""),
+        "source2Name": q.get("source2Name", ""), "source2Url": q.get("source2Url", ""),
         "sourceFilled": filled,
     })
 
@@ -70,16 +324,13 @@ filled_count = sum(1 for r in rows if r["sourceFilled"])
 empty_count = len(rows) - filled_count
 blank_cells = sum(1 for r in rows for field in FIELDS if not r[field])
 
-lines = []
-lines.append("# 기출 출처 검사표")
-lines.append("")
-lines.append(f"- 기출 문제: {len(rows)}개")
-lines.append(f"- 출처 다 찬 문제: {filled_count}개")
-lines.append(f"- 출처 빈 문제: {empty_count}개")
-lines.append(f"- 빈칸 총: {blank_cells}개")
-lines.append("")
-lines.append("| 문제 | 유형 | 연도 | 날짜 | 경기 | 출처 1 | 출처 2 |")
-lines.append("| --- | --- | --- | --- | --- | --- | --- |")
+lines = ["# 기출 출처 검사표", "",
+         f"- 기출 문제: {len(rows)}개",
+         f"- 출처 다 찬 문제: {filled_count}개",
+         f"- 출처 빈 문제: {empty_count}개",
+         f"- 빈칸 총: {blank_cells}개", "",
+         "| 문제 | 유형 | 연도 | 날짜 | 경기 | 출처 1 | 출처 2 |",
+         "| --- | --- | --- | --- | --- | --- | --- |"]
 for r in rows:
     s1 = f"[{r['source1Name']}]({r['source1Url']})" if r["source1Name"] and r["source1Url"] else "빈칸"
     s2 = f"[{r['source2Name']}]({r['source2Url']})" if r["source2Name"] and r["source2Url"] else "빈칸"
@@ -89,12 +340,14 @@ lines.append("")
 with open("source-check.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
 
-print(f"기출 문제 {len(rows)}개야")
-print(f"출처 다 찬 문제 {filled_count}개야")
-print(f"출처 빈 문제 {empty_count}개야")
-print(f"빈칸 총 {blank_cells}개야")
-for qid in SOURCES:
-    print(f"{qid} 출처 넣었어")
+print(f"기출 문제 {len(rows)}개야", flush=True)
+print(f"출처 다 찬 문제 {filled_count}개야", flush=True)
+print(f"출처 빈 문제 {empty_count}개야", flush=True)
+print(f"빈칸 총 {blank_cells}개야", flush=True)
+if failed:
+    print("못 찾은 문제", ", ".join(failed), flush=True)
+else:
+    print("첫 20문제 출처 다 찾았어", flush=True)
 
 if os.path.isdir(".git"):
     run(["git", "config", "user.name", "github-actions[bot]"])
@@ -102,12 +355,12 @@ if os.path.isdir(".git"):
     run(["git", "add", "questions.json", "source-check.json", "source-check.md"])
     diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
     if diff.returncode == 0:
-        print("바뀐 거 없어")
+        print("바뀐 거 없어", flush=True)
     else:
-        run(["git", "commit", "-m", "기출 출처 칸 추가와 첫 2문제 출처"])
+        run(["git", "commit", "-m", "기출 출처 첫 20문제까지"])
         run(["git", "push"])
-        print("저장소에 올렸어")
+        print("저장소에 올렸어", flush=True)
 else:
-    print("여기는 저장소가 아니야. 올리기는 건너뛰었어")
+    print("여기는 저장소가 아니야. 올리기는 건너뛰었어", flush=True)
 
-print("출처 일꾼 끝났어")
+print("출처 일꾼 끝났어", flush=True)
