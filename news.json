@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 19:19",
+  "updatedAt": "2027-01-01 20:04",
   "categories": {
     "경기 결과": [
       {
@@ -15,13 +15,6 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KUDdqclpOUDIxaUxQXzRnM3AwaXI1OE41eW1mcVV1bm40VVV5S0xFZjU0UDA3QU9EYnRENW5NN3A0aVFtTXF6Ti14b1loNHhL?oc=5",
         "date": "2026년 12월 31일 11:13",
         "source": "문화일보"
-      },
-      {
-        "title": "프로야구 ‘홈런 삼국지’, 베리 본즈, 왕정치 그리고 최정 이야기",
-        "summary": "프로야구 ‘홈런 삼국지’, 베리 본즈, 왕정치 그리고 최정 이야기 뉴시안",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DUHZpejFSM0JLdjN4dXBvTjFXV01UV0ZrRFBBZWMybGlNa045cmRGUS1CeWhOLUtVUHluVDQ3SkxXRHhSR0NIS2ZyRWUzbXVkYWx4SFhlV3BONUpCWmFGMlBDVlNuQU03YTNSWg?oc=5",
-        "date": "2026년 12월 31일 09:24",
-        "source": "뉴시안"
       },
       {
         "title": "프로야구 삼성 라이온즈, 선발야구로 2연패 정조준",
@@ -77,6 +70,20 @@
     ],
     "선수 소식": [
       {
+        "title": "평정 노리는 빅리그 출신들…뜨거워질 프로야구",
+        "summary": "평정 노리는 빅리그 출신들…뜨거워질 프로야구 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUWVCQjB4WEstZ3B3aGhFVFRUM2dxTl9KTVQ3dm01WWVlcnRoRjdNS0ZqN3M4X09UYk5zQjJfRmZFN2Q1cWxUUmJfRGRtaU9MTGg0ckxDbl9WdDQwbjB2QzBMZlZLcU0?oc=5",
+        "date": "2027년 01월 01일 19:50",
+        "source": "연합뉴스TV"
+      },
+      {
+        "title": "KBO MVP 폰세, 토론토 5선발 도전…좌타자 피OPS 1.010이 걸림돌",
+        "summary": "KBO MVP 폰세, 토론토 5선발 도전…좌타자 피OPS 1.010이 걸림돌 위키트리",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqOU5tWWZ2VTN2MFlOcDU4Ukp5SjIyYzhoWlpZcjhTQ216TVlrejRjQm1UQUdGQUpZSGFfUlNleE1xeHRoOG5oUElYaWpHNFhtVDNuSExn?oc=5",
+        "date": "2027년 01월 01일 19:30",
+        "source": "위키트리"
+      },
+      {
         "title": "[프로야구] 美 현지 \"NC 우드포드, '경쟁 수준 낮은' KBO 등판 통해 커리어 정비해야\"",
         "summary": "[프로야구] 美 현지 \"NC 우드포드, '경쟁 수준 낮은' KBO 등판 통해 커리어 정비해야\" 뉴스핌",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVjlRaDlRYndDSktINlVvWmJ5YWdnMnZTOW9WbHQ5TnBGdjdNbjVaVDBlc0pjRXV6d2FQT29Nc3pGRWwzWnZXMXNUVjNfbzV4eTJMdWpFSFVTc1lW?oc=5",
@@ -96,20 +103,6 @@
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBScmxmZXBSazlvQVNoeWhOS3RIaDR1VFdsaGdGZ3I5cnljR002QmFwX082X2R5Ums1TTBacHlqYmYxYUhZVTluRG1MSUw4WkgwcDBWMVE4M3FULWVBNGpxSTlWWQ?oc=5",
         "date": "2027년 01월 01일 17:45",
         "source": "쿠키뉴스"
-      },
-      {
-        "title": "한국 야구, 일본·대만에 밀려 세계랭킹 5위? 좌절 할 필요 없다…올림픽 실패 후엔 2위, 프리미어12가 진짜 승부처다",
-        "summary": "한국 야구, 일본·대만에 밀려 세계랭킹 5위? 좌절 할 필요 없다…올림픽 실패 후엔 2위, 프리미어12가 진짜 승부처다 MHN스포츠",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BMUowVVJDNUUwdkJ3bzhHcUJUN1QwenpTaE05TnR4S0JsUWY4ZzlnU1NkaE9vRHhDcHIyVjJENlFCM05DUEhSMmRPczFfYmdMZ1BTTnZqd1pBZFROMTdoNWo3QQ?oc=5",
-        "date": "2027년 01월 01일 16:53",
-        "source": "MHN스포츠"
-      },
-      {
-        "title": "[프로농구 원주전적] DB 93-89 LG",
-        "summary": "◇ 1일 전적(원주 DB 프로미 아레나)",
-        "link": "https://www.yna.co.kr/view/AKR20270101052800007",
-        "date": "2027년 01월 01일 15:59",
-        "source": "연합뉴스"
       }
     ],
     "이적·FA·트레이드": [
