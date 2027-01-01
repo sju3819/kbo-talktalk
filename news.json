@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 08:32",
+  "updatedAt": "2027-01-01 09:04",
   "categories": {
     "경기 결과": [
       {
@@ -77,6 +77,13 @@
     ],
     "선수 소식": [
       {
+        "title": "한국 야구, 2026년 WBSC 세계랭킹 5위로 마감",
+        "summary": "(서울=연합뉴스) 이대호 기자 = 한국 남자 야구가 2026년 세계야구소프트볼연맹(WBSC) 세계랭킹을 5위로 마쳤다.",
+        "link": "https://www.yna.co.kr/view/AKR20270101021100007",
+        "date": "2027년 01월 01일 08:28",
+        "source": "연합뉴스"
+      },
+      {
         "title": "롯데 윤동희 \"좋은 기운 올 것…하늘도 돕지 않을까\"[양의 해, 우리가 주인공①]",
         "summary": "롯데 윤동희 \"좋은 기운 올 것…하늘도 돕지 않을까\"[양의 해, 우리가 주인공①] 뉴시스",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45dEtwX25YQXBfN3pBcXRKZW13WVlWSXlSRUZid3JidlF0S0lUSElPM2ZlS0tVWHFXWDhHLVhMcnQzOGFPRjlucHJ1aVoxN3RsY1lKOFFLVnVJcC0tSDA2c9IBeEFVX3lxTFBTd2tZNTc3SDJ5WUxaWDRJUGk5cFVod1NpNHg5SVVtOU9LR1VJeDlTVUlSbWNtRVFOY294cDZHTWdNdzc2ZGxKSjFmZWZTMEhvMk9Xa0o4MUM0eXBOcngtbWdJS2pYWTlpNHZHTlNucFBtMGJUQ1dqOQ?oc=5",
@@ -102,13 +109,6 @@
         "summary": "티빙 KBO·쿠팡플레이 EPL…넷플릭스 가세 OTT 스포츠 전쟁 뉴스1",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QTzBFWWZ4VzBIa2hMcUlvZmg4a2I1UGtOTlZ4SVFOaU5oTGtxZy1uSmNrSlY1LWZXM2pOcWp3ZTVaeHU2VDZpT25uY3dreDBOcVhrRVpGSVY2dmlYOVBTeQ?oc=5",
         "date": "2027년 01월 01일 06:34",
-        "source": "뉴스1"
-      },
-      {
-        "title": "'KBO MVP' 김도영부터 배준호·황유민까지…2027년 빛낼 양띠 스타는",
-        "summary": "'KBO MVP' 김도영부터 배준호·황유민까지…2027년 빛낼 양띠 스타는 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WcG1Vclo0NERJcmNaUDF6VElROVV5TTRXZ2NkYXJhcERJMDd4SzlmbHNJSHUwcTJqb1hLTVdjaE9lNkNXQVctb2RnMmZJZXRnODNUcWZqUQ?oc=5",
-        "date": "2027년 01월 01일 06:00",
         "source": "뉴스1"
       }
     ],
@@ -174,6 +174,13 @@
     ],
     "구단 소식": [
       {
+        "title": "프로야구 KT, 외야수 김민혁과 재계약…4년 총액 20억 원",
+        "summary": "프로야구 KT, 외야수 김민혁과 재계약…4년 총액 20억 원 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SHAzWTNiTTRjT2RHT0NGeE1PMUtSbXNieHJCancxRGdDTzhFR1FyLS1HUUpzQUNwRjlPNk43UnUxMVBCMVlyaDB5VDlsVzd5aVlxMEhwY0VCUzdlVjB0SENhTlRQN0E?oc=5",
+        "date": "2027년 01월 01일 08:55",
+        "source": "연합뉴스TV"
+      },
+      {
         "title": "두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…‘국민타자’ 이승엽이 전한 진심 “아직 부족함이 많지만…”",
         "summary": "두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…‘국민타자’ 이승엽이 전한 진심 “아직 부족함이 많지만…” OSEN",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13bEdkLWdTblBENW11OUcwdFROakhTUTJkTWd1MktwWFd0SDExekpRMG9VMlF2Q2VCTkRaX1dBZHJ3cWdCOUlfMkF0dUVudWdKelpfQg?oc=5",
@@ -200,16 +207,16 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uOW83MXJyUE4wQkJmV2d1bnNpc1BfcHFxWVZVdzhteWFjRGNCbHpKMXMwYXU2VXcwQnY0dGYyejlBVk9hdGlkTjVoRGhERHNjT2xTSHpEZ2EzLVY4TjFKQmF3TUN2QQ?oc=5",
         "date": "2026년 12월 31일 15:05",
         "source": "파이트타임즈"
-      },
-      {
-        "title": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다",
-        "summary": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkdBcEVsWkNZbElGelhLRTFpZG9sREZWOUxoMnNiWTNmR2txRHlDbmVDakJfWVZhd1psRGo5UGVpVVVkTFRRZUJPa01kdGlrSW1oVzVOQjJWd3FkUDFjSzlOV0hDNk5wSjFGcGVQcHV5Vm9LZFdpMDc4ODRaN3ZzYzlzOA?oc=5",
-        "date": "2026년 12월 31일 13:01",
-        "source": "조선일보"
       }
     ],
     "응원·팬·구장": [
+      {
+        "title": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요",
+        "summary": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요 www.xportsnews.com",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OekJGVkNKUmF0MnlKMmQ1WUpzRlpUVFhvaGFuUUQ1WTQxakNtQVc2NmMwa1RQUHkxcGNUdGJxc3VxaTc3UTNXemhiWk5lS0hOcWJWWA?oc=5",
+        "date": "2027년 01월 01일 08:51",
+        "source": "www.xportsnews.com"
+      },
       {
         "title": "\"롯데 야구, 사직 떠나 북항 돔구장으로?\"…정부, 부산 4만석 돔 후보지 선정",
         "summary": "\"롯데 야구, 사직 떠나 북항 돔구장으로?\"…정부, 부산 4만석 돔 후보지 선정 데일리25",
@@ -237,13 +244,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4Vi1mdlFpSkk3OUhmLTU3NmdjNTdsNDZCeDJnUmROUjJGX3ZadDlKTEhVQmRKY041S0d6d25ZMlBINDFBckdxTzdLS2xTVURMRnNHdjczTHVtUdIBX0FVX3lxTE50YkktUDRTMUNNZFdMOUZ3OFJFQll4c1pNMVd5WFFjdng4ZDFtRkktYTJ3bFZNNFdIV19jeUR1Zm5ZdTZyWHdzS3VJUEVIQ1V4NTc1RmJEUV83WklXUlJv?oc=5",
         "date": "2026년 12월 31일 19:05",
         "source": "경향신문"
-      },
-      {
-        "title": "고척에서 부산까지… 프로야구 돔구장 시대 온다",
-        "summary": "고척에서 부산까지… 프로야구 돔구장 시대 온다 오마이스타",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTnJDNWxPNllzWG9pMmtrZW44MTVtY2NuOXN4NzcxRzBxdXk0VGZDcXdOR3JZOGIwbE9qZm9mOGVJY3VOb1hBQ0xFQTJDOU1MYks2U0hHWkpFb3F4VF9nRWVsMmstRHRrLW1Fc0hQdVBMVExSbkhNR0RjcEl5Z9IBdEFVX3lxTE1ZcUhqWFk1SVYtTEw0emlJdnp6d0N0QVIwTlE2elV5a0pfTEVsbS1jdHpNNGtPdVFIbTRSZWFRQnVHc0lkeGdhWGZWdnBXY293NTNlYUgxQS1yWU9UT3NOUVcwQjA3OERDX19FVzd6VGVfc3pr?oc=5",
-        "date": "2026년 12월 31일 16:13",
-        "source": "오마이스타"
       }
     ],
     "룰·역사·레전드": []
