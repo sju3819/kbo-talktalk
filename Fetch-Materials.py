@@ -1,6 +1,7 @@
 import html
 import json
 import os
+import random
 import re
 import subprocess
 import urllib.parse
@@ -9,7 +10,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 
-# 1단계 첫 20문제: 셔플 10문제 + 네컷 분리 10문제 출처 채우기
+# 1단계 40문제까지: 셔플, 네컷 분리, 인터뷰, 비디오 판독 출처 채우기
 # 셔플은 확인해 둔 기사 2개씩 넣어.
 # 네컷은 KBO 공식 기록 링크 1개랑, 날짜/두 팀/점수를 확인한 기사 1개를 찾아서 넣어.
 # 확인 안 되면 빈칸으로 두고 실패라고 찍어. 지어내지 않아.
@@ -78,7 +79,7 @@ SOURCES = {
 }
 
 FIELDS = ["source1Name", "source1Url", "source2Name", "source2Url"]
-TARGET_TYPES = ["셔플", "네컷 분리"]
+TARGET_TYPES = ["셔플", "네컷 분리", "인터뷰", "비디오 판독"]
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 LABELS = ["끝내기", "결승타", "홈런", "3루타", "2루타", "도루", "실책", "병살타", "주루사", "폭투", "포일", "승리투수"]
 
@@ -123,20 +124,32 @@ def score_variants(q):
     a, h = q.get("awayScore"), q.get("homeScore")
     if a is None or h is None:
         return []
-    return [f"{a}-{h}", f"{h}-{a}", f"{a}대{h}", f"{h}대{a}",
-            f"{a} 대 {h}", f"{h} 대 {a}", f"{a}:{h}", f"{h}:{a}"]
+    return [f"{a}-{h}", f"{h}-{a}", f"{a} - {h}", f"{h} - {a}",
+            f"{a}대{h}", f"{h}대{a}", f"{a} 대 {h}", f"{h} 대 {a}",
+            f"{a}대 {h}", f"{h}대 {a}", f"{a}:{h}", f"{h}:{a}"]
 
 
-def article_ok(q, title, body_text):
+def article_ok(q, title, body_text, mode="game"):
     away, home = str(q.get("away", "")), str(q.get("home", ""))
+    player = key_player(q)
+    text = title + " " + body_text
+    if mode == "interview":
+        if not player or player not in text:
+            return False
+        if not any(w in text for w in ["인터뷰", "말했다", "밝혔다", "소감", "수훈선수"]):
+            return False
+        return away in text or home in text
+    if mode == "video":
+        if away not in text or home not in text:
+            return False
+        return any(w in text for w in ["비디오 판독", "비디오판독", "판독"])
     if not away or not home:
         return False
-    text = title + " " + body_text
     if away not in text or home not in text:
         return False
     if any(v in text for v in score_variants(q)):
         return True
-    extra = [q.get("stadium", ""), q.get("awayStarter", ""), q.get("homeStarter", "")]
+    extra = [q.get("stadium", ""), q.get("awayStarter", ""), q.get("homeStarter", ""), player]
     return any(e and str(e) in body_text for e in extra)
 
 
@@ -175,17 +188,39 @@ def site_name(raw, domain):
     return domain
 
 
-def find_articles(q, need=2):
+def find_articles(q, need=2, mode="game"):
     y, m, d = date_parts(q)
     away, home = q.get("away", ""), q.get("home", "")
     a, h = q.get("awayScore"), q.get("homeScore")
     player = key_player(q)
-    queries = [
-        f"{away} {home} {a}대{h} {y}년 {m}월 {d}일 야구",
-        f"{player} {away} {home} {y}년 {m}월 {d}일" if player else "",
-        f"{away} {home} {q.get('stadium','')} {y}.{m}.{d} 경기 결과",
-        f"{away} {home} {y}년 {m}월 {d}일 경기 결과",
-    ]
+    winner = away if (a or 0) > (h or 0) else home
+    loser = home if winner == away else away
+    if mode == "interview":
+        queries = [
+            f"{player} 인터뷰 {y}년 {m}월 {d}일",
+            f"{player} 수훈선수 인터뷰 {away} {home}",
+            f"{player} 경기 후 인터뷰 {m}월 {d}일 {away} {home}",
+            f"{away} {home} {player} 말했다 {y}년 {m}월 {d}일",
+            f"{player} 소감 {away} {home} {m}월 {d}일",
+        ]
+    elif mode == "video":
+        queries = [
+            f"{away} {home} 비디오 판독 {y}년 {m}월 {d}일",
+            f"{player} 비디오 판독 {away} {home}" if player else "",
+            f"{away} {home} 판독 번복 {m}월 {d}일",
+            f"{away} {home} 판독 유지 {m}월 {d}일",
+            f"{away} {home} 비디오판독 {y}.{m}.{d}",
+        ]
+    else:
+        queries = [
+            f"{away} {home} {a}대{h} {y}년 {m}월 {d}일 야구",
+            f"{player} {away} {home} {y}년 {m}월 {d}일" if player else "",
+            f"{winner} {loser} 승리 {y}년 {m}월 {d}일 {player}",
+            f"{away} {home} {q.get('stadium','')} {y}.{m}.{d} 경기 결과",
+            f"{away} {home} {y}년 {m}월 {d}일 경기 결과",
+            f"{q.get('awayStarter','')} {q.get('homeStarter','')} {away} {home} {m}월 {d}일",
+            f"{home} {away} {m}월 {d}일 {q.get('stadium','')} 승리",
+        ]
     found = []
     seen = set()
 
@@ -206,7 +241,7 @@ def find_articles(q, need=2):
         title_ok = (away in title and home in title
                     and any(v in title for v in score_variants(q))
                     and pub_near_game(q, pub))
-        if article_ok(q, title, body_text) or title_ok:
+        if article_ok(q, title, body_text, mode) or (mode == "game" and title_ok):
             name = source or site_name(raw, domain)
             if any(name == n for n, _ in found):
                 return
@@ -238,6 +273,23 @@ def find_articles(q, need=2):
             links += re.findall(r'href="(https?://(?:www\.)?(?:osen|spotvnews|mksports|sportschosun|isplus|starnewskorea|newsen|yna|news1|mydaily|xsportsnews|sportsseoul|sportalkorea|footballist|interfootball)[^"]+)"', raw)
             for link in links[:10]:
                 try_link(html.unescape(link), "", "", "")
+    if len(found) < need:
+        for query in [x for x in queries if x.strip()]:
+            if len(found) >= need:
+                break
+            try:
+                url = "https://www.bing.com/search?" + urllib.parse.urlencode({"q": query})
+                _, raw = fetch(url)
+            except Exception as error:
+                print("빙 검색 실패야", query, error, flush=True)
+                continue
+            links = re.findall(r'href="(https?://[^"]+)"', raw)
+            for link in links[:30]:
+                link = html.unescape(link)
+                domain = urllib.parse.urlparse(link).netloc
+                if any(s in domain for s in ["bing.", "microsoft.", "google.", "youtube.", "naver.com"]):
+                    continue
+                try_link(link, "", "", "")
     return found
 
 
@@ -267,12 +319,20 @@ with open("questions.json", encoding="utf-8") as f:
 
 gichul = data.get("gichul", [])
 targets = [q for q in gichul if q.get("type") in TARGET_TYPES]
-print("첫 20문제 대상", len(targets), "개야", flush=True)
+print("40문제까지 대상", len(targets), "개야", flush=True)
 
 for q in gichul:
     for field in FIELDS:
         if field not in q or q[field] is None:
             q[field] = ""
+
+for type_name in TARGET_TYPES:
+    type_qs = sorted([q for q in gichul if q.get("type") == type_name], key=lambda q: q.get("id", ""))
+    star_list = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
+    random.Random(20270101 + sum(ord(c) for c in type_name)).shuffle(star_list)
+    for q, star in zip(type_qs, star_list):
+        q["stars"] = star
+        print(q.get("id"), "별", star, "개야", flush=True)
 
 failed = []
 for q in targets:
@@ -281,10 +341,14 @@ for q in targets:
         q.update(SOURCES[qid])
         print(qid, "출처 넣었어", flush=True)
         continue
-    if q.get("type") == "네컷 분리":
+    if all(q.get(field) for field in FIELDS):
+        print(qid, "출처 이미 있어 건너뛰어", flush=True)
+        continue
+    if q.get("type") in ["네컷 분리", "인터뷰", "비디오 판독"]:
+        mode = {"네컷 분리": "game", "인터뷰": "interview", "비디오 판독": "video"}[q.get("type")]
         print(qid, q.get("date"), q.get("away"), "대", q.get("home"), "기사 찾는 중이야", flush=True)
         link1 = kbo_link(q)
-        articles = find_articles(q, need=1 if link1 else 2)
+        articles = find_articles(q, need=1 if link1 else 2, mode=mode)
         if link1:
             q["source1Name"] = "KBO 공식 기록"
             q["source1Url"] = link1
@@ -347,7 +411,7 @@ print(f"빈칸 총 {blank_cells}개야", flush=True)
 if failed:
     print("못 찾은 문제", ", ".join(failed), flush=True)
 else:
-    print("첫 20문제 출처 다 찾았어", flush=True)
+    print("40문제까지 출처 다 찾았어", flush=True)
 
 if os.path.isdir(".git"):
     run(["git", "config", "user.name", "github-actions[bot]"])
@@ -357,7 +421,7 @@ if os.path.isdir(".git"):
     if diff.returncode == 0:
         print("바뀐 거 없어", flush=True)
     else:
-        run(["git", "commit", "-m", "기출 출처 첫 20문제까지"])
+        run(["git", "commit", "-m", "기출 출처 40문제까지"])
         run(["git", "push"])
         print("저장소에 올렸어", flush=True)
 else:
