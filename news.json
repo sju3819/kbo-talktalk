@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 07:12",
+  "updatedAt": "2027-01-02 07:46",
   "categories": {
     "경기 결과": [
       {
@@ -22,16 +22,16 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KUDdqclpOUDIxaUxQXzRnM3AwaXI1OE41eW1mcVV1bm40VVV5S0xFZjU0UDA3QU9EYnRENW5NN3A0aVFtTXF6Ti14b1loNHhL?oc=5",
         "date": "2026년 12월 31일 11:13",
         "source": "문화일보"
-      },
-      {
-        "title": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신",
-        "summary": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xbEl5X2hpU0x1X2Q0ckRKVjBLYXZuRk9mc0xELU5DTm10ZkZQeXQ3ZkFhRnB5WUlEa2oyc1ZnN2N1R3N3Ymp1Q3I5b1BQZnlveHVUZHd3ZkdiVHlXS3FfdGh4RDZpcUE?oc=5",
-        "date": "2026년 12월 29일 06:55",
-        "source": "연합뉴스TV"
       }
     ],
     "순위·기록": [
+      {
+        "title": "새해 프로야구 '대기록' 예고...양현종 200승부터 김도영 '100-100클럽'",
+        "summary": "새해 프로야구 '대기록' 예고...양현종 200승부터 김도영 '100-100클럽' 싱글리스트",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JMTk2Qjhic3pwWEQ1N0RHdzQxMlA0MFp5SXZPUkQxSWxLc1ozQnJBZ3NuQUU1LXpiN1l5X2lNTlE3ckZ0VlBfVzJlRTRfMW9WSjJuOGdFOHpkSUFsaGxiZi1vUkI1UQ?oc=5",
+        "date": "2027년 01월 02일 07:07",
+        "source": "싱글리스트"
+      },
       {
         "title": "KIA 타이거즈, 프로야구상 3개월 연속 1위…삼성라이온즈와 162표 차 [연말 결선]",
         "summary": "KIA 타이거즈, 프로야구상 3개월 연속 1위…삼성라이온즈와 162표 차 [연말 결선] CBC뉴스",
@@ -59,13 +59,6 @@
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPVk1tMFMzSS1pUld0dmxsSVk1ckJ1VnBIQS1HQzhlTzc3cHl6eWxFZXJwMlJIWm1uSHJtLTFsQ0tmUkptcEMwM3l1SnE?oc=5",
         "date": "2026년 12월 31일 17:00",
         "source": "대구MBC"
-      },
-      {
-        "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
-        "summary": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위 스포츠조선",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZ1JzQ1dWcUFXZXFxY2Y0UG5JTkZMVTdLWDAyV3Rldll6VVZkNHZYdGRna2JHYXk1MzRuakJiS1owNWVhS3FjZU5lQmJPTGlGRG02blJETkhrb2tsbGJhRkFJWUVhX21odm9CS2RjTmctY2J0ZW9iRldhd29zUQ?oc=5",
-        "date": "2026년 12월 31일 00:57",
-        "source": "스포츠조선"
       }
     ],
     "선수 소식": [
@@ -107,6 +100,13 @@
     ],
     "이적·FA·트레이드": [
       {
+        "title": "'최주환이 잘했으면 데이비슨 영입도 없었다' 자진 방출 요청? 키움은 자선사업가가 아니다",
+        "summary": "'최주환이 잘했으면 데이비슨 영입도 없었다' 자진 방출 요청? 키움은 자선사업가가 아니다 스타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CZVhuOHdKQTlRWm9BbmtvSHJ6dnprWnYyTHM3SVZ4MDFFTGxTSGh2REUwTk8zZHVMZGQxTW9QMHFxMzZxcjloTGdnaWh4dFlEZm9iZC1MZGw5ZHVTaGRPOXhBS3AxV1BkUllnQk1Wc3hlS2xubnc?oc=5",
+        "date": "2027년 01월 02일 07:17",
+        "source": "스타뉴스"
+      },
+      {
         "title": "프로야구 FA 시장 총액 1000억원 돌파…B등급 6명 미계약",
         "summary": "프로야구 FA 시장 총액 1000억원 돌파…B등급 6명 미계약 재경일보",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtbTVBNHUtdTkxWThhSTlpTlJCTkZHODFsWjFyRzRpa0pLUE1QZHU5U1JnUkF6X203WkllQ2pmeXRmd0FzRk5mdml0aw?oc=5",
@@ -133,13 +133,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04MVJZUnhoVllCWUZsN3dLaVNmendZRXRGek54NGMyYlMxeEhoUW9McmJRYW9tajJBdGNBX1lwS3VETlJLdnF3c2l4QmdQUjB4akdIVVBpcjJna3BUSWpyOA?oc=5",
         "date": "2027년 01월 02일 04:00",
         "source": "마이데일리"
-      },
-      {
-        "title": "KBO리그 FA 시장 1018억 원…국제 경쟁력 입증 과제",
-        "summary": "KBO리그 FA 시장 1018억 원…국제 경쟁력 입증 과제 메디컬투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRG9rVkJnR0RDOERwRTdRbUlCXzZjbGtfYUNlQ0lOejQtbVktSFVNcXB3QjJJd1JFb0JmcjZ4QzlQa2FCVEpIXzZlN0FlOTJ2LTlEWTZOdm5rRlQzR2Y5Z2lOLS1OT1RwMnlyUw?oc=5",
-        "date": "2027년 01월 01일 19:15",
-        "source": "메디컬투데이"
       }
     ],
     "부상·복귀": [
