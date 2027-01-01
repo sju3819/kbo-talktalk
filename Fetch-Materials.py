@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 
-# 1단계 60문제까지: 셔플, 네컷 분리, 인터뷰, 비디오 판독, 유추, 소거 출처 채우기
+# 1단계 80문제까지: A3B1, 동선까지 출처 채우기, 셔플 3가지 나누기
 # 셔플은 확인해 둔 기사 2개씩 넣어.
 # 네컷은 KBO 공식 기록 링크 1개랑, 날짜/두 팀/점수를 확인한 기사 1개를 찾아서 넣어.
 # 확인 안 되면 빈칸으로 두고 실패라고 찍어. 지어내지 않아.
@@ -80,7 +80,7 @@ SOURCES = {
 }
 
 FIELDS = ["source1Name", "source1Url", "source2Name", "source2Url"]
-TARGET_TYPES = ["셔플", "네컷 분리", "인터뷰", "비디오 판독", "유추", "소거"]
+TARGET_TYPES = ["셔플", "네컷 분리", "인터뷰", "비디오 판독", "유추", "소거", "A3B1", "동선"]
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 LABELS = ["끝내기", "결승타", "홈런", "3루타", "2루타", "도루", "실책", "병살타", "주루사", "폭투", "포일", "승리투수"]
 
@@ -212,6 +212,10 @@ def find_articles(q, need=2, mode="game"):
             f"{player} 경기 후 인터뷰 {m}월 {d}일 {away} {home}",
             f"{away} {home} {player} 말했다 {y}년 {m}월 {d}일",
             f"{player} 소감 {away} {home} {m}월 {d}일",
+            f"{player} 인터뷰 {away}",
+            f"{player} 인터뷰 {home}",
+            f"{player} 수훈선수 {y}년 {m}월",
+            f"{player} 경기 후 소감 {y}년",
         ]
     elif mode == "video":
         queries = [
@@ -329,7 +333,7 @@ with open("questions.json", encoding="utf-8") as f:
 
 gichul = data.get("gichul", [])
 targets = [q for q in gichul if q.get("type") in TARGET_TYPES]
-print("60문제까지 대상", len(targets), "개야", flush=True)
+print("80문제까지 대상", len(targets), "개야", flush=True)
 
 for q in gichul:
     for field in FIELDS:
@@ -344,6 +348,13 @@ for type_name in TARGET_TYPES:
         q["stars"] = star
         print(q.get("id"), "별", star, "개야", flush=True)
 
+shuffle_qs = sorted([q for q in gichul if q.get("type") == "셔플"], key=lambda q: q.get("id", ""))
+kind_list = ["순서", "순서", "순서", "카드", "카드", "카드", "카드", "단어", "단어", "단어"]
+random.Random(20270102).shuffle(kind_list)
+for q, kind in zip(shuffle_qs, kind_list):
+    q["shuffleKind"] = kind
+    print(q.get("id"), kind, "셔플이야", flush=True)
+
 failed = []
 for q in targets:
     qid = q.get("id", "")
@@ -354,8 +365,8 @@ for q in targets:
     if all(q.get(field) for field in FIELDS):
         print(qid, "출처 이미 있어 건너뛰어", flush=True)
         continue
-    if q.get("type") in ["네컷 분리", "인터뷰", "비디오 판독", "유추", "소거"]:
-        mode = {"네컷 분리": "game", "인터뷰": "interview", "비디오 판독": "video", "유추": "game", "소거": "game"}[q.get("type")]
+    if q.get("type") in ["네컷 분리", "인터뷰", "비디오 판독", "유추", "소거", "A3B1", "동선"]:
+        mode = {"네컷 분리": "game", "인터뷰": "interview", "비디오 판독": "video", "유추": "game", "소거": "game", "A3B1": "game", "동선": "game"}[q.get("type")]
         print(qid, q.get("date"), q.get("away"), "대", q.get("home"), "기사 찾는 중이야", flush=True)
         link1 = kbo_link(q)
         articles = find_articles(q, need=1 if link1 else 2, mode=mode)
@@ -436,7 +447,7 @@ print(f"빈칸 총 {blank_cells}개야", flush=True)
 if failed:
     print("못 찾은 문제", ", ".join(failed), flush=True)
 else:
-    print("60문제까지 출처 다 찾았어", flush=True)
+    print("80문제까지 출처 다 찾았어", flush=True)
 
 if os.path.isdir(".git"):
     run(["git", "config", "user.name", "github-actions[bot]"])
@@ -446,7 +457,7 @@ if os.path.isdir(".git"):
     if diff.returncode == 0:
         print("바뀐 거 없어", flush=True)
     else:
-        run(["git", "commit", "-m", "기출 출처 60문제까지"])
+        run(["git", "commit", "-m", "기출 출처 80문제까지"])
         run(["git", "push"])
         print("저장소에 올렸어", flush=True)
 else:
