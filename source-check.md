@@ -1,32 +1,32 @@
 # 기출 출처 검사표
 
 - 기출 문제: 100개
-- 출처 다 찬 문제: 2개
-- 출처 빈 문제: 98개
-- 빈칸 총: 392개
+- 출처 다 찬 문제: 16개
+- 출처 빈 문제: 84개
+- 빈칸 총: 328개
 
 | 문제 | 유형 | 연도 | 날짜 | 경기 | 출처 1 | 출처 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 셔플-2022-1 | 셔플 | 2022 | 2022-05-17 | LG 대 KT | [연합뉴스](https://cb.yna.co.kr/gate/big5/m-cn.yna.co.kr/view/AKR20220517174800007) | [OSEN](http://www.osen.co.kr/article/G1111845262) |
 | 셔플-2022-2 | 셔플 | 2022 | 2022-05-14 | 롯데 대 한화 | [OSEN](http://www.osen.co.kr/article/G1111842566) | [스포츠조선](https://www.sportschosun.com/baseball/2022-05-14/202205150100116000007894) |
-| 셔플-2023-1 | 셔플 | 2023 | 2023-06-21 | LG 대 NC | 빈칸 | 빈칸 |
-| 셔플-2023-2 | 셔플 | 2023 | 2023-10-02 | NC 대 한화 | 빈칸 | 빈칸 |
-| 셔플-2024-1 | 셔플 | 2024 | 2024-09-19 | 한화 대 NC | 빈칸 | 빈칸 |
-| 셔플-2024-2 | 셔플 | 2024 | 2024-06-13 | 한화 대 두산 | 빈칸 | 빈칸 |
-| 셔플-2025-1 | 셔플 | 2025 | 2025-04-08 | 한화 대 두산 | 빈칸 | 빈칸 |
-| 셔플-2025-2 | 셔플 | 2025 | 2025-08-15 | 한화 대 NC | 빈칸 | 빈칸 |
-| 셔플-2026-1 | 셔플 | 2026 | 2026-08-04 | 키움 대 롯데 | 빈칸 | 빈칸 |
-| 셔플-2026-2 | 셔플 | 2026 | 2026-05-08 | KT 대 키움 | 빈칸 | 빈칸 |
-| 네컷 분리-2022-1 | 네컷 분리 | 2022 | 2022-07-12 | 삼성 대 KT | 빈칸 | 빈칸 |
-| 네컷 분리-2022-2 | 네컷 분리 | 2022 | 2022-09-14 | SSG 대 롯데 | 빈칸 | 빈칸 |
-| 네컷 분리-2023-1 | 네컷 분리 | 2023 | 2023-04-25 | NC 대 KIA | 빈칸 | 빈칸 |
-| 네컷 분리-2023-2 | 네컷 분리 | 2023 | 2023-04-07 | 삼성 대 LG | 빈칸 | 빈칸 |
-| 네컷 분리-2024-1 | 네컷 분리 | 2024 | 2024-08-03 | SSG 대 삼성 | 빈칸 | 빈칸 |
-| 네컷 분리-2024-2 | 네컷 분리 | 2024 | 2024-06-11 | 키움 대 롯데 | 빈칸 | 빈칸 |
-| 네컷 분리-2025-1 | 네컷 분리 | 2025 | 2025-09-30 | KIA 대 삼성 | 빈칸 | 빈칸 |
-| 네컷 분리-2025-2 | 네컷 분리 | 2025 | 2025-03-26 | 한화 대 LG | 빈칸 | 빈칸 |
-| 네컷 분리-2026-1 | 네컷 분리 | 2026 | 2026-08-20 | SSG 대 삼성 | 빈칸 | 빈칸 |
-| 네컷 분리-2026-2 | 네컷 분리 | 2026 | 2026-05-15 | 롯데 대 두산 | 빈칸 | 빈칸 |
+| 셔플-2023-1 | 셔플 | 2023 | 2023-06-21 | LG 대 NC | [MK스포츠](https://m.mksports.co.kr/amp/10766085) | [스포키](https://sporki.com/kbaseball/news/604153) |
+| 셔플-2023-2 | 셔플 | 2023 | 2023-10-02 | NC 대 한화 | [연합뉴스](https://www.yna.co.kr/amp/view/AKR20231002034200007) | [OSEN](https://www.osen.co.kr/article/G1112195046) |
+| 셔플-2024-1 | 셔플 | 2024 | 2024-09-19 | 한화 대 NC | [OSEN](http://www.osen.co.kr/article/G1112419757) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=704644) |
+| 셔플-2024-2 | 셔플 | 2024 | 2024-06-13 | 한화 대 두산 | [OSEN](http://www.osen.co.kr/article/G1112356545) | [네이트스포츠](https://sports.news.nate.com/view/20240613n38757?isq=8588&mid=s0101) |
+| 셔플-2025-1 | 셔플 | 2025 | 2025-04-08 | 한화 대 두산 | [일간스포츠](https://isplus.com/article/view/isp202504080405) | [스포티비뉴스](https://www.spotvnews.co.kr/news/articleView.html?idxno=740238) |
+| 셔플-2025-2 | 셔플 | 2025 | 2025-08-15 | 한화 대 NC | [연합뉴스](https://www.yna.co.kr/view/AKR20250815057200007?input=feed_secretk) | [OSEN](http://www.osen.co.kr/article/G1112635961) |
+| 셔플-2026-1 | 셔플 | 2026 | 2026-08-04 | 키움 대 롯데 | [뉴스핌](https://global.newspim.com/news/view/20260804001462) | [스타뉴스](https://www.starnewskorea.com/en/sports/2026/08/04/2026080414590324286) |
+| 셔플-2026-2 | 셔플 | 2026 | 2026-05-08 | KT 대 키움 | [뉴센](https://m.newsen.com/news_view.php?uid=202605082136281031) | [스타뉴스](https://www.starnewskorea.com/en/sports/2026/05/10/2026050815492516087) |
+| 네컷 분리-2022-1 | 네컷 분리 | 2022 | 2022-07-12 | 삼성 대 KT | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220712&gameId=20220712SSKT0&leId=1&section=REVIEW) | [마이데일리](https://www.mydaily.co.kr:443/page/view/2022071222524906210) |
+| 네컷 분리-2022-2 | 네컷 분리 | 2022 | 2022-09-14 | SSG 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220914&gameId=20220914SKLT0&leId=1&section=REVIEW) | 빈칸 |
+| 네컷 분리-2023-1 | 네컷 분리 | 2023 | 2023-04-25 | NC 대 KIA | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230425&gameId=20230425NCHT0&leId=1&section=REVIEW) | [SPOTV NEWS](https://www.spotvnews.co.kr/news/articleView.html?idxno=639859) |
+| 네컷 분리-2023-2 | 네컷 분리 | 2023 | 2023-04-07 | 삼성 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230407&gameId=20230407SSLG0&leId=1&section=REVIEW) | [일간스포츠](https://isplus.com/article/view/isp202510020001) |
+| 네컷 분리-2024-1 | 네컷 분리 | 2024 | 2024-08-03 | SSG 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240803&gameId=20240803SKSS0&leId=1&section=REVIEW) | 빈칸 |
+| 네컷 분리-2024-2 | 네컷 분리 | 2024 | 2024-06-11 | 키움 대 롯데 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240611&gameId=20240611WOLT0&leId=1&section=REVIEW) | 빈칸 |
+| 네컷 분리-2025-1 | 네컷 분리 | 2025 | 2025-09-30 | KIA 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250930&gameId=20250930HTSS0&leId=1&section=REVIEW) | [스포탈코리아](https://www.sportalkorea.com/news/articleView.html?idxno=2025052909552645380) |
+| 네컷 분리-2025-2 | 네컷 분리 | 2025 | 2025-03-26 | 한화 대 LG | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250326&gameId=20250326HHLG0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2025/06/08/2025060810570363559) |
+| 네컷 분리-2026-1 | 네컷 분리 | 2026 | 2026-08-20 | SSG 대 삼성 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260820&gameId=20260820SKSS0&leId=1&section=REVIEW) | [스타뉴스](https://www.starnewskorea.com/sports/2024/02/02/2024020215212832453) |
+| 네컷 분리-2026-2 | 네컷 분리 | 2026 | 2026-05-15 | 롯데 대 두산 | [KBO 공식 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260515&gameId=20260515LTOB0&leId=1&section=REVIEW) | 빈칸 |
 | 인터뷰-2022-1 | 인터뷰 | 2022 | 2022-06-21 | 두산 대 SSG | 빈칸 | 빈칸 |
 | 인터뷰-2022-2 | 인터뷰 | 2022 | 2022-05-11 | SSG 대 삼성 | 빈칸 | 빈칸 |
 | 인터뷰-2023-1 | 인터뷰 | 2023 | 2023-08-01 | 키움 대 LG | 빈칸 | 빈칸 |

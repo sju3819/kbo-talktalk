@@ -32,11 +32,11 @@
   "date": "2023-06-21",
   "away": "LG",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "MK스포츠",
+  "source1Url": "https://m.mksports.co.kr/amp/10766085",
+  "source2Name": "스포키",
+  "source2Url": "https://sporki.com/kbaseball/news/604153",
+  "sourceFilled": true
  },
  {
   "id": "셔플-2023-2",
@@ -45,11 +45,11 @@
   "date": "2023-10-02",
   "away": "NC",
   "home": "한화",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "연합뉴스",
+  "source1Url": "https://www.yna.co.kr/amp/view/AKR20231002034200007",
+  "source2Name": "OSEN",
+  "source2Url": "https://www.osen.co.kr/article/G1112195046",
+  "sourceFilled": true
  },
  {
   "id": "셔플-2024-1",
@@ -58,11 +58,11 @@
   "date": "2024-09-19",
   "away": "한화",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "OSEN",
+  "source1Url": "http://www.osen.co.kr/article/G1112419757",
+  "source2Name": "스포티비뉴스",
+  "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=704644",
+  "sourceFilled": true
  },
  {
   "id": "셔플-2024-2",
@@ -71,11 +71,11 @@
   "date": "2024-06-13",
   "away": "한화",
   "home": "두산",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "OSEN",
+  "source1Url": "http://www.osen.co.kr/article/G1112356545",
+  "source2Name": "네이트스포츠",
+  "source2Url": "https://sports.news.nate.com/view/20240613n38757?isq=8588&mid=s0101",
+  "sourceFilled": true
  },
  {
   "id": "셔플-2025-1",
@@ -84,11 +84,11 @@
   "date": "2025-04-08",
   "away": "한화",
   "home": "두산",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "일간스포츠",
+  "source1Url": "https://isplus.com/article/view/isp202504080405",
+  "source2Name": "스포티비뉴스",
+  "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=740238",
+  "sourceFilled": true
  },
  {
   "id": "셔플-2025-2",
@@ -97,11 +97,11 @@
   "date": "2025-08-15",
   "away": "한화",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "연합뉴스",
+  "source1Url": "https://www.yna.co.kr/view/AKR20250815057200007?input=feed_secretk",
+  "source2Name": "OSEN",
+  "source2Url": "http://www.osen.co.kr/article/G1112635961",
+  "sourceFilled": true
  },
  {
   "id": "셔플-2026-1",
@@ -110,11 +110,11 @@
   "date": "2026-08-04",
   "away": "키움",
   "home": "롯데",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "뉴스핌",
+  "source1Url": "https://global.newspim.com/news/view/20260804001462",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/en/sports/2026/08/04/2026080414590324286",
+  "sourceFilled": true
  },
  {
   "id": "셔플-2026-2",
@@ -123,11 +123,11 @@
   "date": "2026-05-08",
   "away": "KT",
   "home": "키움",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "뉴센",
+  "source1Url": "https://m.newsen.com/news_view.php?uid=202605082136281031",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/en/sports/2026/05/10/2026050815492516087",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2022-1",
@@ -136,11 +136,11 @@
   "date": "2022-07-12",
   "away": "삼성",
   "home": "KT",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220712&gameId=20220712SSKT0&leId=1&section=REVIEW",
+  "source2Name": "마이데일리",
+  "source2Url": "https://www.mydaily.co.kr:443/page/view/2022071222524906210",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2022-2",
@@ -149,8 +149,8 @@
   "date": "2022-09-14",
   "away": "SSG",
   "home": "롯데",
-  "source1Name": "",
-  "source1Url": "",
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220914&gameId=20220914SKLT0&leId=1&section=REVIEW",
   "source2Name": "",
   "source2Url": "",
   "sourceFilled": false
@@ -162,11 +162,11 @@
   "date": "2023-04-25",
   "away": "NC",
   "home": "KIA",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230425&gameId=20230425NCHT0&leId=1&section=REVIEW",
+  "source2Name": "SPOTV NEWS",
+  "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=639859",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2023-2",
@@ -175,11 +175,11 @@
   "date": "2023-04-07",
   "away": "삼성",
   "home": "LG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230407&gameId=20230407SSLG0&leId=1&section=REVIEW",
+  "source2Name": "일간스포츠",
+  "source2Url": "https://isplus.com/article/view/isp202510020001",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2024-1",
@@ -188,8 +188,8 @@
   "date": "2024-08-03",
   "away": "SSG",
   "home": "삼성",
-  "source1Name": "",
-  "source1Url": "",
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240803&gameId=20240803SKSS0&leId=1&section=REVIEW",
   "source2Name": "",
   "source2Url": "",
   "sourceFilled": false
@@ -201,8 +201,8 @@
   "date": "2024-06-11",
   "away": "키움",
   "home": "롯데",
-  "source1Name": "",
-  "source1Url": "",
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240611&gameId=20240611WOLT0&leId=1&section=REVIEW",
   "source2Name": "",
   "source2Url": "",
   "sourceFilled": false
@@ -214,11 +214,11 @@
   "date": "2025-09-30",
   "away": "KIA",
   "home": "삼성",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250930&gameId=20250930HTSS0&leId=1&section=REVIEW",
+  "source2Name": "스포탈코리아",
+  "source2Url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909552645380",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2025-2",
@@ -227,11 +227,11 @@
   "date": "2025-03-26",
   "away": "한화",
   "home": "LG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250326&gameId=20250326HHLG0&leId=1&section=REVIEW",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/sports/2025/06/08/2025060810570363559",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2026-1",
@@ -240,11 +240,11 @@
   "date": "2026-08-20",
   "away": "SSG",
   "home": "삼성",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260820&gameId=20260820SKSS0&leId=1&section=REVIEW",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/sports/2024/02/02/2024020215212832453",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2026-2",
@@ -253,8 +253,8 @@
   "date": "2026-05-15",
   "away": "롯데",
   "home": "두산",
-  "source1Name": "",
-  "source1Url": "",
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260515&gameId=20260515LTOB0&leId=1&section=REVIEW",
   "source2Name": "",
   "source2Url": "",
   "sourceFilled": false

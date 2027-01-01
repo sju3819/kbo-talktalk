@@ -128,10 +128,10 @@
     "창",
     "파"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "MK스포츠",
+   "source1Url": "https://m.mksports.co.kr/amp/10766085",
+   "source2Name": "스포키",
+   "source2Url": "https://sporki.com/kbaseball/news/604153"
   },
   {
    "id": "셔플-2023-2",
@@ -172,10 +172,10 @@
     "재",
     "스"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "연합뉴스",
+   "source1Url": "https://www.yna.co.kr/amp/view/AKR20231002034200007",
+   "source2Name": "OSEN",
+   "source2Url": "https://www.osen.co.kr/article/G1112195046"
   },
   {
    "id": "셔플-2024-1",
@@ -216,10 +216,10 @@
     "김",
     "시"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "OSEN",
+   "source1Url": "http://www.osen.co.kr/article/G1112419757",
+   "source2Name": "스포티비뉴스",
+   "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=704644"
   },
   {
    "id": "셔플-2024-2",
@@ -260,10 +260,10 @@
     "재",
     "정"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "OSEN",
+   "source1Url": "http://www.osen.co.kr/article/G1112356545",
+   "source2Name": "네이트스포츠",
+   "source2Url": "https://sports.news.nate.com/view/20240613n38757?isq=8588&mid=s0101"
   },
   {
    "id": "셔플-2025-1",
@@ -304,10 +304,10 @@
     "연",
     "도"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "일간스포츠",
+   "source1Url": "https://isplus.com/article/view/isp202504080405",
+   "source2Name": "스포티비뉴스",
+   "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=740238"
   },
   {
    "id": "셔플-2025-2",
@@ -348,10 +348,10 @@
     "수",
     "성"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "연합뉴스",
+   "source1Url": "https://www.yna.co.kr/view/AKR20250815057200007?input=feed_secretk",
+   "source2Name": "OSEN",
+   "source2Url": "http://www.osen.co.kr/article/G1112635961"
   },
   {
    "id": "셔플-2026-1",
@@ -392,10 +392,10 @@
     "노",
     "빈"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "뉴스핌",
+   "source1Url": "https://global.newspim.com/news/view/20260804001462",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/en/sports/2026/08/04/2026080414590324286"
   },
   {
    "id": "셔플-2026-2",
@@ -436,10 +436,10 @@
     "동",
     "스"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "뉴센",
+   "source1Url": "https://m.newsen.com/news_view.php?uid=202605082136281031",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/en/sports/2026/05/10/2026050815492516087"
   },
   {
    "id": "네컷 분리-2022-1",
@@ -474,10 +474,10 @@
     "월 홈런)",
     "무사서 좌"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220712&gameId=20220712SSKT0&leId=1&section=REVIEW",
+   "source2Name": "마이데일리",
+   "source2Url": "https://www.mydaily.co.kr:443/page/view/2022071222524906210"
   },
   {
    "id": "네컷 분리-2022-2",
@@ -512,8 +512,8 @@
     "회 1사",
     "□□(4"
    ],
-   "source1Name": "",
-   "source1Url": "",
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220914&gameId=20220914SKLT0&leId=1&section=REVIEW",
    "source2Name": "",
    "source2Url": ""
   },
@@ -550,10 +550,10 @@
     "루서 밀어내기",
     "2회 1사 만"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230425&gameId=20230425NCHT0&leId=1&section=REVIEW",
+   "source2Name": "SPOTV NEWS",
+   "source2Url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=639859"
   },
   {
    "id": "네컷 분리-2023-2",
@@ -588,10 +588,10 @@
     "루서 좌익수 ",
     "1회 1사 만"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230407&gameId=20230407SSLG0&leId=1&section=REVIEW",
+   "source2Name": "일간스포츠",
+   "source2Url": "https://isplus.com/article/view/isp202510020001"
   },
   {
    "id": "네컷 분리-2024-1",
@@ -626,8 +626,8 @@
     "회 무사",
     "□□(1"
    ],
-   "source1Name": "",
-   "source1Url": "",
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240803&gameId=20240803SKSS0&leId=1&section=REVIEW",
    "source2Name": "",
    "source2Url": ""
   },
@@ -664,8 +664,8 @@
     "회 무사",
     " 2"
    ],
-   "source1Name": "",
-   "source1Url": "",
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240611&gameId=20240611WOLT0&leId=1&section=REVIEW",
    "source2Name": "",
    "source2Url": ""
   },
@@ -702,10 +702,10 @@
     "회 1사",
     " 1"
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250930&gameId=20250930HTSS0&leId=1&section=REVIEW",
+   "source2Name": "스포탈코리아",
+   "source2Url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909552645380"
   },
   {
    "id": "네컷 분리-2025-2",
@@ -740,10 +740,10 @@
     "희생플라이)",
     "결승타 □□("
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250326&gameId=20250326HHLG0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2025/06/08/2025060810570363559"
   },
   {
    "id": "네컷 분리-2026-1",
@@ -778,10 +778,10 @@
     " 1",
     "결승타 "
    ],
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260820&gameId=20260820SKSS0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2024/02/02/2024020215212832453"
   },
   {
    "id": "네컷 분리-2026-2",
@@ -816,8 +816,8 @@
     "4회) 박준순",
     "성(6회)"
    ],
-   "source1Name": "",
-   "source1Url": "",
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260515&gameId=20260515LTOB0&leId=1&section=REVIEW",
    "source2Name": "",
    "source2Url": ""
   },
