@@ -4,13 +4,14 @@ import os
 import random
 import re
 import subprocess
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 
-# 1단계 40문제까지: 셔플, 네컷 분리, 인터뷰, 비디오 판독 출처 채우기
+# 1단계 60문제까지: 셔플, 네컷 분리, 인터뷰, 비디오 판독, 유추, 소거 출처 채우기
 # 셔플은 확인해 둔 기사 2개씩 넣어.
 # 네컷은 KBO 공식 기록 링크 1개랑, 날짜/두 팀/점수를 확인한 기사 1개를 찾아서 넣어.
 # 확인 안 되면 빈칸으로 두고 실패라고 찍어. 지어내지 않아.
@@ -79,7 +80,7 @@ SOURCES = {
 }
 
 FIELDS = ["source1Name", "source1Url", "source2Name", "source2Url"]
-TARGET_TYPES = ["셔플", "네컷 분리", "인터뷰", "비디오 판독"]
+TARGET_TYPES = ["셔플", "네컷 분리", "인터뷰", "비디오 판독", "유추", "소거"]
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 LABELS = ["끝내기", "결승타", "홈런", "3루타", "2루타", "도루", "실책", "병살타", "주루사", "폭투", "포일", "승리투수"]
 
@@ -156,7 +157,16 @@ def article_ok(q, title, body_text, mode="game"):
 def google_news_items(query):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query, "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
-    _, xml_text = fetch(url)
+    time.sleep(2)
+    try:
+        _, xml_text = fetch(url)
+    except Exception as error:
+        if "429" in str(error):
+            print("검색이 막혔어 20초 쉬고 다시 찾아", flush=True)
+            time.sleep(20)
+            _, xml_text = fetch(url)
+        else:
+            raise
     root = ET.fromstring(xml_text)
     items = []
     for item in root.iter("item"):
@@ -319,7 +329,7 @@ with open("questions.json", encoding="utf-8") as f:
 
 gichul = data.get("gichul", [])
 targets = [q for q in gichul if q.get("type") in TARGET_TYPES]
-print("40문제까지 대상", len(targets), "개야", flush=True)
+print("60문제까지 대상", len(targets), "개야", flush=True)
 
 for q in gichul:
     for field in FIELDS:
@@ -344,8 +354,8 @@ for q in targets:
     if all(q.get(field) for field in FIELDS):
         print(qid, "출처 이미 있어 건너뛰어", flush=True)
         continue
-    if q.get("type") in ["네컷 분리", "인터뷰", "비디오 판독"]:
-        mode = {"네컷 분리": "game", "인터뷰": "interview", "비디오 판독": "video"}[q.get("type")]
+    if q.get("type") in ["네컷 분리", "인터뷰", "비디오 판독", "유추", "소거"]:
+        mode = {"네컷 분리": "game", "인터뷰": "interview", "비디오 판독": "video", "유추": "game", "소거": "game"}[q.get("type")]
         print(qid, q.get("date"), q.get("away"), "대", q.get("home"), "기사 찾는 중이야", flush=True)
         link1 = kbo_link(q)
         articles = find_articles(q, need=1 if link1 else 2, mode=mode)
@@ -364,6 +374,21 @@ for q in targets:
         else:
             failed.append(qid)
             print(qid, "출처 못 찾았어 빈칸으로 뒀어", flush=True)
+
+NAME_FIX = {
+    "www.osen.co.kr": "OSEN", "osen.co.kr": "OSEN",
+    "www.spotvnews.co.kr": "스포티비뉴스", "spotvnews.co.kr": "스포티비뉴스",
+    "www.sportschosun.com": "스포츠조선", "sportschosun.com": "스포츠조선",
+    "www.starnewskorea.com": "스타뉴스", "starnewskorea.com": "스타뉴스",
+    "m.mksports.co.kr": "MK스포츠", "www.mksports.co.kr": "MK스포츠",
+    "isplus.com": "일간스포츠", "www.isplus.com": "일간스포츠",
+    "m.newsen.com": "뉴센", "www.newsen.com": "뉴센",
+    "www.yna.co.kr": "연합뉴스", "yna.co.kr": "연합뉴스",
+}
+for q in gichul:
+    for field in ["source1Name", "source2Name"]:
+        if q.get(field) in NAME_FIX:
+            q[field] = NAME_FIX[q[field]]
 
 with open("questions.json", "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
@@ -411,7 +436,7 @@ print(f"빈칸 총 {blank_cells}개야", flush=True)
 if failed:
     print("못 찾은 문제", ", ".join(failed), flush=True)
 else:
-    print("40문제까지 출처 다 찾았어", flush=True)
+    print("60문제까지 출처 다 찾았어", flush=True)
 
 if os.path.isdir(".git"):
     run(["git", "config", "user.name", "github-actions[bot]"])
@@ -421,7 +446,7 @@ if os.path.isdir(".git"):
     if diff.returncode == 0:
         print("바뀐 거 없어", flush=True)
     else:
-        run(["git", "commit", "-m", "기출 출처 40문제까지"])
+        run(["git", "commit", "-m", "기출 출처 60문제까지"])
         run(["git", "push"])
         print("저장소에 올렸어", flush=True)
 else:
