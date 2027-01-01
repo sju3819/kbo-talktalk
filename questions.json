@@ -27,7 +27,7 @@
    ],
    "answer": "조용호",
    "answerIndex": 1,
-   "stars": 2,
+   "stars": 5,
    "cards": [
     "진",
     "최",
@@ -71,7 +71,7 @@
    ],
    "answer": "피터스",
    "answerIndex": 0,
-   "stars": 2,
+   "stars": 3,
    "cards": [
     "피",
     "대",
@@ -115,7 +115,7 @@
    ],
    "answer": "홍창기",
    "answerIndex": 1,
-   "stars": 2,
+   "stars": 4,
    "cards": [
     "홍",
     "태",
@@ -203,7 +203,7 @@
    ],
    "answer": "권광민",
    "answerIndex": 2,
-   "stars": 2,
+   "stars": 1,
    "cards": [
     "민",
     "원",
@@ -247,7 +247,7 @@
    ],
    "answer": "전민재",
    "answerIndex": 0,
-   "stars": 2,
+   "stars": 5,
    "cards": [
     "세",
     "예",
@@ -291,7 +291,7 @@
    ],
    "answer": "김기연",
    "answerIndex": 0,
-   "stars": 2,
+   "stars": 4,
    "cards": [
     "건",
     "곽",
@@ -379,7 +379,7 @@
    ],
    "answer": "황성빈",
    "answerIndex": 2,
-   "stars": 2,
+   "stars": 3,
    "cards": [
     "황",
     "동",
@@ -423,7 +423,7 @@
    ],
    "answer": "유준규",
    "answerIndex": 3,
-   "stars": 2,
+   "stars": 1,
    "cards": [
     "유",
     "규",
@@ -505,7 +505,7 @@
    ],
    "answer": "1-4-3-2",
    "answerIndex": 3,
-   "stars": 3,
+   "stars": 5,
    "pieces": [
     "결승타 ",
     " 2",
@@ -514,8 +514,8 @@
    ],
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220914&gameId=20220914SKLT0&leId=1&section=REVIEW",
-   "source2Name": "",
-   "source2Url": ""
+   "source2Name": "스포츠서울",
+   "source2Url": "https://www.sportsseoul.com:443/news/read/1150694?ref=naver"
   },
   {
    "id": "네컷 분리-2023-1",
@@ -543,7 +543,7 @@
    ],
    "answer": "1-4-3-2",
    "answerIndex": 3,
-   "stars": 3,
+   "stars": 4,
    "pieces": [
     "결승타 □□(",
     " 사구)",
@@ -581,7 +581,7 @@
    ],
    "answer": "1-4-3-2",
    "answerIndex": 0,
-   "stars": 3,
+   "stars": 2,
    "pieces": [
     "결승타 □□(",
     "희생플라이)",
@@ -619,7 +619,7 @@
    ],
    "answer": "1-4-3-2",
    "answerIndex": 0,
-   "stars": 3,
+   "stars": 5,
    "pieces": [
     "결승타 ",
     " 1",
@@ -628,8 +628,8 @@
    ],
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240803&gameId=20240803SKSS0&leId=1&section=REVIEW",
-   "source2Name": "",
-   "source2Url": ""
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2026-12-04/202612040100028190001827"
   },
   {
    "id": "네컷 분리-2024-2",
@@ -666,8 +666,8 @@
    ],
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240611&gameId=20240611WOLT0&leId=1&section=REVIEW",
-   "source2Name": "",
-   "source2Url": ""
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2024-06-22/202406220100165730023259"
   },
   {
    "id": "네컷 분리-2025-1",
@@ -695,7 +695,7 @@
    ],
    "answer": "2-1-3-4",
    "answerIndex": 2,
-   "stars": 3,
+   "stars": 2,
    "pieces": [
     "□□(1",
     "결승타 ",
@@ -733,7 +733,7 @@
    ],
    "answer": "4-2-1-3",
    "answerIndex": 3,
-   "stars": 3,
+   "stars": 4,
    "pieces": [
     "루서 좌익수 ",
     "3회 1사 3",
@@ -771,7 +771,7 @@
    ],
    "answer": "4-2-1-3",
    "answerIndex": 3,
-   "stars": 3,
+   "stars": 1,
    "pieces": [
     "회 1사",
     "□□(8",
@@ -809,7 +809,7 @@
    ],
    "answer": "1-3-2-4",
    "answerIndex": 2,
-   "stars": 3,
+   "stars": 1,
    "pieces": [
     "2루타 □□(",
     "(4회) 장두",
@@ -818,8 +818,8 @@
    ],
    "source1Name": "KBO 공식 기록",
    "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260515&gameId=20260515LTOB0&leId=1&section=REVIEW",
-   "source2Name": "",
-   "source2Url": ""
+   "source2Name": "www.osen.co.kr",
+   "source2Url": "http://www.osen.co.kr/article/G1112861838"
   },
   {
    "id": "인터뷰-2022-1",
@@ -847,11 +847,11 @@
    ],
    "answer": "김재환",
    "answerIndex": 0,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220621&gameId=20220621OBSK0&leId=1&section=REVIEW",
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2021-10-22/202110230100155330010169"
   },
   {
    "id": "인터뷰-2022-2",
@@ -879,11 +879,11 @@
    ],
    "answer": "강민호",
    "answerIndex": 3,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220511&gameId=20220511SKSS0&leId=1&section=REVIEW",
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2023-06-12/202306130100090060011535"
   },
   {
    "id": "인터뷰-2023-1",
@@ -911,11 +911,11 @@
    ],
    "answer": "문보경",
    "answerIndex": 3,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230801&gameId=20230801WOLG0&leId=1&section=REVIEW",
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2026-07-29/202607290100182320011744"
   },
   {
    "id": "인터뷰-2023-2",
@@ -943,11 +943,11 @@
    ],
    "answer": "최정",
    "answerIndex": 3,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230624&gameId=20230624SSSK0&leId=1&section=REVIEW",
+   "source2Name": "스포츠서울",
+   "source2Url": "https://www.sportsseoul.com/news/read/1423140?ref=naver"
   },
   {
    "id": "인터뷰-2024-1",
@@ -975,11 +975,11 @@
    ],
    "answer": "김성현",
    "answerIndex": 2,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240815&gameId=20240815SKNC0&leId=1&section=REVIEW",
+   "source2Name": "MK스포츠",
+   "source2Url": "https://www.mksports.co.kr/news/sports/9945036"
   },
   {
    "id": "인터뷰-2024-2",
@@ -1008,10 +1008,10 @@
    "answer": "김성욱",
    "answerIndex": 1,
    "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240326&gameId=20240326WONC0&leId=1&section=REVIEW",
+   "source2Name": "www.osen.co.kr",
+   "source2Url": "http://www.osen.co.kr/article/G1112900059"
   },
   {
    "id": "인터뷰-2025-1",
@@ -1039,11 +1039,11 @@
    ],
    "answer": "문성주",
    "answerIndex": 2,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250918&gameId=20250918LGKT2&leId=1&section=REVIEW",
+   "source2Name": "일간스포츠",
+   "source2Url": "https://isplus.com/article/view/isp202607090257"
   },
   {
    "id": "인터뷰-2025-2",
@@ -1072,10 +1072,10 @@
    "answer": "최지훈",
    "answerIndex": 0,
    "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250604&gameId=20250604SSSK0&leId=1&section=REVIEW",
+   "source2Name": "www.osen.co.kr",
+   "source2Url": "http://www.osen.co.kr/article/G1112351196"
   },
   {
    "id": "인터뷰-2026-1",
@@ -1103,9 +1103,9 @@
    ],
    "answer": "박시원",
    "answerIndex": 0,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
+   "stars": 3,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260812&gameId=20260812KTNC0&leId=1&section=REVIEW",
    "source2Name": "",
    "source2Url": ""
   },
@@ -1135,11 +1135,11 @@
    ],
    "answer": "김휘집",
    "answerIndex": 1,
-   "stars": 2,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 3,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20261010&gameId=20261010NCHH0&leId=1&section=REVIEW",
+   "source2Name": "www.osen.co.kr",
+   "source2Url": "http://www.osen.co.kr/article/G1112569906"
   },
   {
    "id": "비디오 판독-2022-1",
@@ -1167,11 +1167,11 @@
    ],
    "answer": "결승타 크론(4회 2사 1루서 좌월 홈런)",
    "answerIndex": 1,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220412&gameId=20220412SKLG0&leId=1&section=REVIEW",
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2022-05-22/202205220100181730012411"
   },
   {
    "id": "비디오 판독-2022-2",
@@ -1200,10 +1200,10 @@
    "answer": "홈런 이유찬1호(7회1점 이승호)",
    "answerIndex": 1,
    "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220922&gameId=20220922OBWO0&leId=1&section=REVIEW",
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2026-04-22/202604220100153710009975"
   },
   {
    "id": "비디오 판독-2023-1",
@@ -1231,11 +1231,11 @@
    ],
    "answer": "결승타 마틴(1회 1사 1",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 2,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20231013&gameId=20231013LGNC0&leId=1&section=REVIEW",
+   "source2Name": "www.osen.co.kr",
+   "source2Url": "http://www.osen.co.kr/article/G1112300299"
   },
   {
    "id": "비디오 판독-2023-2",
@@ -1263,11 +1263,11 @@
    ],
    "answer": "3루타 오지환(6회)",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230908&gameId=20230908LGHT0&leId=1&section=REVIEW",
+   "source2Name": "일간스포츠",
+   "source2Url": "https://isplus.com/article/view/isp202409130009"
   },
   {
    "id": "비디오 판독-2024-1",
@@ -1295,11 +1295,11 @@
    ],
    "answer": "결승타 정수빈(7회 1사 1",
    "answerIndex": 0,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 4,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240326&gameId=20240326OBKT0&leId=1&section=REVIEW",
+   "source2Name": "스포츠조선",
+   "source2Url": "https://www.sportschosun.com/baseball/2026-08-26/202608260100155730009962"
   },
   {
    "id": "비디오 판독-2024-2",
@@ -1327,11 +1327,11 @@
    ],
    "answer": "결승타 라모스(4회 1사 만루서 우익수 2루타)",
    "answerIndex": 3,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240529&gameId=20240529KTOB0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2024/06/22/2024062119062828074"
   },
   {
    "id": "비디오 판독-2025-1",
@@ -1359,11 +1359,11 @@
    ],
    "answer": "결승타 오스틴(1회 1사 2루서 좌월 홈런)",
    "answerIndex": 3,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 5,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250827&gameId=20250827LGNC0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2025/09/28/2025092812214127081"
   },
   {
    "id": "비디오 판독-2025-2",
@@ -1391,11 +1391,11 @@
    ],
    "answer": "결승타 김민혁(7회 1사 3루서 2루수 땅볼)",
    "answerIndex": 2,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 1,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250710&gameId=20250710KTSK0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2026/09/02/2026090216154599800"
   },
   {
    "id": "비디오 판독-2026-1",
@@ -1423,11 +1423,11 @@
    ],
    "answer": "결승타 김선빈(2회 무사 2",
    "answerIndex": 2,
-   "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "stars": 2,
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260730&gameId=20260730HTSS0&leId=1&section=REVIEW",
+   "source2Name": "www.osen.co.kr",
+   "source2Url": "http://www.osen.co.kr/article/G1112900551"
   },
   {
    "id": "비디오 판독-2026-2",
@@ -1456,10 +1456,10 @@
    "answer": "결승타 박계범(8회 2사서 좌월 홈런)",
    "answerIndex": 0,
    "stars": 3,
-   "source1Name": "",
-   "source1Url": "",
-   "source2Name": "",
-   "source2Url": ""
+   "source1Name": "KBO 공식 기록",
+   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20261006&gameId=20261006SSHT0&leId=1&section=REVIEW",
+   "source2Name": "스타뉴스",
+   "source2Url": "https://www.starnewskorea.com/sports/2026/10/07/2026100718381389779"
   },
   {
    "id": "유추-2022-1",

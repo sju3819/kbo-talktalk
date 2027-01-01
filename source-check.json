@@ -151,9 +151,9 @@
   "home": "롯데",
   "source1Name": "KBO 공식 기록",
   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220914&gameId=20220914SKLT0&leId=1&section=REVIEW",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source2Name": "스포츠서울",
+  "source2Url": "https://www.sportsseoul.com:443/news/read/1150694?ref=naver",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2023-1",
@@ -190,9 +190,9 @@
   "home": "삼성",
   "source1Name": "KBO 공식 기록",
   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240803&gameId=20240803SKSS0&leId=1&section=REVIEW",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2026-12-04/202612040100028190001827",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2024-2",
@@ -203,9 +203,9 @@
   "home": "롯데",
   "source1Name": "KBO 공식 기록",
   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240611&gameId=20240611WOLT0&leId=1&section=REVIEW",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2024-06-22/202406220100165730023259",
+  "sourceFilled": true
  },
  {
   "id": "네컷 분리-2025-1",
@@ -255,9 +255,9 @@
   "home": "두산",
   "source1Name": "KBO 공식 기록",
   "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260515&gameId=20260515LTOB0&leId=1&section=REVIEW",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source2Name": "www.osen.co.kr",
+  "source2Url": "http://www.osen.co.kr/article/G1112861838",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2022-1",
@@ -266,11 +266,11 @@
   "date": "2022-06-21",
   "away": "두산",
   "home": "SSG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220621&gameId=20220621OBSK0&leId=1&section=REVIEW",
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2021-10-22/202110230100155330010169",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2022-2",
@@ -279,11 +279,11 @@
   "date": "2022-05-11",
   "away": "SSG",
   "home": "삼성",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220511&gameId=20220511SKSS0&leId=1&section=REVIEW",
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2023-06-12/202306130100090060011535",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2023-1",
@@ -292,11 +292,11 @@
   "date": "2023-08-01",
   "away": "키움",
   "home": "LG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230801&gameId=20230801WOLG0&leId=1&section=REVIEW",
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2026-07-29/202607290100182320011744",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2023-2",
@@ -305,11 +305,11 @@
   "date": "2023-06-24",
   "away": "삼성",
   "home": "SSG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230624&gameId=20230624SSSK0&leId=1&section=REVIEW",
+  "source2Name": "스포츠서울",
+  "source2Url": "https://www.sportsseoul.com/news/read/1423140?ref=naver",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2024-1",
@@ -318,11 +318,11 @@
   "date": "2024-08-15",
   "away": "SSG",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240815&gameId=20240815SKNC0&leId=1&section=REVIEW",
+  "source2Name": "MK스포츠",
+  "source2Url": "https://www.mksports.co.kr/news/sports/9945036",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2024-2",
@@ -331,11 +331,11 @@
   "date": "2024-03-26",
   "away": "키움",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240326&gameId=20240326WONC0&leId=1&section=REVIEW",
+  "source2Name": "www.osen.co.kr",
+  "source2Url": "http://www.osen.co.kr/article/G1112900059",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2025-1",
@@ -344,11 +344,11 @@
   "date": "2025-09-18",
   "away": "LG",
   "home": "KT",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250918&gameId=20250918LGKT2&leId=1&section=REVIEW",
+  "source2Name": "일간스포츠",
+  "source2Url": "https://isplus.com/article/view/isp202607090257",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2025-2",
@@ -357,11 +357,11 @@
   "date": "2025-06-04",
   "away": "삼성",
   "home": "SSG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250604&gameId=20250604SSSK0&leId=1&section=REVIEW",
+  "source2Name": "www.osen.co.kr",
+  "source2Url": "http://www.osen.co.kr/article/G1112351196",
+  "sourceFilled": true
  },
  {
   "id": "인터뷰-2026-1",
@@ -370,8 +370,8 @@
   "date": "2026-08-12",
   "away": "KT",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260812&gameId=20260812KTNC0&leId=1&section=REVIEW",
   "source2Name": "",
   "source2Url": "",
   "sourceFilled": false
@@ -383,11 +383,11 @@
   "date": "2026-10-10",
   "away": "NC",
   "home": "한화",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20261010&gameId=20261010NCHH0&leId=1&section=REVIEW",
+  "source2Name": "www.osen.co.kr",
+  "source2Url": "http://www.osen.co.kr/article/G1112569906",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2022-1",
@@ -396,11 +396,11 @@
   "date": "2022-04-12",
   "away": "SSG",
   "home": "LG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220412&gameId=20220412SKLG0&leId=1&section=REVIEW",
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2022-05-22/202205220100181730012411",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2022-2",
@@ -409,11 +409,11 @@
   "date": "2022-09-22",
   "away": "두산",
   "home": "키움",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20220922&gameId=20220922OBWO0&leId=1&section=REVIEW",
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2026-04-22/202604220100153710009975",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2023-1",
@@ -422,11 +422,11 @@
   "date": "2023-10-13",
   "away": "LG",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20231013&gameId=20231013LGNC0&leId=1&section=REVIEW",
+  "source2Name": "www.osen.co.kr",
+  "source2Url": "http://www.osen.co.kr/article/G1112300299",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2023-2",
@@ -435,11 +435,11 @@
   "date": "2023-09-08",
   "away": "LG",
   "home": "KIA",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20230908&gameId=20230908LGHT0&leId=1&section=REVIEW",
+  "source2Name": "일간스포츠",
+  "source2Url": "https://isplus.com/article/view/isp202409130009",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2024-1",
@@ -448,11 +448,11 @@
   "date": "2024-03-26",
   "away": "두산",
   "home": "KT",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240326&gameId=20240326OBKT0&leId=1&section=REVIEW",
+  "source2Name": "스포츠조선",
+  "source2Url": "https://www.sportschosun.com/baseball/2026-08-26/202608260100155730009962",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2024-2",
@@ -461,11 +461,11 @@
   "date": "2024-05-29",
   "away": "KT",
   "home": "두산",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20240529&gameId=20240529KTOB0&leId=1&section=REVIEW",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/sports/2024/06/22/2024062119062828074",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2025-1",
@@ -474,11 +474,11 @@
   "date": "2025-08-27",
   "away": "LG",
   "home": "NC",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250827&gameId=20250827LGNC0&leId=1&section=REVIEW",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/sports/2025/09/28/2025092812214127081",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2025-2",
@@ -487,11 +487,11 @@
   "date": "2025-07-10",
   "away": "KT",
   "home": "SSG",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20250710&gameId=20250710KTSK0&leId=1&section=REVIEW",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/sports/2026/09/02/2026090216154599800",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2026-1",
@@ -500,11 +500,11 @@
   "date": "2026-07-30",
   "away": "KIA",
   "home": "삼성",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260730&gameId=20260730HTSS0&leId=1&section=REVIEW",
+  "source2Name": "www.osen.co.kr",
+  "source2Url": "http://www.osen.co.kr/article/G1112900551",
+  "sourceFilled": true
  },
  {
   "id": "비디오 판독-2026-2",
@@ -513,11 +513,11 @@
   "date": "2026-10-06",
   "away": "삼성",
   "home": "KIA",
-  "source1Name": "",
-  "source1Url": "",
-  "source2Name": "",
-  "source2Url": "",
-  "sourceFilled": false
+  "source1Name": "KBO 공식 기록",
+  "source1Url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20261006&gameId=20261006SSHT0&leId=1&section=REVIEW",
+  "source2Name": "스타뉴스",
+  "source2Url": "https://www.starnewskorea.com/sports/2026/10/07/2026100718381389779",
+  "sourceFilled": true
  },
  {
   "id": "유추-2022-1",
