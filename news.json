@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 04:52",
+  "updatedAt": "2027-01-02 05:24",
   "categories": {
     "경기 결과": [
       {
@@ -63,6 +63,13 @@
     ],
     "선수 소식": [
       {
+        "title": "'1박 2일' 박재현, 딘딘에 \"랩 한다면서요\" 라임 반격…프로야구 8인 명품 피구·나성범 긴장",
+        "summary": "'1박 2일' 박재현, 딘딘에 \"랩 한다면서요\" 라임 반격…프로야구 8인 명품 피구·나성범 긴장 제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kTjNRUjQ0a05DcUoyanhHeTMwdzRfTE56MVNsX1JkQUduOVVJcWxyTGxQNWlSWGRBWnFuemRCMjh5N29IMkJUdGxjXzFuN3BIWFlKOHpfemVKREpuWlpEX3ZhMEs3aVE?oc=5",
+        "date": "2027년 01월 02일 04:22",
+        "source": "제민일보"
+      },
+      {
         "title": "연평균 30억원이 기본?... KBO리그 몸값 ‘뉴노멀’에 이의 있습니다",
         "summary": "연평균 30억원이 기본?... KBO리그 몸값 ‘뉴노멀’에 이의 있습니다 주간조선",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yNU9TdW1HQTFhcnBqVDJrMXFjbWR2MVRMcjFQWERzVy05bGNIUkpmcHNIQXQ0RVlJbXduUnY2S085cjZVbTdvUkVMclR2Z284a3BIU1c4UjBLVGllMUNHYVR3TzFTVmViLWRz?oc=5",
@@ -89,13 +96,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96TWR2ZG5lMm45MXlWdU5nY2RrM1N1a3RBQVIxcXpBa1JnN1Y4NlA2UFVLV0RfR25Vd01DY2RjVFB1WnI4MVpDdThlblRvSXIwd0FpSVVxTmttbU5yc1ZKYzlKSVp5QQ?oc=5",
         "date": "2027년 01월 01일 20:41",
         "source": "마이데일리"
-      },
-      {
-        "title": "평정 노리는 빅리그 출신들…뜨거워질 프로야구",
-        "summary": "평정 노리는 빅리그 출신들…뜨거워질 프로야구 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUWVCQjB4WEstZ3B3aGhFVFRUM2dxTl9KTVQ3dm01WWVlcnRoRjdNS0ZqN3M4X09UYk5zQjJfRmZFN2Q1cWxUUmJfRGRtaU9MTGg0ckxDbl9WdDQwbjB2QzBMZlZLcU0?oc=5",
-        "date": "2027년 01월 01일 19:50",
-        "source": "연합뉴스TV"
       }
     ],
     "이적·FA·트레이드": [
@@ -204,18 +204,18 @@
         "source": "세계일보"
       },
       {
-        "title": "10개 구단 절반이 지붕 아래서…프로야구 돔구장 시대 열린다",
-        "summary": "10개 구단 절반이 지붕 아래서…프로야구 돔구장 시대 열린다 세계일보",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BZi1xdHdaODQyTjVReGFSQkJHdTRfcUZqVDRnQ3VhUDUyYTJpdUtJNzZhVHNpVkt0a2hZWDE0MUYwOWtWYkxkbUVSRlNXM0xjSFVwRFRWQUbSAVdBVV95cUxQV3JmVWg4dHduX1Jkd1JGb0tHOEhmT0JfdVZzZzA2WGlidUV2WklhQi1IZGlrS1RIajd4ajlDNTRlTEZfVktfWUk5aWtyN2lTTjRwcGs5VU0?oc=5",
-        "date": "2027년 01월 01일 10:43",
-        "source": "세계일보"
-      },
-      {
         "title": "한국 프로야구 본격 `돔구장 시대`…10개 구단 중 절반이 돔으로",
         "summary": "한국 프로야구 본격 `돔구장 시대`…10개 구단 중 절반이 돔으로 헤럴드경제 미주판",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02c052aWVQU1hSNDNEaUk2dlM4OWFRTjEwSnI4eWNCQ0N6Q3VIME9xaDRzZVRrOGdiNndoVkFWQ3JleWlPaHkxaXg0ZVlReGwzZDFnUzZvSVdDQQ?oc=5",
         "date": "2027년 01월 01일 10:18",
         "source": "헤럴드경제 미주판"
+      },
+      {
+        "title": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요",
+        "summary": "청라돔→잠실돔→북항돔 확정! 이제 韓 절반이 돔구장…KBO리그 새로운 과제 등장, '혹서기 맞춤' 특별 편성 필요 엑스포츠뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OekJGVkNKUmF0MnlKMmQ1WUpzRlpUVFhvaGFuUUQ1WTQxakNtQVc2NmMwa1RQUHkxcGNUdGJxc3VxaTc3UTNXemhiWk5lS0hOcWJWWA?oc=5",
+        "date": "2027년 01월 01일 08:51",
+        "source": "엑스포츠뉴스"
       }
     ],
     "룰·역사·레전드": [
