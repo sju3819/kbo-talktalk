@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 11:58",
+  "updatedAt": "2027-01-02 12:39",
   "categories": {
     "경기 결과": [
       {
@@ -29,6 +29,13 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KUDdqclpOUDIxaUxQXzRnM3AwaXI1OE41eW1mcVV1bm40VVV5S0xFZjU0UDA3QU9EYnRENW5NN3A0aVFtTXF6Ti14b1loNHhL?oc=5",
         "date": "2026년 12월 31일 11:13",
         "source": "문화일보"
+      },
+      {
+        "title": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신",
+        "summary": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xbEl5X2hpU0x1X2Q0ckRKVjBLYXZuRk9mc0xELU5DTm10ZkZQeXQ3ZkFhRnB5WUlEa2oyc1ZnN2N1R3N3Ymp1Q3I5b1BQZnlveHVUZHd3ZkdiVHlXS3FfdGh4RDZpcUE?oc=5",
+        "date": "2026년 12월 29일 06:55",
+        "source": "연합뉴스TV"
       }
     ],
     "순위·기록": [
@@ -70,11 +77,25 @@
     ],
     "선수 소식": [
       {
+        "title": "'고맙다' 196cm 이 선수 삼성행 신의 한 수였나…저니맨→KS 우승 멤버 우뚝→전격 일본행 \"페덱 어택이라는 별명도 생겨\"",
+        "summary": "'고맙다' 196cm 이 선수 삼성행 신의 한 수였나…저니맨→KS 우승 멤버 우뚝→전격 일본행 \"페덱 어택이라는 별명도 생겨\" 마이데일리",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcjdVbTZScE1SMGhtdnlqSjhHRU5CMjJKWHIzQXBYb1N6T2stNXVYQ3B6dWpJQ1phTVo1WDVNODNpZ21xNnRhZlJjTGVXWEFYTFJFWk1BZEFzdWlGal9HclNDaDViQQ?oc=5",
+        "date": "2027년 01월 02일 12:01",
+        "source": "마이데일리"
+      },
+      {
         "title": "한화 심우준, 단 4글자로 현장 초토화..예능계가 점찍은 인재 ('1박2일')",
-        "summary": "한화 심우준, 단 4글자로 현장 초토화..예능계가 점찍은 인재 ('1박2일') 미주중앙일보",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1waUNBamhqTzgxbVJUblo2N050bEgtRS1vckIzaV9vM0FtZmZ1QkhJSW0zaDRiNEJENjdXYWFfVFFSejBoeEdTLWYtdk9yTlNuZzBQS2hGb0RtWmkxQTF2c1dR?oc=5",
+        "summary": "한화 심우준, 단 4글자로 현장 초토화..예능계가 점찍은 인재 ('1박2일') 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWhFVGVrY2NsbWlzaTJicXJJc1pWYVFqTU9vMkZEemNRT09ERDV4N2NKSHdMaFA0dkloNnVjWmw4UXpyUnZpVmRodUF5Zmt5dDVfSjNTMUR2eGR6cTF5UjJIUzhObV85dzEwRjcwLVdQMkN3dC11S0JIcFdoNFJkcWh4OThLQXpxQVRXdnlTQQ?oc=5",
         "date": "2027년 01월 02일 11:36",
-        "source": "미주중앙일보"
+        "source": "조선일보"
+      },
+      {
+        "title": "나성범·황성빈까지…프로야구 선수들, ‘1박 2일’서 밥 한 끼 쟁탈전",
+        "summary": "나성범·황성빈까지…프로야구 선수들, ‘1박 2일’서 밥 한 끼 쟁탈전 TV리포트",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMM2s2aThoT1VuZlFDTndjWnFKallHTDNHNFY3bzdVN0FXMnRtZ2hUN2NBTEhDY0E1WXRHYzdaNy1CSjFKcG5UZ0l4Yy1WWTZfMFNLTzl3?oc=5",
+        "date": "2027년 01월 02일 11:34",
+        "source": "TV리포트"
       },
       {
         "title": "KT에는 2003년생 안현민·박영현, 그리고 또 다른 양띠 듀오가 있다",
@@ -89,20 +110,6 @@
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94U3d2ZmNFX011SmFzUHdMUVN0X1NEMF9JYmZMODNlZlMzWnlHSGViYmdOZ2c0VXk0eFVrU2RNM19uQ2FJSmV0WHo2Z3Q4U254TDZVTW5URWVkYjZTX0E5bU5XTQ?oc=5",
         "date": "2027년 01월 02일 11:09",
         "source": "쿠키뉴스"
-      },
-      {
-        "title": "농구 병행했던 전 MLB 투수 개릿, 34세에 은퇴",
-        "summary": "(서울=연합뉴스) 하남직 기자 = 미국프로야구 신인 드래프트에서 신시내티 레즈에 지명되고도 대학 농구 선수로 코트를 누빈 이색 경력을 지닌 아미...",
-        "link": "https://www.yna.co.kr/view/AKR20270102032800007",
-        "date": "2027년 01월 02일 10:39",
-        "source": "연합뉴스"
-      },
-      {
-        "title": "프로야구 인기에 웃는 컴투스…RPG까지 터지면 실적 달라진다",
-        "summary": "프로야구 인기에 웃는 컴투스…RPG까지 터지면 실적 달라진다 핀포인트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BMWd3LUVWT3haRldwLUUxREthWVJQVXBoV2dkbTlIdjllWTA3X0hndnd0ZXlQcFY5bXVUSEdfbGpKWXBUUkJnbnFqbGNzUU1UNEdtQU9PZ3lrNjdVa0dvSU9Qd09ncmdwUmFzaTgwY3Z0c2s?oc=5",
-        "date": "2027년 01월 02일 09:45",
-        "source": "핀포인트뉴스"
       }
     ],
     "이적·FA·트레이드": [
@@ -181,18 +188,18 @@
         "source": "마이데일리"
       },
       {
-        "title": "‘원클럽맨 동행 계속’ 김민혁, KBO KT와 4년 최대 20억 계약 도장",
-        "summary": "‘원클럽맨 동행 계속’ 김민혁, KBO KT와 4년 최대 20억 계약 도장 파이트타임즈",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vR0hmZ0E0R0syZ1huZW1IUUlaNWF4VENzOU1MWFRONnlVU1dMTDZ1QzJ4YnJwSmRuRnItR1VxUWw3N0NmX3I4NFRkQ1VQU3RBUkxSeGdRc0ZsZGNKdGdpSEZIZnFwdw?oc=5",
-        "date": "2027년 01월 01일 15:46",
-        "source": "파이트타임즈"
-      },
-      {
         "title": "‘15점제·KBO 하한제·K리그 14개 구단’…2027년 스포츠 판이 바뀐다",
         "summary": "‘15점제·KBO 하한제·K리그 14개 구단’…2027년 스포츠 판이 바뀐다 제민일보",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tc0loamZGVXhWMjhua014TnhBYXZnNVd0bERNS1dHc0xHejYtVUhKOVJZWnF2TlBjR19ZM3JRc3ZSRmJ2ajNpamJpSWZfcElnczNlLUVkaU5ySnpESWYzRTkxUVFzak0?oc=5",
         "date": "2027년 01월 01일 12:57",
         "source": "제민일보"
+      },
+      {
+        "title": "미드필더 박태준, 성남·광주 이어 수원서 이정효 감독과 호흡",
+        "summary": "(서울=연합뉴스) 배진남 기자 = 국가대표 미드필더 박태준(27)이 성남FC, 광주FC에 이어 수원 삼성에서 이정효 감독과 인연을 이어간다.",
+        "link": "https://www.yna.co.kr/view/AKR20270101037900007",
+        "date": "2027년 01월 01일 11:46",
+        "source": "연합뉴스"
       }
     ],
     "응원·팬·구장": [
