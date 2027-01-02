@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 08:49",
+  "updatedAt": "2027-01-02 09:20",
   "categories": {
     "경기 결과": [
       {
@@ -135,18 +135,18 @@
         "source": "연합뉴스"
       },
       {
-        "title": "“2027년엔 또 어떤 시간이 기다릴지 모르겠지만…” 최주환 방출요청 논란, 부활은 키움에서 하는 게 가장 쉽다",
-        "summary": "“2027년엔 또 어떤 시간이 기다릴지 모르겠지만…” 최주환 방출요청 논란, 부활은 키움에서 하는 게 가장 쉽다 마이데일리",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04MVJZUnhoVllCWUZsN3dLaVNmendZRXRGek54NGMyYlMxeEhoUW9McmJRYW9tajJBdGNBX1lwS3VETlJLdnF3c2l4QmdQUjB4akdIVVBpcjJna3BUSWpyOA?oc=5",
-        "date": "2027년 01월 02일 04:00",
-        "source": "마이데일리"
-      },
-      {
         "title": "KBO리그 FA 시장 1018억 원…국제 경쟁력 입증 과제",
         "summary": "KBO리그 FA 시장 1018억 원…국제 경쟁력 입증 과제 메디컬투데이",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRG9rVkJnR0RDOERwRTdRbUlCXzZjbGtfYUNlQ0lOejQtbVktSFVNcXB3QjJJd1JFb0JmcjZ4QzlQa2FCVEpIXzZlN0FlOTJ2LTlEWTZOdm5rRlQzR2Y5Z2lOLS1OT1RwMnlyUw?oc=5",
         "date": "2027년 01월 01일 19:15",
         "source": "메디컬투데이"
+      },
+      {
+        "title": "\"FA 이야긴 한 번도 안 했다\" 이게 진짜 가족이구나…'KT 잔류' 김민혁이 감동한 이유",
+        "summary": "\"FA 이야긴 한 번도 안 했다\" 이게 진짜 가족이구나…'KT 잔류' 김민혁이 감동한 이유 SPOTV NEWS",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdzVmS0MyOWxhXzNYMnNvRFktNEZnclEzZGVldV84Z2o0S0VGbVk4QmtDQ1VpajJlNEhPXy1pMGpCZzhGUHhZT1RVM0pBOUFMRC00b1Z4UUV6Tmc2dmhaU0FuUmR6YV9LdDhJQlA4TWs?oc=5",
+        "date": "2027년 01월 01일 17:44",
+        "source": "SPOTV NEWS"
       }
     ],
     "부상·복귀": [
@@ -197,6 +197,13 @@
     ],
     "응원·팬·구장": [
       {
+        "title": "144경기 매진돼도 53만명 부족?…LG·두산 흥행, 잠실 3층에 달렸다 [2027 달라지는 것]",
+        "summary": "144경기 매진돼도 53만명 부족?…LG·두산 흥행, 잠실 3층에 달렸다 [2027 달라지는 것] 데일리안",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3F4M2dFMDlXTTkxckktN1ZiRllrclBlcXNmYTJIZVgyMGlrYU9fODQ3ZHF5dnkxT3RHVVoyeTFkYjYzY1c0UDFPaGNWVEoyME5tdXlVOUtfWEloajVLN1dmM3NGZl9MTWtkYzVtelZrVTVzYXNPYU5ESDRyQm1TTEM4cnRLa2JXVDZacWU2RHZyZ0wtSGFXSnFUR2NvNkZNRzlrU1MzMEttR0ppXzZZMkRnRXVVdWlFNU9tOE9PeEZRdFdROU5qNDgxNC1lb3l0UThvemtjUGFPNDE2WmJnSlVETQ?oc=5",
+        "date": "2027년 01월 02일 09:02",
+        "source": "데일리안"
+      },
+      {
         "title": "'어쩌나' 이러면 LG 팬들도 안타까운데…'재계약 불발' 40세 다승왕 이렇게 은퇴하나 \"백혈병 극복 감동 스토리는 야구계에서 손꼽히는\"",
         "summary": "'어쩌나' 이러면 LG 팬들도 안타까운데…'재계약 불발' 40세 다승왕 이렇게 은퇴하나 \"백혈병 극복 감동 스토리는 야구계에서 손꼽히는\" 마이데일리",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WQlI2ZjhtQkI4NXJBWlNzMzFXZWtFQ2pwa3pGeVNFeHN2SkdZdWFJUm1paXEtUk84bS1PQTllb1duQ05NQXB1alJUWnhOUGhXbEk4WHlOYU1YSGJTcDdvaHN6cTNYdw?oc=5",
@@ -223,13 +230,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsalVOUGgyNXc2clRlRGpodmhLeGo5cW5KOXpsN3JhWXdFcEExMmdLY1VBaEdaU2tFNTZ4MVNmYXhEWW9MNmUwc3ktS3BCZVpwbjZURE5nbWxVTkR3eThIMjFqRGRMNXgtRzQ1b2U3VkE?oc=5",
         "date": "2027년 01월 01일 22:50",
         "source": "SPOTV NEWS"
-      },
-      {
-        "title": "잠실야구장 대신 올림픽주경기장으로…2027 프로야구 무엇이 달라지나",
-        "summary": "잠실야구장 대신 올림픽주경기장으로…2027 프로야구 무엇이 달라지나 세계일보",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50X05tUjBlamNGdDNERzIxUVM5RU1uRnE1dTcyUEV0RTRGY18xME5RSGY3MVROQWJCQWo3MGVtVmk3UHAtbzhzT3dsWjYzZjNoelpkU1VEU0_SAVdBVV95cUxPODdWdTFVdVlvZXpUNVlWQTVoVTh5Vm4yM0wzNUZ4SVhGcXdUY281SHRrYVkwOU9KclBrX2VJd1JYclU1akxyd1cxY1hsUks0SUMxR2tjQWc?oc=5",
-        "date": "2027년 01월 01일 13:37",
-        "source": "세계일보"
       }
     ],
     "룰·역사·레전드": [
