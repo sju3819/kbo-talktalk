@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 16:29",
+  "updatedAt": "2027-01-02 17:16",
   "categories": {
     "경기 결과": [
       {
@@ -10,18 +10,18 @@
         "source": "뉴시스"
       },
       {
+        "title": "'부캉아, 또 너야?' 롯데 6연승 이끈 영물, 이번엔 초대형 북항돔 선물하나",
+        "summary": "'부캉아, 또 너야?' 롯데 6연승 이끈 영물, 이번엔 초대형 북항돔 선물하나 일간스포츠",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xRHFtTE1mVnl1VWF6YnJoZGRBOWJJNUVaTFFiNl8yYUdRMXBhdmV1ejBpejZlY2tiOU9QZGZBQUdRQ3ZGZmNUNVM5MTNJXzF6UlVvRFl4U0Zid1k?oc=5",
+        "date": "2026년 12월 31일 13:01",
+        "source": "일간스포츠"
+      },
+      {
         "title": "[단독]미국서 배운 야구, 한국서 터뜨린 92홈런…마이너 유턴파 김동엽 ‘현역 은퇴’",
         "summary": "[단독]미국서 배운 야구, 한국서 터뜨린 92홈런…마이너 유턴파 김동엽 ‘현역 은퇴’ 문화일보",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KUDdqclpOUDIxaUxQXzRnM3AwaXI1OE41eW1mcVV1bm40VVV5S0xFZjU0UDA3QU9EYnRENW5NN3A0aVFtTXF6Ti14b1loNHhL?oc=5",
         "date": "2026년 12월 31일 11:13",
         "source": "문화일보"
-      },
-      {
-        "title": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신",
-        "summary": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xbEl5X2hpU0x1X2Q0ckRKVjBLYXZuRk9mc0xELU5DTm10ZkZQeXQ3ZkFhRnB5WUlEa2oyc1ZnN2N1R3N3Ymp1Q3I5b1BQZnlveHVUZHd3ZkdiVHlXS3FfdGh4RDZpcUE?oc=5",
-        "date": "2026년 12월 29일 06:55",
-        "source": "연합뉴스TV"
       }
     ],
     "순위·기록": [
@@ -40,13 +40,6 @@
         "source": "싱글리스트"
       },
       {
-        "title": "'이럴 수가' 韓야구 올림픽 진출 초비상! 프리미어12 1위만이 살길인데, 日 최정예 출격 예고 \"빅리거도 출전 제안할 것\"",
-        "summary": "'이럴 수가' 韓야구 올림픽 진출 초비상! 프리미어12 1위만이 살길인데, 日 최정예 출격 예고 \"빅리거도 출전 제안할 것\" 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk9qUi1YVXdYM1FydXlSMmR2SWdiVlhKdUFMNFVBeW0zeGVGQzVCRl9rSFBxeDB6R1BldXA5U21tVy1sWUdGTUw1cGVSX2VZOTdjX3JvOG14YkdnRjdrdU93V3prR19KV2QzWVpFbElSSVhiSWpEd1ZjU1VzQ3NkeHhjUQ?oc=5",
-        "date": "2027년 01월 01일 11:12",
-        "source": "조선일보"
-      },
-      {
         "title": "데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는 5강, LG는 가을야구 탈락",
         "summary": "데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는 5강, LG는 가을야구 탈락 MHN스포츠",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTDFLUnZtUEpKMjFXQkhWZGlqV0QwclBrVzF1ZVZfTzdjWndqZ3pvMzZuZjdiQjJpcEt1bHN1N05sZXhnRFVYRjc4dnBYYXhvOG1yZG41YjZFYmp0OTZSakdIMA?oc=5",
@@ -59,9 +52,23 @@
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPVk1tMFMzSS1pUld0dmxsSVk1ckJ1VnBIQS1HQzhlTzc3cHl6eWxFZXJwMlJIWm1uSHJtLTFsQ0tmUkptcEMwM3l1SnE?oc=5",
         "date": "2026년 12월 31일 17:00",
         "source": "대구MBC"
+      },
+      {
+        "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
+        "summary": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위 스포츠조선",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZ1JzQ1dWcUFXZXFxY2Y0UG5JTkZMVTdLWDAyV3Rldll6VVZkNHZYdGRna2JHYXk1MzRuakJiS1owNWVhS3FjZU5lQmJPTGlGRG02blJETkhrb2tsbGJhRkFJWUVhX21odm9CS2RjTmctY2J0ZW9iRldhd29zUQ?oc=5",
+        "date": "2026년 12월 31일 00:57",
+        "source": "스포츠조선"
       }
     ],
     "선수 소식": [
+      {
+        "title": "ERA 2.95 '우승 주역', 롯데서도 '우승청부사' 가능?…日매체도 인정 '2027년 주목 新외국인' 선정",
+        "summary": "ERA 2.95 '우승 주역', 롯데서도 '우승청부사' 가능?…日매체도 인정 '2027년 주목 新외국인' 선정 스포츠조선",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQdDlMSXVVdHlSV3REbVdxVHBMempEbXNSQ01razhYMDVjT3lDZHlqUW9uLUhkWDB4VkxpWHhmMnd3ZEVndU9lXzUxVlJ4T2J4ZV9iNi15aDBOd3drWmJVd2hqTFJYQ3R1ZEZIdVNpQmQwYS1IUUtSaVV3cVpVZw?oc=5",
+        "date": "2027년 01월 02일 17:04",
+        "source": "스포츠조선"
+      },
       {
         "title": "여자농구 삼성생명, BNK 잡고 KB와 공동 선두…강유림 22점",
         "summary": "(서울=연합뉴스) 최송아 기자 = 여자프로농구 용인 삼성생명이 안방에서 부산 BNK를 잡고 공동 선두로 도약했다.",
@@ -89,13 +96,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lbWhGVklWU1hMUUEzV3dxVHc2R3NBWmx5Nl9nQ1dGd1A0SmdXRkk5OWttbW1jWVhfRC0xRm40bkk2NmFfTDFQMjFtc0F2bDZxdjg2Rkx6YUVvWVJEdlJuRA?oc=5",
         "date": "2027년 01월 02일 12:01",
         "source": "마이데일리"
-      },
-      {
-        "title": "한화 심우준, 단 4글자로 현장 초토화..예능계가 점찍은 인재 ('1박2일')",
-        "summary": "한화 심우준, 단 4글자로 현장 초토화..예능계가 점찍은 인재 ('1박2일') 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWhFVGVrY2NsbWlzaTJicXJJc1pWYVFqTU9vMkZEemNRT09ERDV4N2NKSHdMaFA0dkloNnVjWmw4UXpyUnZpVmRodUF5Zmt5dDVfSjNTMUR2eGR6cTF5UjJIUzhObV85dzEwRjcwLVdQMkN3dC11S0JIcFdoNFJkcWh4OThLQXpxQVRXdnlTQQ?oc=5",
-        "date": "2027년 01월 02일 11:36",
-        "source": "조선일보"
       }
     ],
     "이적·FA·트레이드": [
@@ -213,7 +213,7 @@
       {
         "title": "'어쩌나' 이러면 LG 팬들도 안타까운데…'재계약 불발' 40세 다승왕 이렇게 은퇴하나 \"백혈병 극복 감동 스토리는 야구계에서 손꼽히는\"",
         "summary": "'어쩌나' 이러면 LG 팬들도 안타까운데…'재계약 불발' 40세 다승왕 이렇게 은퇴하나 \"백혈병 극복 감동 스토리는 야구계에서 손꼽히는\" 마이데일리",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WQlI2ZjhtQkI4NXJBWlNzMzFXZWtFQ2pwa3pGeVNFeHN2SkdZdWFJUm1paXEtUk84bS1PQTllb1duQ05NQXB1alJUWnhOUGhXbEk4WHlOYU1YSGJTcDdvaHN6cTNYdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kYUNYRkNVZjBER3JOYWM5Um5CallXNWxwTDNjUmtVeThtZ1MxUGhOTVRYcmJwMm0zSS1pZkZMTTBqcW9tMnJxOF9KTWd5X1JDWGFzVC1iZWIwWEhXMklYOQ?oc=5",
         "date": "2027년 01월 02일 06:41",
         "source": "마이데일리"
       },
