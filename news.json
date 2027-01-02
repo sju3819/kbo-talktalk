@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 10:26",
+  "updatedAt": "2027-01-02 11:14",
   "categories": {
     "경기 결과": [
       {
@@ -77,6 +77,13 @@
     ],
     "선수 소식": [
       {
+        "title": "농구 병행했던 전 MLB 투수 개릿, 34세에 은퇴",
+        "summary": "(서울=연합뉴스) 하남직 기자 = 미국프로야구 신인 드래프트에서 신시내티 레즈에 지명되고도 대학 농구 선수로 코트를 누빈 이색 경력을 지닌 아미...",
+        "link": "https://www.yna.co.kr/view/AKR20270102032800007",
+        "date": "2027년 01월 02일 10:39",
+        "source": "연합뉴스"
+      },
+      {
         "title": "'1박 2일' 야구선수 특집, 식사권 두고 배신 난무",
         "summary": "'1박 2일' 야구선수 특집, 식사권 두고 배신 난무 비즈엔터",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByVzBaNUFzRHpKcjFhelpnQWlYMmFCcVh3RzB6UTNLRlg4cE9KOE1WNERQS2xwNU9SX0YxOFRQUXljaDdUSnowY0hZUmQ2eWRnT1ZJYmZR?oc=5",
@@ -103,16 +110,16 @@
         "link": "https://www.yna.co.kr/view/AKR20261231144400007",
         "date": "2027년 01월 02일 08:43",
         "source": "연합뉴스"
-      },
-      {
-        "title": "개막 앞두고 외인 선수 절반 빠진다고? 한화 뜻밖의 변수…왕옌청·페어차일드, 대만 대표팀 동반 차출되나",
-        "summary": "개막 앞두고 외인 선수 절반 빠진다고? 한화 뜻밖의 변수…왕옌청·페어차일드, 대만 대표팀 동반 차출되나 미주중앙일보",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qZ3hMOFFpTXlfVzlrb3dYY3FKcWxReURNdjkyN3FSdXF0WllQejVIaHU5SE1nRlZwTmhsNTFNdEdNSmtydTIyT1lfQjUteFFEbFBaWkJKS3ZkT1VtNHpQSGZR?oc=5",
-        "date": "2027년 01월 02일 08:10",
-        "source": "미주중앙일보"
       }
     ],
     "이적·FA·트레이드": [
+      {
+        "title": "KBO 리그 FA 총액 998억 돌파…역대 최고액 경신",
+        "summary": "KBO 리그 FA 총액 998억 돌파…역대 최고액 경신 재경일보",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53djdPQ3R5LXRKZVMwQmhJNnhlYmswSUl5WmhkZS1iNFZJdUdsU2k4TDJSbU44T0lPZExjQjRjRURlR0c3dnd5Vno0dw?oc=5",
+        "date": "2027년 01월 02일 10:25",
+        "source": "재경일보"
+      },
       {
         "title": "프로야구 FA 시장 총액 1000억원 돌파…B등급 6명 미계약",
         "summary": "프로야구 FA 시장 총액 1000억원 돌파…B등급 6명 미계약 재경일보",
@@ -140,16 +147,16 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRG9rVkJnR0RDOERwRTdRbUlCXzZjbGtfYUNlQ0lOejQtbVktSFVNcXB3QjJJd1JFb0JmcjZ4QzlQa2FCVEpIXzZlN0FlOTJ2LTlEWTZOdm5rRlQzR2Y5Z2lOLS1OT1RwMnlyUw?oc=5",
         "date": "2027년 01월 01일 19:15",
         "source": "메디컬투데이"
-      },
-      {
-        "title": "\"FA 이야긴 한 번도 안 했다\" 이게 진짜 가족이구나…'KT 잔류' 김민혁이 감동한 이유",
-        "summary": "\"FA 이야긴 한 번도 안 했다\" 이게 진짜 가족이구나…'KT 잔류' 김민혁이 감동한 이유 SPOTV NEWS",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdzVmS0MyOWxhXzNYMnNvRFktNEZnclEzZGVldV84Z2o0S0VGbVk4QmtDQ1VpajJlNEhPXy1pMGpCZzhGUHhZT1RVM0pBOUFMRC00b1Z4UUV6Tmc2dmhaU0FuUmR6YV9LdDhJQlA4TWs?oc=5",
-        "date": "2027년 01월 01일 17:44",
-        "source": "SPOTV NEWS"
       }
     ],
     "부상·복귀": [
+      {
+        "title": "\"KBO에서 성공, 지속될지 의문 여전해\"…400억 잭팟→1G 만에 무릎 부상, '前 한화' 슈퍼 에이스 본격 시험대",
+        "summary": "\"KBO에서 성공, 지속될지 의문 여전해\"…400억 잭팟→1G 만에 무릎 부상, '前 한화' 슈퍼 에이스 본격 시험대 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1BWYVYyQ0lHZWN1TGN3LS1sb2duQlA3UXRWMGdCbEdTTHQ2TUZsTEZ5dmtjcXFkOElfS3Q0amZpaF9jTGQtc1E3Z0FZeDh5QU1NVmtnb3dyQU9XNVI2NDlpTTQ1OVJ1SGZYdEV3WWZ2QWdDVDQ4WGlPRlVKYWw2Q01rbzJJejZVY2hn?oc=5",
+        "date": "2027년 01월 02일 10:41",
+        "source": "조선일보"
+      },
       {
         "title": "SSG 랜더스 김광현·노경은·최정, 미국 재활캠프서 복귀 시동",
         "summary": "(서울=연합뉴스) 이은정 기자 = 프로야구 SSG 랜더스의 베테랑 김광현·노경은·최정이 미국에서의 집중 재활 훈련으로 새 시즌 복귀에 시동을 건...",
@@ -159,6 +166,13 @@
       }
     ],
     "구단 소식": [
+      {
+        "title": "삼성라이온즈 이종열 단장 시대, 시즌2···\"2년 연속 우승? 앞선 사례 분석 중요\"",
+        "summary": "삼성라이온즈 이종열 단장 시대, 시즌2···\"2년 연속 우승? 앞선 사례 분석 중요\" 대구MBC",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3MmVxRjRVZmFQTmZ1R3ZpWm9adHF1LWh1VzVCUFhUdVQxMVNYZjdSMk9idk9JSGdDOHd3bS1saUhCTGkyNXcxYlhTcEE?oc=5",
+        "date": "2027년 01월 02일 10:40",
+        "source": "대구MBC"
+      },
       {
         "title": "프로야구 감독은 '금값'…10개 구단 사령탑 몸값만 '211억'",
         "summary": "프로야구 감독은 '금값'…10개 구단 사령탑 몸값만 '211억' 뉴스1",
@@ -179,13 +193,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vR0hmZ0E0R0syZ1huZW1IUUlaNWF4VENzOU1MWFRONnlVU1dMTDZ1QzJ4YnJwSmRuRnItR1VxUWw3N0NmX3I4NFRkQ1VQU3RBUkxSeGdRc0ZsZGNKdGdpSEZIZnFwdw?oc=5",
         "date": "2027년 01월 01일 15:46",
         "source": "파이트타임즈"
-      },
-      {
-        "title": "이승엽은 \"일본서 확신을 얻었다\"고 했다…한국 야구가 그를 대표팀 감독으로 필요로 하는 이유다",
-        "summary": "이승엽은 \"일본서 확신을 얻었다\"고 했다…한국 야구가 그를 대표팀 감독으로 필요로 하는 이유다 MHN스포츠",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hNU9VeEhDUjV0aTF1MXh5ajdzb08yeV9PdlZMUXdDNHNkQ1M1OHZjVm04U0pmVmRWOEZiR1Rva2tVTVJWdXhPTkNZZFFvdVFlejFGZmpzQnNEcy1lalZPazB1dw?oc=5",
-        "date": "2027년 01월 01일 14:13",
-        "source": "MHN스포츠"
       },
       {
         "title": "‘15점제·KBO 하한제·K리그 14개 구단’…2027년 스포츠 판이 바뀐다",
